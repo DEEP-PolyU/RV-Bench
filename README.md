@@ -166,10 +166,10 @@ Please cite our paper if you include RV-Bench in your work:
 
 ```bibtex
 @inproceedings{hong2025benchmarking,
-    title = {Benchmarking Large Language Models via Random Variables},
+    title = {Benchmarking LLMs’ Mathematical Reasoning with Unseen Random Variables Questions},
     author = {Hong, Zijin and Wu, Hao and Dong, Su and Dong, Junnan and Xiao, Yilin and Zhang, Yujing and Wang, Zhu and Huang, Feiran and Li, Linyi and Yang, Hongxia and Huang, Xiao},
     booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
-    year = {2025}
+    year = {2026}
 }
 ```
 
