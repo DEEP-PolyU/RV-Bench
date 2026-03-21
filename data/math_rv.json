@@ -1,0 +1,2877 @@
+[
+  {
+    "id": "math_001",
+    "question": "If $\\frac{1}{x} + \\frac{1}{y} = \\frac{1}{z}$, find the value of $y$ when $x = 10$ and $z = 39$. Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "-13.45; -13.45"
+  },
+  {
+    "id": "math_001",
+    "question": "If $\\frac{1}{x} + \\frac{1}{y} = \\frac{1}{z}$, find the value of $y$ when $x = 17$ and $z = 38$. Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "-30.76; -30.76"
+  },
+  {
+    "id": "math_001",
+    "question": "If $\\frac{1}{x} + \\frac{1}{y} = \\frac{1}{z}$, find the value of $y$ when $x = 14$ and $z = 34$. Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "-23.80; -23.80"
+  },
+  {
+    "id": "math_001",
+    "question": "If $\\frac{1}{x} + \\frac{1}{y} = \\frac{1}{z}$, find the value of $y$ when $x = 27$ and $z = 33$. Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "-148.50; -148.50"
+  },
+  {
+    "id": "math_001",
+    "question": "If $\\frac{1}{x} + \\frac{1}{y} = \\frac{1}{z}$, find the value of $y$ when $x = 28$ and $z = 44$. Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "-77.00; -77.00"
+  },
+  {
+    "id": "math_002",
+    "question": "A ball is dropped straight down from a height of 12 feet. If it bounces back each time to a height one-half the height from which it last fell, how far will the ball have traveled when it hits the floor for the 1st time, in feet?",
+    "answer": "12"
+  },
+  {
+    "id": "math_002",
+    "question": "A ball is dropped straight down from a height of 14 feet. If it bounces back each time to a height one-half the height from which it last fell, how far will the ball have traveled when it hits the floor for the 4th time, in feet?",
+    "answer": "38.5"
+  },
+  {
+    "id": "math_002",
+    "question": "A ball is dropped straight down from a height of 24 feet. If it bounces back each time to a height one-half the height from which it last fell, how far will the ball have traveled when it hits the floor for the 9th time, in feet?",
+    "answer": "71.8125"
+  },
+  {
+    "id": "math_002",
+    "question": "A ball is dropped straight down from a height of 10 feet. If it bounces back each time to a height one-half the height from which it last fell, how far will the ball have traveled when it hits the floor for the 9th time, in feet?",
+    "answer": "29.921875"
+  },
+  {
+    "id": "math_002",
+    "question": "A ball is dropped straight down from a height of 22 feet. If it bounces back each time to a height one-half the height from which it last fell, how far will the ball have traveled when it hits the floor for the 9th time, in feet?",
+    "answer": "65.828125"
+  },
+  {
+    "id": "math_003",
+    "question": "Find the least value of $b$ such that $3b^2 + 3b + 0 \\le 0$. Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "-1.00; -1.00"
+  },
+  {
+    "id": "math_003",
+    "question": "Find the least value of $b$ such that $5b^2 + -6b + -4 \\le 0$. Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "-0.48; -0.48"
+  },
+  {
+    "id": "math_003",
+    "question": "Find the least value of $b$ such that $6b^2 + -7b + -8 \\le 0$. Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "-0.71; -0.71"
+  },
+  {
+    "id": "math_003",
+    "question": "Find the least value of $b$ such that $7b^2 + -7b + 1 \\le 0$. Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "0.17; 0.17"
+  },
+  {
+    "id": "math_003",
+    "question": "Find the least value of $b$ such that $6b^2 + 9b + -2 \\le 0$. Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "-1.70; -1.70"
+  },
+  {
+    "id": "math_004",
+    "question": "If the fourth term of an arithmetic sequence is $118$ and the eighth term is $392$, what is the sixth term? Only final answer should be rounded to one decimal places but intermediate results should not.",
+    "answer": "255.0; 255.0"
+  },
+  {
+    "id": "math_004",
+    "question": "If the fourth term of an arithmetic sequence is $32$ and the eighth term is $225$, what is the sixth term? Only final answer should be rounded to one decimal places but intermediate results should not.",
+    "answer": "128.5; 128.5"
+  },
+  {
+    "id": "math_004",
+    "question": "If the fourth term of an arithmetic sequence is $21$ and the eighth term is $303$, what is the sixth term? Only final answer should be rounded to one decimal places but intermediate results should not.",
+    "answer": "162.0; 162.0"
+  },
+  {
+    "id": "math_004",
+    "question": "If the fourth term of an arithmetic sequence is $76$ and the eighth term is $500$, what is the sixth term? Only final answer should be rounded to one decimal places but intermediate results should not.",
+    "answer": "288.0; 288.0"
+  },
+  {
+    "id": "math_004",
+    "question": "If the fourth term of an arithmetic sequence is $161$ and the eighth term is $477$, what is the sixth term? Only final answer should be rounded to one decimal places but intermediate results should not.",
+    "answer": "319.0; 319.0"
+  },
+  {
+    "id": "math_005",
+    "question": "A Senate committee has 4 Democrats and 3 Republicans.  In how many distinguishable ways can they sit around a circular table if all the members of each party all sit next to each other?  (If the table is rotated, it should be counted as the same seating.)",
+    "answer": "144"
+  },
+  {
+    "id": "math_005",
+    "question": "A Senate committee has 6 Democrats and 7 Republicans.  In how many distinguishable ways can they sit around a circular table if all the members of each party all sit next to each other?  (If the table is rotated, it should be counted as the same seating.)",
+    "answer": "3628800"
+  },
+  {
+    "id": "math_005",
+    "question": "A Senate committee has 4 Democrats and 6 Republicans.  In how many distinguishable ways can they sit around a circular table if all the members of each party all sit next to each other?  (If the table is rotated, it should be counted as the same seating.)",
+    "answer": "17280"
+  },
+  {
+    "id": "math_005",
+    "question": "A Senate committee has 4 Democrats and 9 Republicans.  In how many distinguishable ways can they sit around a circular table if all the members of each party all sit next to each other?  (If the table is rotated, it should be counted as the same seating.)",
+    "answer": "8709120"
+  },
+  {
+    "id": "math_005",
+    "question": "A Senate committee has 7 Democrats and 10 Republicans.  In how many distinguishable ways can they sit around a circular table if all the members of each party all sit next to each other?  (If the table is rotated, it should be counted as the same seating.)",
+    "answer": "18289152000"
+  },
+  {
+    "id": "math_006",
+    "question": "There are 33 men and 20 women in the Town Library Club.  They wish to form a 7-person steering committee with 3 men and 4 women.  In how many ways can they form the committee?",
+    "answer": "26434320"
+  },
+  {
+    "id": "math_006",
+    "question": "There are 23 men and 32 women in the Town Library Club.  They wish to form a 7-person steering committee with 3 men and 4 women.  In how many ways can they form the committee?",
+    "answer": "63685160"
+  },
+  {
+    "id": "math_006",
+    "question": "There are 27 men and 52 women in the Town Library Club.  They wish to form a 7-person steering committee with 3 men and 4 women.  In how many ways can they form the committee?",
+    "answer": "791870625"
+  },
+  {
+    "id": "math_006",
+    "question": "There are 53 men and 54 women in the Town Library Club.  They wish to form a 7-person steering committee with 3 men and 4 women.  In how many ways can they form the committee?",
+    "answer": "7408495926"
+  },
+  {
+    "id": "math_006",
+    "question": "There are 14 men and 51 women in the Town Library Club.  They wish to form a 7-person steering committee with 3 men and 4 women.  In how many ways can they form the committee?",
+    "answer": "90963600"
+  },
+  {
+    "id": "math_007",
+    "question": "How many different rectangles are in the figure? [asy]\ndefaultpen(linewidth(0.8));\ndraw((0,0)--(0,13.684614250989874)--(20.688161958433312,13.684614250989874)--(20.688161958433312,0)--cycle);\ndraw((0,1.2290480719641044)--(20.688161958433312,1.2290480719641044));\ndraw((1.8050458007712145,13.684614250989874)--(1.8050458007712145,0));\n[/asy]",
+    "answer": "9"
+  },
+  {
+    "id": "math_007",
+    "question": "How many different rectangles are in the figure? [asy]\ndefaultpen(linewidth(0.8));\ndraw((0,0)--(0,13.913136124185545)--(16.267740875975704,13.913136124185545)--(16.267740875975704,0)--cycle);\ndraw((0,6.212626544054141)--(16.267740875975704,6.212626544054141));\ndraw((8.395631901060664,13.913136124185545)--(8.395631901060664,0));\n[/asy]",
+    "answer": "9"
+  },
+  {
+    "id": "math_007",
+    "question": "How many different rectangles are in the figure? [asy]\ndefaultpen(linewidth(0.8));\ndraw((0,0)--(0,14.139630319525507)--(20.458851852587397,14.139630319525507)--(20.458851852587397,0)--cycle);\ndraw((0,5.747013811652258)--(20.458851852587397,5.747013811652258));\ndraw((7.897822883602477,14.139630319525507)--(7.897822883602477,0));\n[/asy]",
+    "answer": "9"
+  },
+  {
+    "id": "math_007",
+    "question": "How many different rectangles are in the figure? [asy]\ndefaultpen(linewidth(0.8));\ndraw((0,0)--(0,12.509526293676464)--(16.36199644371361,12.509526293676464)--(16.36199644371361,0)--cycle);\ndraw((0,2.755782157533738)--(16.36199644371361,2.755782157533738));\ndraw((2.152841319348261,12.509526293676464)--(2.152841319348261,0));\n[/asy]",
+    "answer": "9"
+  },
+  {
+    "id": "math_007",
+    "question": "How many different rectangles are in the figure? [asy]\ndefaultpen(linewidth(0.8));\ndraw((0,0)--(0,16.596409030731973)--(12.792079364362964,16.596409030731973)--(12.792079364362964,0)--cycle);\ndraw((0,7.381619286506536)--(12.792079364362964,7.381619286506536));\ndraw((8.529114345099137,16.596409030731973)--(8.529114345099137,0));\n[/asy]",
+    "answer": "9"
+  },
+  {
+    "id": "math_008",
+    "question": "The vertex of the parabola described by the equation $y=7x^2+-2x+10$ is $(m,n)$. What is $m+n$? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "10.00"
+  },
+  {
+    "id": "math_008",
+    "question": "The vertex of the parabola described by the equation $y=3x^2+-5x+4$ is $(m,n)$. What is $m+n$? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "2.75"
+  },
+  {
+    "id": "math_008",
+    "question": "The vertex of the parabola described by the equation $y=-10x^2+-2x+6$ is $(m,n)$. What is $m+n$? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "6.00"
+  },
+  {
+    "id": "math_008",
+    "question": "The vertex of the parabola described by the equation $y=-5x^2+6x+-7$ is $(m,n)$. What is $m+n$? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "-4.60"
+  },
+  {
+    "id": "math_008",
+    "question": "The vertex of the parabola described by the equation $y=10x^2+-1x+10$ is $(m,n)$. What is $m+n$? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "10.03"
+  },
+  {
+    "id": "math_009",
+    "question": "The two endpoints of a segment are at $(1,-5)$ and $(7,6)$. What is the sum of the coordinates of the midpoint of the segment?",
+    "answer": "4.5"
+  },
+  {
+    "id": "math_009",
+    "question": "The two endpoints of a segment are at $(-10,9)$ and $(0,5)$. What is the sum of the coordinates of the midpoint of the segment?",
+    "answer": "2"
+  },
+  {
+    "id": "math_009",
+    "question": "The two endpoints of a segment are at $(-10,-7)$ and $(1,-1)$. What is the sum of the coordinates of the midpoint of the segment?",
+    "answer": "-8.5"
+  },
+  {
+    "id": "math_009",
+    "question": "The two endpoints of a segment are at $(-3,-9)$ and $(-3,8)$. What is the sum of the coordinates of the midpoint of the segment?",
+    "answer": "-3.5"
+  },
+  {
+    "id": "math_009",
+    "question": "The two endpoints of a segment are at $(-8,-8)$ and $(5,-8)$. What is the sum of the coordinates of the midpoint of the segment?",
+    "answer": "-9.5"
+  },
+  {
+    "id": "math_010",
+    "question": "Let $a$ and $b$ be the solutions of the equation $7x^2-42x-42=0$. What is the value of $(2a-3)(4b-6)$?",
+    "answer": "-102"
+  },
+  {
+    "id": "math_010",
+    "question": "Let $a$ and $b$ be the solutions of the equation $5x^2+35x-25=0$. What is the value of $(2a-3)(4b-6)$?",
+    "answer": "62"
+  },
+  {
+    "id": "math_010",
+    "question": "Let $a$ and $b$ be the solutions of the equation $-2x^2-12x-18=0$. What is the value of $(2a-3)(4b-6)$?",
+    "answer": "162"
+  },
+  {
+    "id": "math_010",
+    "question": "Let $a$ and $b$ be the solutions of the equation $3x^2-12x+21=0$. What is the value of $(2a-3)(4b-6)$?",
+    "answer": "26"
+  },
+  {
+    "id": "math_010",
+    "question": "Let $a$ and $b$ be the solutions of the equation $-4x^2+4x-8=0$. What is the value of $(2a-3)(4b-6)$?",
+    "answer": "22"
+  },
+  {
+    "id": "math_011",
+    "question": "Ben flips a fair nickel 6 times. What is the probability that Ben flips ['Head', 'Head', 'Head', 'Head', 'Head', 'Head'], in that order? Express your answer as a common fraction.",
+    "answer": "\\frac{1}{64}"
+  },
+  {
+    "id": "math_011",
+    "question": "Ben flips a fair nickel 4 times. What is the probability that Ben flips ['Head', 'Head', 'Tail', 'Head'], in that order? Express your answer as a common fraction.",
+    "answer": "\\frac{1}{16}"
+  },
+  {
+    "id": "math_011",
+    "question": "Ben flips a fair nickel 9 times. What is the probability that Ben flips ['Head', 'Tail', 'Tail', 'Head', 'Head', 'Tail', 'Head', 'Tail', 'Tail'], in that order? Express your answer as a common fraction.",
+    "answer": "\\frac{1}{512}"
+  },
+  {
+    "id": "math_011",
+    "question": "Ben flips a fair nickel 4 times. What is the probability that Ben flips ['Head', 'Head', 'Tail', 'Tail'], in that order? Express your answer as a common fraction.",
+    "answer": "\\frac{1}{16}"
+  },
+  {
+    "id": "math_011",
+    "question": "Ben flips a fair nickel 7 times. What is the probability that Ben flips ['Tail', 'Tail', 'Head', 'Head', 'Head', 'Tail', 'Tail'], in that order? Express your answer as a common fraction.",
+    "answer": "\\frac{1}{128}"
+  },
+  {
+    "id": "math_012",
+    "question": "In how many ways can we seat 11 people at a round table if John and Sam insist on sitting next to each other? (Two seatings are equivalent if one is a rotation of the other.)",
+    "answer": "725760"
+  },
+  {
+    "id": "math_012",
+    "question": "In how many ways can we seat 10 people at a round table if John and Sam insist on sitting next to each other? (Two seatings are equivalent if one is a rotation of the other.)",
+    "answer": "80640"
+  },
+  {
+    "id": "math_012",
+    "question": "In how many ways can we seat 18 people at a round table if John and Sam insist on sitting next to each other? (Two seatings are equivalent if one is a rotation of the other.)",
+    "answer": "41845579776000"
+  },
+  {
+    "id": "math_012",
+    "question": "In how many ways can we seat 8 people at a round table if John and Sam insist on sitting next to each other? (Two seatings are equivalent if one is a rotation of the other.)",
+    "answer": "1440"
+  },
+  {
+    "id": "math_012",
+    "question": "In how many ways can we seat 17 people at a round table if John and Sam insist on sitting next to each other? (Two seatings are equivalent if one is a rotation of the other.)",
+    "answer": "2615348736000"
+  },
+  {
+    "id": "math_013",
+    "question": "Each row of the Misty Moon Amphitheater has 34 seats. Rows 8 through 11 are reserved for a youth club. How many seats are reserved for this club?",
+    "answer": "136"
+  },
+  {
+    "id": "math_013",
+    "question": "Each row of the Misty Moon Amphitheater has 21 seats. Rows 18 through 22 are reserved for a youth club. How many seats are reserved for this club?",
+    "answer": "105"
+  },
+  {
+    "id": "math_013",
+    "question": "Each row of the Misty Moon Amphitheater has 22 seats. Rows 18 through 19 are reserved for a youth club. How many seats are reserved for this club?",
+    "answer": "44"
+  },
+  {
+    "id": "math_013",
+    "question": "Each row of the Misty Moon Amphitheater has 33 seats. Rows 8 through 14 are reserved for a youth club. How many seats are reserved for this club?",
+    "answer": "231"
+  },
+  {
+    "id": "math_013",
+    "question": "Each row of the Misty Moon Amphitheater has 26 seats. Rows 16 through 32 are reserved for a youth club. How many seats are reserved for this club?",
+    "answer": "442"
+  },
+  {
+    "id": "math_014",
+    "question": "How many integers between 268 and 468 are perfect squares?",
+    "answer": "5"
+  },
+  {
+    "id": "math_014",
+    "question": "How many integers between 102 and 302 are perfect squares?",
+    "answer": "7"
+  },
+  {
+    "id": "math_014",
+    "question": "How many integers between 371 and 571 are perfect squares?",
+    "answer": "4"
+  },
+  {
+    "id": "math_014",
+    "question": "How many integers between 392 and 592 are perfect squares?",
+    "answer": "5"
+  },
+  {
+    "id": "math_014",
+    "question": "How many integers between 669 and 869 are perfect squares?",
+    "answer": "4"
+  },
+  {
+    "id": "math_015",
+    "question": "In how many ways can 4 girls and 6 boys sit in a row if 1 boys insist on sitting next to each other?",
+    "answer": "3628800"
+  },
+  {
+    "id": "math_015",
+    "question": "In how many ways can 9 girls and 6 boys sit in a row if 3 boys insist on sitting next to each other?",
+    "answer": "37362124800"
+  },
+  {
+    "id": "math_015",
+    "question": "In how many ways can 1 girls and 6 boys sit in a row if 1 boys insist on sitting next to each other?",
+    "answer": "5040"
+  },
+  {
+    "id": "math_015",
+    "question": "In how many ways can 8 girls and 10 boys sit in a row if 5 boys insist on sitting next to each other?",
+    "answer": "10461394944000"
+  },
+  {
+    "id": "math_015",
+    "question": "In how many ways can 3 girls and 6 boys sit in a row if 1 boys insist on sitting next to each other?",
+    "answer": "362880"
+  },
+  {
+    "id": "math_016",
+    "question": "For an item in the store, the popularity is inversely proportional to its cost. If 86 customers buy this item that costs $\\$$18, according to the above theory, how many customers at most would buy this item that costs $\\$$48?",
+    "answer": "32"
+  },
+  {
+    "id": "math_016",
+    "question": "For an item in the store, the popularity is inversely proportional to its cost. If 61 customers buy this item that costs $\\$$25, according to the above theory, how many customers at most would buy this item that costs $\\$$97?",
+    "answer": "15"
+  },
+  {
+    "id": "math_016",
+    "question": "For an item in the store, the popularity is inversely proportional to its cost. If 41 customers buy this item that costs $\\$$84, according to the above theory, how many customers at most would buy this item that costs $\\$$85?",
+    "answer": "40"
+  },
+  {
+    "id": "math_016",
+    "question": "For an item in the store, the popularity is inversely proportional to its cost. If 89 customers buy this item that costs $\\$$20, according to the above theory, how many customers at most would buy this item that costs $\\$$73?",
+    "answer": "24"
+  },
+  {
+    "id": "math_016",
+    "question": "For an item in the store, the popularity is inversely proportional to its cost. If 94 customers buy this item that costs $\\$$84, according to the above theory, how many customers at most would buy this item that costs $\\$$100?",
+    "answer": "78"
+  },
+  {
+    "id": "math_017",
+    "question": "Compute $\\cos 133^\\circ$. Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "-0.68; -0.68"
+  },
+  {
+    "id": "math_017",
+    "question": "Compute $\\cos 104^\\circ$. Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "-0.24; -0.24"
+  },
+  {
+    "id": "math_017",
+    "question": "Compute $\\cos 342^\\circ$. Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "0.95; 0.95"
+  },
+  {
+    "id": "math_017",
+    "question": "Compute $\\cos 160^\\circ$. Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "-0.94; -0.94"
+  },
+  {
+    "id": "math_017",
+    "question": "Compute $\\cos 122^\\circ$. Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "-0.53; -0.53"
+  },
+  {
+    "id": "math_018",
+    "question": "Two sides of scalene $\\bigtriangleup ABC$ measure $7$ centimeters and $12$ centimeters. How many different whole centimeter lengths are possible for the third side?",
+    "answer": "11"
+  },
+  {
+    "id": "math_018",
+    "question": "Two sides of scalene $\\bigtriangleup ABC$ measure $17$ centimeters and $13$ centimeters. How many different whole centimeter lengths are possible for the third side?",
+    "answer": "23"
+  },
+  {
+    "id": "math_018",
+    "question": "Two sides of scalene $\\bigtriangleup ABC$ measure $5$ centimeters and $3$ centimeters. How many different whole centimeter lengths are possible for the third side?",
+    "answer": "3"
+  },
+  {
+    "id": "math_018",
+    "question": "Two sides of scalene $\\bigtriangleup ABC$ measure $17$ centimeters and $6$ centimeters. How many different whole centimeter lengths are possible for the third side?",
+    "answer": "10"
+  },
+  {
+    "id": "math_018",
+    "question": "Two sides of scalene $\\bigtriangleup ABC$ measure $5$ centimeters and $20$ centimeters. How many different whole centimeter lengths are possible for the third side?",
+    "answer": "8"
+  },
+  {
+    "id": "math_019",
+    "question": "How many units are in the sum of the lengths of the three altitudes in a triangle with sides $41,$ $57,$ and $46$? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "118.81; 118.81"
+  },
+  {
+    "id": "math_019",
+    "question": "How many units are in the sum of the lengths of the three altitudes in a triangle with sides $30,$ $66,$ and $79$? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "117.26; 117.26"
+  },
+  {
+    "id": "math_019",
+    "question": "How many units are in the sum of the lengths of the three altitudes in a triangle with sides $100,$ $48,$ and $88$? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "178.24; 178.24"
+  },
+  {
+    "id": "math_019",
+    "question": "How many units are in the sum of the lengths of the three altitudes in a triangle with sides $95,$ $80,$ and $48$? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "168.27; 168.27"
+  },
+  {
+    "id": "math_019",
+    "question": "How many units are in the sum of the lengths of the three altitudes in a triangle with sides $43,$ $24,$ and $23$? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "44.21; 44.21"
+  },
+  {
+    "id": "math_020",
+    "question": "Points $A(9,-4)$ and $B(0,-4)$ are the endpoints of a diameter of a circle graphed in a coordinate plane. How many square units are in the area of the circle? Express your answer in terms of $\\pi$ and its coefficient should be rounded to one decimal places.",
+    "answer": "20.3\\pi; 20.2\\pi"
+  },
+  {
+    "id": "math_020",
+    "question": "Points $A(10,-2)$ and $B(6,5)$ are the endpoints of a diameter of a circle graphed in a coordinate plane. How many square units are in the area of the circle? Express your answer in terms of $\\pi$ and its coefficient should be rounded to one decimal places.",
+    "answer": "16.3\\pi; 16.2\\pi"
+  },
+  {
+    "id": "math_020",
+    "question": "Points $A(-2,-9)$ and $B(-8,10)$ are the endpoints of a diameter of a circle graphed in a coordinate plane. How many square units are in the area of the circle? Express your answer in terms of $\\pi$ and its coefficient should be rounded to one decimal places.",
+    "answer": "99.3\\pi; 99.2\\pi"
+  },
+  {
+    "id": "math_020",
+    "question": "Points $A(3,-2)$ and $B(-9,-10)$ are the endpoints of a diameter of a circle graphed in a coordinate plane. How many square units are in the area of the circle? Express your answer in terms of $\\pi$ and its coefficient should be rounded to one decimal places.",
+    "answer": "52.0\\pi; 52.0\\pi"
+  },
+  {
+    "id": "math_020",
+    "question": "Points $A(0,-6)$ and $B(10,-2)$ are the endpoints of a diameter of a circle graphed in a coordinate plane. How many square units are in the area of the circle? Express your answer in terms of $\\pi$ and its coefficient should be rounded to one decimal places.",
+    "answer": "29.0\\pi; 29.0\\pi"
+  },
+  {
+    "id": "math_021",
+    "question": "An isosceles trapezoid has sides of length 10 cm, 11 cm, 20 cm, and 11 cm. What is the area of this trapezoid, in square centimeters? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "146.97"
+  },
+  {
+    "id": "math_021",
+    "question": "An isosceles trapezoid has sides of length 10 cm, 8 cm, 15 cm, and 8 cm. What is the area of this trapezoid, in square centimeters? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "94.99"
+  },
+  {
+    "id": "math_021",
+    "question": "An isosceles trapezoid has sides of length 6 cm, 9 cm, 20 cm, and 9 cm. What is the area of this trapezoid, in square centimeters? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "73.54"
+  },
+  {
+    "id": "math_021",
+    "question": "An isosceles trapezoid has sides of length 10 cm, 10 cm, 15 cm, and 10 cm. What is the area of this trapezoid, in square centimeters? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "121.03"
+  },
+  {
+    "id": "math_021",
+    "question": "An isosceles trapezoid has sides of length 10 cm, 9 cm, 19 cm, and 9 cm. What is the area of this trapezoid, in square centimeters? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "113.02"
+  },
+  {
+    "id": "math_022",
+    "question": "In a 8 fluid ounce bottle of Vitamin Water, there are 116 calories. How many calories would be contained in a 12 fluid ounce bottle? Express your answer in decimal form.",
+    "answer": "174"
+  },
+  {
+    "id": "math_022",
+    "question": "In a 8 fluid ounce bottle of Vitamin Water, there are 105 calories. How many calories would be contained in a 12 fluid ounce bottle? Express your answer in decimal form.",
+    "answer": "157.5"
+  },
+  {
+    "id": "math_022",
+    "question": "In a 8 fluid ounce bottle of Vitamin Water, there are 139 calories. How many calories would be contained in a 12 fluid ounce bottle? Express your answer in decimal form.",
+    "answer": "208.5"
+  },
+  {
+    "id": "math_022",
+    "question": "In a 8 fluid ounce bottle of Vitamin Water, there are 146 calories. How many calories would be contained in a 12 fluid ounce bottle? Express your answer in decimal form.",
+    "answer": "219"
+  },
+  {
+    "id": "math_022",
+    "question": "In a 8 fluid ounce bottle of Vitamin Water, there are 145 calories. How many calories would be contained in a 12 fluid ounce bottle? Express your answer in decimal form.",
+    "answer": "217.5"
+  },
+  {
+    "id": "math_023",
+    "question": "Determine the coordinates of the point $P$ on the line $y=-3x+4$ such that $P$ is equidistant from the points $A(7,3)$ and $O(0, 0)$ (that is, so that $PA=PO$). Express your answer as an ordered pair $(a,b)$. Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "(-8.50,29.50)"
+  },
+  {
+    "id": "math_023",
+    "question": "Determine the coordinates of the point $P$ on the line $y=4x+1$ such that $P$ is equidistant from the points $A(-5,-5)$ and $O(0, 0)$ (that is, so that $PA=PO$). Express your answer as an ordered pair $(a,b)$. Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "(-1.20,-3.80)"
+  },
+  {
+    "id": "math_023",
+    "question": "Determine the coordinates of the point $P$ on the line $y=-4x+7$ such that $P$ is equidistant from the points $A(-2,-5)$ and $O(0, 0)$ (that is, so that $PA=PO$). Express your answer as an ordered pair $(a,b)$. Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "(2.75,-4.00)"
+  },
+  {
+    "id": "math_023",
+    "question": "Determine the coordinates of the point $P$ on the line $y=-2x+4$ such that $P$ is equidistant from the points $A(-9,5)$ and $O(0, 0)$ (that is, so that $PA=PO$). Express your answer as an ordered pair $(a,b)$. Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "(-1.74,7.47)"
+  },
+  {
+    "id": "math_023",
+    "question": "Determine the coordinates of the point $P$ on the line $y=2x+4$ such that $P$ is equidistant from the points $A(4,1)$ and $O(0, 0)$ (that is, so that $PA=PO$). Express your answer as an ordered pair $(a,b)$. Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "(0.75,5.50)"
+  },
+  {
+    "id": "math_024",
+    "question": "There is a six-sided hollow aluminum container in the shape of a rectangular prism. The container is $10^{''}$ by $9^{''}$ by $6^{''}$. Aluminum costs $\\$1.94$ per square inch. What is the cost of the aluminum used to make one container?",
+    "answer": "791.52"
+  },
+  {
+    "id": "math_024",
+    "question": "There is a six-sided hollow aluminum container in the shape of a rectangular prism. The container is $9^{''}$ by $10^{''}$ by $15^{''}$. Aluminum costs $\\$1.07$ per square inch. What is the cost of the aluminum used to make one container?",
+    "answer": "802.50"
+  },
+  {
+    "id": "math_024",
+    "question": "There is a six-sided hollow aluminum container in the shape of a rectangular prism. The container is $15^{''}$ by $13^{''}$ by $10^{''}$. Aluminum costs $\\$1.88$ per square inch. What is the cost of the aluminum used to make one container?",
+    "answer": "1786.00"
+  },
+  {
+    "id": "math_024",
+    "question": "There is a six-sided hollow aluminum container in the shape of a rectangular prism. The container is $6^{''}$ by $9^{''}$ by $7^{''}$. Aluminum costs $\\$1.20$ per square inch. What is the cost of the aluminum used to make one container?",
+    "answer": "381.60"
+  },
+  {
+    "id": "math_024",
+    "question": "There is a six-sided hollow aluminum container in the shape of a rectangular prism. The container is $9^{''}$ by $5^{''}$ by $6^{''}$. Aluminum costs $\\$1.23$ per square inch. What is the cost of the aluminum used to make one container?",
+    "answer": "317.34"
+  },
+  {
+    "id": "math_025",
+    "question": "A triangle is formed with edges along the line $y=x+4$, the $x$-axis, and the line $x=k$. If the area of the triangle is less than $24$, find the sum of all possible integer values of $k$.",
+    "answer": "-52"
+  },
+  {
+    "id": "math_025",
+    "question": "A triangle is formed with edges along the line $y=x+5$, the $x$-axis, and the line $x=k$. If the area of the triangle is less than $16$, find the sum of all possible integer values of $k$.",
+    "answer": "-55"
+  },
+  {
+    "id": "math_025",
+    "question": "A triangle is formed with edges along the line $y=x+2$, the $x$-axis, and the line $x=k$. If the area of the triangle is less than $19$, find the sum of all possible integer values of $k$.",
+    "answer": "-26"
+  },
+  {
+    "id": "math_025",
+    "question": "A triangle is formed with edges along the line $y=x+1$, the $x$-axis, and the line $x=k$. If the area of the triangle is less than $21$, find the sum of all possible integer values of $k$.",
+    "answer": "-13"
+  },
+  {
+    "id": "math_025",
+    "question": "A triangle is formed with edges along the line $y=x+1$, the $x$-axis, and the line $x=k$. If the area of the triangle is less than $23$, find the sum of all possible integer values of $k$.",
+    "answer": "-13"
+  },
+  {
+    "id": "math_026",
+    "question": "Triangle $AXY$ is similar to triangle $ZBC$. If $AX = 95$ cm, $ZB = 95$ cm and $ZC = 86$ cm, what is the length of segment $AY$, in centimeters?Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "86.00"
+  },
+  {
+    "id": "math_026",
+    "question": "Triangle $AXY$ is similar to triangle $ZBC$. If $AX = 26$ cm, $ZB = 47$ cm and $ZC = 56$ cm, what is the length of segment $AY$, in centimeters?Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "30.98"
+  },
+  {
+    "id": "math_026",
+    "question": "Triangle $AXY$ is similar to triangle $ZBC$. If $AX = 9$ cm, $ZB = 86$ cm and $ZC = 43$ cm, what is the length of segment $AY$, in centimeters?Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "4.50"
+  },
+  {
+    "id": "math_026",
+    "question": "Triangle $AXY$ is similar to triangle $ZBC$. If $AX = 80$ cm, $ZB = 41$ cm and $ZC = 85$ cm, what is the length of segment $AY$, in centimeters?Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "165.85"
+  },
+  {
+    "id": "math_026",
+    "question": "Triangle $AXY$ is similar to triangle $ZBC$. If $AX = 16$ cm, $ZB = 93$ cm and $ZC = 39$ cm, what is the length of segment $AY$, in centimeters?Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "6.71"
+  },
+  {
+    "id": "math_027",
+    "question": "A lattice point is a point whose coordinates are both integers. How many lattice points are on the boundary or inside the region bounded by $y=|x|$ and $y=-x^2+10.9$?",
+    "answer": "39"
+  },
+  {
+    "id": "math_027",
+    "question": "A lattice point is a point whose coordinates are both integers. How many lattice points are on the boundary or inside the region bounded by $y=|x|$ and $y=-x^2+13.8$?",
+    "answer": "58"
+  },
+  {
+    "id": "math_027",
+    "question": "A lattice point is a point whose coordinates are both integers. How many lattice points are on the boundary or inside the region bounded by $y=|x|$ and $y=-x^2+7.5$?",
+    "answer": "24"
+  },
+  {
+    "id": "math_027",
+    "question": "A lattice point is a point whose coordinates are both integers. How many lattice points are on the boundary or inside the region bounded by $y=|x|$ and $y=-x^2+14.4$?",
+    "answer": "65"
+  },
+  {
+    "id": "math_027",
+    "question": "A lattice point is a point whose coordinates are both integers. How many lattice points are on the boundary or inside the region bounded by $y=|x|$ and $y=-x^2+11.8$?",
+    "answer": "44"
+  },
+  {
+    "id": "math_028",
+    "question": "If $a+b=-5$, $b+c=9$, and $a+c=8$, what is the value of the product $abc$?",
+    "answer": "66"
+  },
+  {
+    "id": "math_028",
+    "question": "If $a+b=-1$, $b+c=2$, and $a+c=7$, what is the value of the product $abc$?",
+    "answer": "-30"
+  },
+  {
+    "id": "math_028",
+    "question": "If $a+b=-10$, $b+c=-1$, and $a+c=-1$, what is the value of the product $abc$?",
+    "answer": "100"
+  },
+  {
+    "id": "math_028",
+    "question": "If $a+b=-4$, $b+c=3$, and $a+c=8$, what is the value of the product $abc$?",
+    "answer": "-40"
+  },
+  {
+    "id": "math_028",
+    "question": "If $a+b=9$, $b+c=10$, and $a+c=0$, what is the value of the product $abc$?",
+    "answer": "0"
+  },
+  {
+    "id": "math_029",
+    "question": "The complex numbers $a$ and $b$ satisfy\n\\[a \\overline{b} = 4.0 - 4.0i.\\]Find $\\overline{a} b.$",
+    "answer": "4 + 4i"
+  },
+  {
+    "id": "math_029",
+    "question": "The complex numbers $a$ and $b$ satisfy\n\\[a \\overline{b} = 6.0 + 5.0i.\\]Find $\\overline{a} b.$",
+    "answer": "6 - 5i"
+  },
+  {
+    "id": "math_029",
+    "question": "The complex numbers $a$ and $b$ satisfy\n\\[a \\overline{b} = -5.0 - 8.0i.\\]Find $\\overline{a} b.$",
+    "answer": "-5 + 8i"
+  },
+  {
+    "id": "math_029",
+    "question": "The complex numbers $a$ and $b$ satisfy\n\\[a \\overline{b} = -1.0 + 6.0i.\\]Find $\\overline{a} b.$",
+    "answer": "-1 - 6i"
+  },
+  {
+    "id": "math_029",
+    "question": "The complex numbers $a$ and $b$ satisfy\n\\[a \\overline{b} = 10.0 + 9.0i.\\]Find $\\overline{a} b.$",
+    "answer": "10 - 9i"
+  },
+  {
+    "id": "math_030",
+    "question": "Given that $$(m+n+p)(mn+mp+np)=123$$ and that $$m^2(n+p)+n^2(m+p)+p^2(m+n)=96$$ for real numbers $m$, $n$, and $p$, what is the value of $mnp$?",
+    "answer": "9"
+  },
+  {
+    "id": "math_030",
+    "question": "Given that $$(m+n+p)(mn+mp+np)=71$$ and that $$m^2(n+p)+n^2(m+p)+p^2(m+n)=38$$ for real numbers $m$, $n$, and $p$, what is the value of $mnp$?",
+    "answer": "11"
+  },
+  {
+    "id": "math_030",
+    "question": "Given that $$(m+n+p)(mn+mp+np)=52$$ and that $$m^2(n+p)+n^2(m+p)+p^2(m+n)=28$$ for real numbers $m$, $n$, and $p$, what is the value of $mnp$?",
+    "answer": "8"
+  },
+  {
+    "id": "math_030",
+    "question": "Given that $$(m+n+p)(mn+mp+np)=21$$ and that $$m^2(n+p)+n^2(m+p)+p^2(m+n)=15$$ for real numbers $m$, $n$, and $p$, what is the value of $mnp$?",
+    "answer": "2"
+  },
+  {
+    "id": "math_030",
+    "question": "Given that $$(m+n+p)(mn+mp+np)=97$$ and that $$m^2(n+p)+n^2(m+p)+p^2(m+n)=70$$ for real numbers $m$, $n$, and $p$, what is the value of $mnp$?",
+    "answer": "9"
+  },
+  {
+    "id": "math_031",
+    "question": "In the complex plane, what is the length of the diagonal of the square with vertices $(6+61j)$, $(6-51j)$, $(47-51j)$, and $(47+61j)$? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "119.27; 119.27"
+  },
+  {
+    "id": "math_031",
+    "question": "In the complex plane, what is the length of the diagonal of the square with vertices $(83+78j)$, $(83+26j)$, $(-2+26j)$, and $(-2+78j)$? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "99.64; 99.64"
+  },
+  {
+    "id": "math_031",
+    "question": "In the complex plane, what is the length of the diagonal of the square with vertices $(2-38j)$, $(2+67j)$, $(-63+67j)$, and $(-63-38j)$? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "123.49; 123.49"
+  },
+  {
+    "id": "math_031",
+    "question": "In the complex plane, what is the length of the diagonal of the square with vertices $(76-99j)$, $(76+97j)$, $(92+97j)$, and $(92-99j)$? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "196.65; 196.65"
+  },
+  {
+    "id": "math_031",
+    "question": "In the complex plane, what is the length of the diagonal of the square with vertices $(-73+99j)$, $(-73-44j)$, $(8-44j)$, and $(8+99j)$? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "164.35; 164.35"
+  },
+  {
+    "id": "math_032",
+    "question": "Let $f(x) = 9x^8 + bx^6 + cx^4. If $f(8) = 6,$ then find $f(-8).$",
+    "answer": "6"
+  },
+  {
+    "id": "math_032",
+    "question": "Let $f(x) = 5x^10 + bx^6 + cx^4. If $f(9) = 16,$ then find $f(-9).$",
+    "answer": "16"
+  },
+  {
+    "id": "math_032",
+    "question": "Let $f(x) = 5x^9 + bx^7 + cx^1. If $f(4) = 9,$ then find $f(-4).$",
+    "answer": "-9"
+  },
+  {
+    "id": "math_032",
+    "question": "Let $f(x) = 3x^8 + bx^2 + cx^0. If $f(4) = 13,$ then find $f(-4).$",
+    "answer": "13"
+  },
+  {
+    "id": "math_032",
+    "question": "Let $f(x) = 7x^7 + bx^1 + cx^-1. If $f(6) = 18,$ then find $f(-6).$",
+    "answer": "-18"
+  },
+  {
+    "id": "math_033",
+    "question": "What is $2 + 3 + 4 + \\cdots + 73 + 74 + 75$?",
+    "answer": "2849"
+  },
+  {
+    "id": "math_033",
+    "question": "What is $14 + 15 + 16 + \\cdots + 96 + 97 + 98$?",
+    "answer": "4760"
+  },
+  {
+    "id": "math_033",
+    "question": "What is $19 + 20 + 21 + \\cdots + 78 + 79 + 80$?",
+    "answer": "3069"
+  },
+  {
+    "id": "math_033",
+    "question": "What is $19 + 20 + 21 + \\cdots + 101 + 102 + 103$?",
+    "answer": "5185"
+  },
+  {
+    "id": "math_033",
+    "question": "What is $16 + 17 + 18 + \\cdots + 74 + 75 + 76$?",
+    "answer": "2806"
+  },
+  {
+    "id": "math_034",
+    "question": "Find the maximum value of\n\\[f(x) = 13x - 14x^2 - 69 \\]. Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "-65.98; -65.98"
+  },
+  {
+    "id": "math_034",
+    "question": "Find the maximum value of\n\\[f(x) = 18x - 20x^2 - 29 \\]. Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "-24.95; -24.95"
+  },
+  {
+    "id": "math_034",
+    "question": "Find the maximum value of\n\\[f(x) = 16x - 8x^2 - 35 \\]. Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "-27.00; -27.00"
+  },
+  {
+    "id": "math_034",
+    "question": "Find the maximum value of\n\\[f(x) = 14x - 16x^2 - 4 \\]. Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "-0.94; -0.94"
+  },
+  {
+    "id": "math_034",
+    "question": "Find the maximum value of\n\\[f(x) = 13x - 11x^2 - 86 \\]. Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "-82.16; -82.16"
+  },
+  {
+    "id": "math_035",
+    "question": "Evaluate $\\left\\lceil\\sqrt{45}\\right\\rceil - \\left\\lfloor\\sqrt{27}\\right\\rfloor$.",
+    "answer": "2"
+  },
+  {
+    "id": "math_035",
+    "question": "Evaluate $\\left\\lceil\\sqrt{54}\\right\\rceil - \\left\\lfloor\\sqrt{30}\\right\\rfloor$.",
+    "answer": "3"
+  },
+  {
+    "id": "math_035",
+    "question": "Evaluate $\\left\\lceil\\sqrt{44}\\right\\rceil - \\left\\lfloor\\sqrt{20}\\right\\rfloor$.",
+    "answer": "3"
+  },
+  {
+    "id": "math_035",
+    "question": "Evaluate $\\left\\lceil\\sqrt{57}\\right\\rceil - \\left\\lfloor\\sqrt{1}\\right\\rfloor$.",
+    "answer": "7"
+  },
+  {
+    "id": "math_035",
+    "question": "Evaluate $\\left\\lceil\\sqrt{52}\\right\\rceil - \\left\\lfloor\\sqrt{19}\\right\\rfloor$.",
+    "answer": "4"
+  },
+  {
+    "id": "math_036",
+    "question": "The first term of an arithmetic sequence is 19, another term of the sequence is 92 and all of the terms of the sequence are integers. How many distinct arithmetic sequences meet these three conditions?",
+    "answer": "2"
+  },
+  {
+    "id": "math_036",
+    "question": "The first term of an arithmetic sequence is 1, another term of the sequence is 55 and all of the terms of the sequence are integers. How many distinct arithmetic sequences meet these three conditions?",
+    "answer": "8"
+  },
+  {
+    "id": "math_036",
+    "question": "The first term of an arithmetic sequence is 21, another term of the sequence is 77 and all of the terms of the sequence are integers. How many distinct arithmetic sequences meet these three conditions?",
+    "answer": "8"
+  },
+  {
+    "id": "math_036",
+    "question": "The first term of an arithmetic sequence is 5, another term of the sequence is 79 and all of the terms of the sequence are integers. How many distinct arithmetic sequences meet these three conditions?",
+    "answer": "4"
+  },
+  {
+    "id": "math_036",
+    "question": "The first term of an arithmetic sequence is 6, another term of the sequence is 53 and all of the terms of the sequence are integers. How many distinct arithmetic sequences meet these three conditions?",
+    "answer": "2"
+  },
+  {
+    "id": "math_037",
+    "question": "Evaluate \\[x^4 + x^3y + x^2y^2 + xy^3 + y^4\\]when $x = 6$ and $y = 4$.",
+    "answer": "3376"
+  },
+  {
+    "id": "math_037",
+    "question": "Evaluate \\[x^4 + x^3y + x^2y^2 + xy^3 + y^4\\]when $x = 8$ and $y = 6$.",
+    "answer": "12496"
+  },
+  {
+    "id": "math_037",
+    "question": "Evaluate \\[x^4 + x^3y + x^2y^2 + xy^3 + y^4\\]when $x = 6$ and $y = 7$.",
+    "answer": "9031"
+  },
+  {
+    "id": "math_037",
+    "question": "Evaluate \\[x^4 + x^3y + x^2y^2 + xy^3 + y^4\\]when $x = 5$ and $y = 7$.",
+    "answer": "6841"
+  },
+  {
+    "id": "math_037",
+    "question": "Evaluate \\[x^4 + x^3y + x^2y^2 + xy^3 + y^4\\]when $x = 5$ and $y = 2$.",
+    "answer": "1031"
+  },
+  {
+    "id": "math_038",
+    "question": "How many units long is a segment whose endpoints are (1, -3) and (10, -8)? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "10.30"
+  },
+  {
+    "id": "math_038",
+    "question": "How many units long is a segment whose endpoints are (10, -9) and (-10, -3)? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "20.88"
+  },
+  {
+    "id": "math_038",
+    "question": "How many units long is a segment whose endpoints are (-4, -10) and (9, -6)? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "13.60"
+  },
+  {
+    "id": "math_038",
+    "question": "How many units long is a segment whose endpoints are (-3, -6) and (5, -7)? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "8.06"
+  },
+  {
+    "id": "math_038",
+    "question": "How many units long is a segment whose endpoints are (8, -4) and (4, -2)? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "4.47"
+  },
+  {
+    "id": "math_039",
+    "question": "Let $j(x)$ and $z(x)$ be odd functions.  Is $j(x) - z(x)$ even, odd, or neither?\n\nEnter \"odd\", \"even\", or \"neither\".",
+    "answer": "odd"
+  },
+  {
+    "id": "math_039",
+    "question": "Let $e(x)$ and $o(x)$ be odd functions.  Is $e(x) * o(x)$ even, odd, or neither?\n\nEnter \"odd\", \"even\", or \"neither\".",
+    "answer": "even"
+  },
+  {
+    "id": "math_039",
+    "question": "Let $j(x)$ and $y(x)$ be even functions.  Is $j(x) / y(x)$ even, odd, or neither?\n\nEnter \"odd\", \"even\", or \"neither\".",
+    "answer": "even"
+  },
+  {
+    "id": "math_039",
+    "question": "Let $l(x)$ and $q(x)$ be odd functions.  Is $l(x)^q(x)$ even, odd, or neither?\n\nEnter \"odd\", \"even\", or \"neither\".",
+    "answer": "neither"
+  },
+  {
+    "id": "math_039",
+    "question": "Let $l(x)$ and $y(x)$ be odd functions.  Is $l(x) + y(x)$ even, odd, or neither?\n\nEnter \"odd\", \"even\", or \"neither\".",
+    "answer": "odd"
+  },
+  {
+    "id": "math_040",
+    "question": "Three people are standing on a Cartesian coordinate plane. Robert is standing at point $(7, 3)$, Lucy at point $(1, -8)$, and Liz at point $(6, 10)$. How many units away is the farther person from Robert? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "12.53; 12.53"
+  },
+  {
+    "id": "math_040",
+    "question": "Three people are standing on a Cartesian coordinate plane. Robert is standing at point $(0, -10)$, Lucy at point $(3, 5)$, and Liz at point $(-7, 3)$. How many units away is the farther person from Robert? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "15.30; 15.30"
+  },
+  {
+    "id": "math_040",
+    "question": "Three people are standing on a Cartesian coordinate plane. Robert is standing at point $(1, 10)$, Lucy at point $(4, -6)$, and Liz at point $(3, -5)$. How many units away is the farther person from Robert? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "16.28; 16.28"
+  },
+  {
+    "id": "math_040",
+    "question": "Three people are standing on a Cartesian coordinate plane. Robert is standing at point $(6, 10)$, Lucy at point $(-2, 9)$, and Liz at point $(7, 5)$. How many units away is the farther person from Robert? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "8.06; 8.06"
+  },
+  {
+    "id": "math_040",
+    "question": "Three people are standing on a Cartesian coordinate plane. Robert is standing at point $(4, 3)$, Lucy at point $(8, -2)$, and Liz at point $(0, -3)$. How many units away is the farther person from Robert? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "7.21; 7.21"
+  },
+  {
+    "id": "math_041",
+    "question": "Compute the number $\\left( \\frac{r}{s} \\right)^15$ if $r$ and $s$ are non-zero numbers satisfying\n\\[\\frac{1}{r + s} = \\frac{1}{r} + \\frac{1}{s}.\\]",
+    "answer": "1"
+  },
+  {
+    "id": "math_041",
+    "question": "Compute the number $\\left( \\frac{r}{s} \\right)^24$ if $r$ and $s$ are non-zero numbers satisfying\n\\[\\frac{1}{r + s} = \\frac{1}{r} + \\frac{1}{s}.\\]",
+    "answer": "1"
+  },
+  {
+    "id": "math_041",
+    "question": "Compute the number $\\left( \\frac{r}{s} \\right)^12$ if $r$ and $s$ are non-zero numbers satisfying\n\\[\\frac{1}{r + s} = \\frac{1}{r} + \\frac{1}{s}.\\]",
+    "answer": "1"
+  },
+  {
+    "id": "math_041",
+    "question": "Compute the number $\\left( \\frac{r}{s} \\right)^30$ if $r$ and $s$ are non-zero numbers satisfying\n\\[\\frac{1}{r + s} = \\frac{1}{r} + \\frac{1}{s}.\\]",
+    "answer": "1"
+  },
+  {
+    "id": "math_041",
+    "question": "Compute the number $\\left( \\frac{r}{s} \\right)^21$ if $r$ and $s$ are non-zero numbers satisfying\n\\[\\frac{1}{r + s} = \\frac{1}{r} + \\frac{1}{s}.\\]",
+    "answer": "1"
+  },
+  {
+    "id": "math_042",
+    "question": "A rectangular box has volume 1.  Find the smallest possible surface area of the box.",
+    "answer": "6"
+  },
+  {
+    "id": "math_042",
+    "question": "A rectangular box has volume 512.  Find the smallest possible surface area of the box.",
+    "answer": "384"
+  },
+  {
+    "id": "math_042",
+    "question": "A rectangular box has volume 216.  Find the smallest possible surface area of the box.",
+    "answer": "216"
+  },
+  {
+    "id": "math_042",
+    "question": "A rectangular box has volume 27.  Find the smallest possible surface area of the box.",
+    "answer": "54"
+  },
+  {
+    "id": "math_042",
+    "question": "A rectangular box has volume 64.  Find the smallest possible surface area of the box.",
+    "answer": "96"
+  },
+  {
+    "id": "math_043",
+    "question": "Find the coefficient of $x^{49}$ in the expansion of\n\\[(x + 1)(x + 3)(x + 5) \\dotsm (x + 63)(x + 65)(x + 67).\\]",
+    "answer": "1156"
+  },
+  {
+    "id": "math_043",
+    "question": "Find the coefficient of $x^{49}$ in the expansion of\n\\[(x + 1)(x + 3)(x + 5) \\dotsm (x + 67)(x + 69)(x + 71).\\]",
+    "answer": "1296"
+  },
+  {
+    "id": "math_043",
+    "question": "Find the coefficient of $x^{49}$ in the expansion of\n\\[(x + 1)(x + 3)(x + 5) \\dotsm (x + 85)(x + 87)(x + 89).\\]",
+    "answer": "2025"
+  },
+  {
+    "id": "math_043",
+    "question": "Find the coefficient of $x^{49}$ in the expansion of\n\\[(x + 1)(x + 3)(x + 5) \\dotsm (x + 91)(x + 93)(x + 95).\\]",
+    "answer": "2304"
+  },
+  {
+    "id": "math_043",
+    "question": "Find the coefficient of $x^{49}$ in the expansion of\n\\[(x + 1)(x + 3)(x + 5) \\dotsm (x + 81)(x + 83)(x + 85).\\]",
+    "answer": "1849"
+  },
+  {
+    "id": "math_044",
+    "question": "Someone has $d$ dollars. She enters a mall with $6$ shops and a lottery stall. First she goes to the lottery and her money is doubled, then she goes into the first shop and spends $1024$ dollars. After that she alternates playing the lottery and getting her money doubled then going into a new shop and spending $\\$1024$ dollars. When she comes out of the last shop she has no money left. What is the minimum possible value of $d$?",
+    "answer": "1008"
+  },
+  {
+    "id": "math_044",
+    "question": "Someone has $d$ dollars. She enters a mall with $11$ shops and a lottery stall. First she goes to the lottery and her money is doubled, then she goes into the first shop and spends $4096$ dollars. After that she alternates playing the lottery and getting her money doubled then going into a new shop and spending $\\$4096$ dollars. When she comes out of the last shop she has no money left. What is the minimum possible value of $d$?",
+    "answer": "4094"
+  },
+  {
+    "id": "math_044",
+    "question": "Someone has $d$ dollars. She enters a mall with $12$ shops and a lottery stall. First she goes to the lottery and her money is doubled, then she goes into the first shop and spends $4096$ dollars. After that she alternates playing the lottery and getting her money doubled then going into a new shop and spending $\\$4096$ dollars. When she comes out of the last shop she has no money left. What is the minimum possible value of $d$?",
+    "answer": "4095"
+  },
+  {
+    "id": "math_044",
+    "question": "Someone has $d$ dollars. She enters a mall with $6$ shops and a lottery stall. First she goes to the lottery and her money is doubled, then she goes into the first shop and spends $2048$ dollars. After that she alternates playing the lottery and getting her money doubled then going into a new shop and spending $\\$2048$ dollars. When she comes out of the last shop she has no money left. What is the minimum possible value of $d$?",
+    "answer": "2016"
+  },
+  {
+    "id": "math_044",
+    "question": "Someone has $d$ dollars. She enters a mall with $8$ shops and a lottery stall. First she goes to the lottery and her money is doubled, then she goes into the first shop and spends $4096$ dollars. After that she alternates playing the lottery and getting her money doubled then going into a new shop and spending $\\$4096$ dollars. When she comes out of the last shop she has no money left. What is the minimum possible value of $d$?",
+    "answer": "4080"
+  },
+  {
+    "id": "math_045",
+    "question": "The domain of the function $p(x) = 6x^2 + 8x + 9$ is $(-\\infty,\\infty)$. What is the range? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "[6.33,\\infty)"
+  },
+  {
+    "id": "math_045",
+    "question": "The domain of the function $p(x) = 9x^2 + 6x + 7$ is $(-\\infty,\\infty)$. What is the range? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "[6.00,\\infty)"
+  },
+  {
+    "id": "math_045",
+    "question": "The domain of the function $p(x) = 9x^2 + 6x + 6$ is $(-\\infty,\\infty)$. What is the range? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "[5.00,\\infty)"
+  },
+  {
+    "id": "math_045",
+    "question": "The domain of the function $p(x) = 8x^2 + 5x + 5$ is $(-\\infty,\\infty)$. What is the range? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "[4.22,\\infty)"
+  },
+  {
+    "id": "math_045",
+    "question": "The domain of the function $p(x) = 5x^2 + 4x + 2$ is $(-\\infty,\\infty)$. What is the range? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "[1.20,\\infty)"
+  },
+  {
+    "id": "math_046",
+    "question": "What is the least value of $x$ that is a solution of $|{7x + -5}|=-4$? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "0.14"
+  },
+  {
+    "id": "math_046",
+    "question": "What is the least value of $x$ that is a solution of $|{-4x + 5}|=-2$? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "0.75"
+  },
+  {
+    "id": "math_046",
+    "question": "What is the least value of $x$ that is a solution of $|{8x + 6}|=9$? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "-1.88"
+  },
+  {
+    "id": "math_046",
+    "question": "What is the least value of $x$ that is a solution of $|{-1x + -7}|=-4$? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "-11.00"
+  },
+  {
+    "id": "math_046",
+    "question": "What is the least value of $x$ that is a solution of $|{-1x + -3}|=1$? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "-4.00"
+  },
+  {
+    "id": "math_047",
+    "question": "How many integers from $-100$ to $100$ are congruent to $0 \\pmod{2}?$",
+    "answer": "101"
+  },
+  {
+    "id": "math_047",
+    "question": "How many integers from $-100$ to $100$ are congruent to $0 \\pmod{10}?$",
+    "answer": "21"
+  },
+  {
+    "id": "math_047",
+    "question": "How many integers from $-100$ to $100$ are congruent to $2 \\pmod{3}?$",
+    "answer": "67"
+  },
+  {
+    "id": "math_047",
+    "question": "How many integers from $-100$ to $100$ are congruent to $2 \\pmod{11}?$",
+    "answer": "18"
+  },
+  {
+    "id": "math_047",
+    "question": "How many integers from $-100$ to $100$ are congruent to $3 \\pmod{17}?$",
+    "answer": "12"
+  },
+  {
+    "id": "math_048",
+    "question": "Let $d$ and $e$ denote the solutions of $8x^2 + 8x - 8=0$. What is the value of $(d-1)(e-1)$?? Only final answer should be rounded up to two decimal places.",
+    "answer": "1.00"
+  },
+  {
+    "id": "math_048",
+    "question": "Let $d$ and $e$ denote the solutions of $6x^2 + 3x - 1=0$. What is the value of $(d-1)(e-1)$?? Only final answer should be rounded up to two decimal places.",
+    "answer": "1.33"
+  },
+  {
+    "id": "math_048",
+    "question": "Let $d$ and $e$ denote the solutions of $5x^2 + 8x - 2=0$. What is the value of $(d-1)(e-1)$?? Only final answer should be rounded up to two decimal places.",
+    "answer": "2.20"
+  },
+  {
+    "id": "math_048",
+    "question": "Let $d$ and $e$ denote the solutions of $2x^2 + 7x - 8=0$. What is the value of $(d-1)(e-1)$?? Only final answer should be rounded up to two decimal places.",
+    "answer": "0.50"
+  },
+  {
+    "id": "math_048",
+    "question": "Let $d$ and $e$ denote the solutions of $2x^2 + 10x - 1=0$. What is the value of $(d-1)(e-1)$?? Only final answer should be rounded up to two decimal places.",
+    "answer": "5.50"
+  },
+  {
+    "id": "math_049",
+    "question": "How many integers $m$ are there such that $0<m<52$ and $\\gcd(m,52)$ is a single-digit number?",
+    "answer": "48"
+  },
+  {
+    "id": "math_049",
+    "question": "How many integers $m$ are there such that $0<m<30$ and $\\gcd(m,30)$ is a single-digit number?",
+    "answer": "26"
+  },
+  {
+    "id": "math_049",
+    "question": "How many integers $m$ are there such that $0<m<60$ and $\\gcd(m,60)$ is a single-digit number?",
+    "answer": "48"
+  },
+  {
+    "id": "math_049",
+    "question": "How many integers $m$ are there such that $0<m<56$ and $\\gcd(m,56)$ is a single-digit number?",
+    "answer": "52"
+  },
+  {
+    "id": "math_049",
+    "question": "How many integers $m$ are there such that $0<m<88$ and $\\gcd(m,88)$ is a single-digit number?",
+    "answer": "80"
+  },
+  {
+    "id": "math_050",
+    "question": "How many of the first 1312 positive integers are divisible by 5, 1 and 9?",
+    "answer": "29"
+  },
+  {
+    "id": "math_050",
+    "question": "How many of the first 1165 positive integers are divisible by 4, 9 and 3?",
+    "answer": "32"
+  },
+  {
+    "id": "math_050",
+    "question": "How many of the first 1114 positive integers are divisible by 3, 4 and 2?",
+    "answer": "92"
+  },
+  {
+    "id": "math_050",
+    "question": "How many of the first 4190 positive integers are divisible by 3, 1 and 4?",
+    "answer": "349"
+  },
+  {
+    "id": "math_050",
+    "question": "How many of the first 2396 positive integers are divisible by 8, 5 and 1?",
+    "answer": "59"
+  },
+  {
+    "id": "math_051",
+    "question": "What's the largest 3-digit base 11 integer? Express your answer in base 10.",
+    "answer": "1330"
+  },
+  {
+    "id": "math_051",
+    "question": "What's the largest 3-digit base 16 integer? Express your answer in base 10.",
+    "answer": "4095"
+  },
+  {
+    "id": "math_051",
+    "question": "What's the largest 3-digit base 4 integer? Express your answer in base 10.",
+    "answer": "63"
+  },
+  {
+    "id": "math_051",
+    "question": "What's the largest 3-digit base 9 integer? Express your answer in base 10.",
+    "answer": "728"
+  },
+  {
+    "id": "math_051",
+    "question": "What's the largest 3-digit base 10 integer? Express your answer in base 10.",
+    "answer": "999"
+  },
+  {
+    "id": "math_052",
+    "question": "Let $n$ be the smallest positive integer such that $mn$ is a perfect $k$th power of an integer for some $k \\ge 2$, where $m=2^{18} \\cdot 3^{8} \\cdot 5^{5} \\cdot 7^{9}$. What is $n+k$?",
+    "answer": "18"
+  },
+  {
+    "id": "math_052",
+    "question": "Let $n$ be the smallest positive integer such that $mn$ is a perfect $k$th power of an integer for some $k \\ge 2$, where $m=2^{5} \\cdot 3^{3} \\cdot 5^{2} \\cdot 7^{6}$. What is $n+k$?",
+    "answer": "8"
+  },
+  {
+    "id": "math_052",
+    "question": "Let $n$ be the smallest positive integer such that $mn$ is a perfect $k$th power of an integer for some $k \\ge 2$, where $m=2^{10} \\cdot 3^{20} \\cdot 5^{19} \\cdot 7^{10}$. What is $n+k$?",
+    "answer": "15"
+  },
+  {
+    "id": "math_052",
+    "question": "Let $n$ be the smallest positive integer such that $mn$ is a perfect $k$th power of an integer for some $k \\ge 2$, where $m=2^{15} \\cdot 3^{4} \\cdot 5^{15} \\cdot 7^{10}$. What is $n+k$?",
+    "answer": "8"
+  },
+  {
+    "id": "math_052",
+    "question": "Let $n$ be the smallest positive integer such that $mn$ is a perfect $k$th power of an integer for some $k \\ge 2$, where $m=2^{13} \\cdot 3^{9} \\cdot 5^{17} \\cdot 7^{18}$. What is $n+k$?",
+    "answer": "23"
+  },
+  {
+    "id": "math_053",
+    "question": "How many digits does the decimal equal to $\\frac{444711444645}{500000000000}$ have to the right of the decimal point?",
+    "answer": "11"
+  },
+  {
+    "id": "math_053",
+    "question": "How many digits does the decimal equal to $\\frac{2586489}{100000000}$ have to the right of the decimal point?",
+    "answer": "8"
+  },
+  {
+    "id": "math_053",
+    "question": "How many digits does the decimal equal to $\\frac{999572417}{1000000000}$ have to the right of the decimal point?",
+    "answer": "9"
+  },
+  {
+    "id": "math_053",
+    "question": "How many digits does the decimal equal to $\\frac{6104872}{8000000}$ have to the right of the decimal point?",
+    "answer": "6"
+  },
+  {
+    "id": "math_053",
+    "question": "How many digits does the decimal equal to $\\frac{259481919}{500000000}$ have to the right of the decimal point?",
+    "answer": "8"
+  },
+  {
+    "id": "math_054",
+    "question": "The least common multiple of $7! + 8!$, $8! + 9!$, $9! + 10!$, $10! + 11!$, $11! + 12!$, $12! + 13!$, $13! + 14!$, $14! + 15!$, and $15! + 16!$ can be expressed in the form $a\\cdot b!$, where $a$ and $b$ are integers and $b$ is as large as possible. What is $a+b$?",
+    "answer": "18"
+  },
+  {
+    "id": "math_054",
+    "question": "The least common multiple of $2! + 3!$, $3! + 4!$, $4! + 5!$, $5! + 6!$, $6! + 7!$, $7! + 8!$, $8! + 9!$, $9! + 10!$, and $10! + 11!$ can be expressed in the form $a\\cdot b!$, where $a$ and $b$ are integers and $b$ is as large as possible. What is $a+b$?",
+    "answer": "13"
+  },
+  {
+    "id": "math_054",
+    "question": "The least common multiple of $6! + 7!$, $7! + 8!$, $8! + 9!$, $9! + 10!$, $10! + 11!$, $11! + 12!$, $12! + 13!$, and $13! + 14!$ can be expressed in the form $a\\cdot b!$, where $a$ and $b$ are integers and $b$ is as large as possible. What is $a+b$?",
+    "answer": "16"
+  },
+  {
+    "id": "math_054",
+    "question": "The least common multiple of $6! + 7!$, $7! + 8!$, $8! + 9!$, $9! + 10!$, $10! + 11!$, $11! + 12!$, and $12! + 13!$ can be expressed in the form $a\\cdot b!$, where $a$ and $b$ are integers and $b$ is as large as possible. What is $a+b$?",
+    "answer": "15"
+  },
+  {
+    "id": "math_054",
+    "question": "The least common multiple of $2! + 3!$, $3! + 4!$, $4! + 5!$, $5! + 6!$, $6! + 7!$, $7! + 8!$, $8! + 9!$, $9! + 10!$, $10! + 11!$, $11! + 12!$, $12! + 13!$, $13! + 14!$, $14! + 15!$, $15! + 16!$, and $16! + 17!$ can be expressed in the form $a\\cdot b!$, where $a$ and $b$ are integers and $b$ is as large as possible. What is $a+b$?",
+    "answer": "19"
+  },
+  {
+    "id": "math_055",
+    "question": "How many positive three-digit integers are congruent to $7 \\pmod{25}?$",
+    "answer": "36"
+  },
+  {
+    "id": "math_055",
+    "question": "How many positive three-digit integers are congruent to $5 \\pmod{22}?$",
+    "answer": "41"
+  },
+  {
+    "id": "math_055",
+    "question": "How many positive three-digit integers are congruent to $9 \\pmod{11}?$",
+    "answer": "82"
+  },
+  {
+    "id": "math_055",
+    "question": "How many positive three-digit integers are congruent to $8 \\pmod{12}?$",
+    "answer": "75"
+  },
+  {
+    "id": "math_055",
+    "question": "How many positive three-digit integers are congruent to $6 \\pmod{18}?$",
+    "answer": "50"
+  },
+  {
+    "id": "math_056",
+    "question": "Convert $218_9$ to base 10.",
+    "answer": "179"
+  },
+  {
+    "id": "math_056",
+    "question": "Convert $513_9$ to base 10.",
+    "answer": "417"
+  },
+  {
+    "id": "math_056",
+    "question": "Convert $626_9$ to base 10.",
+    "answer": "510"
+  },
+  {
+    "id": "math_056",
+    "question": "Convert $101_9$ to base 10.",
+    "answer": "82"
+  },
+  {
+    "id": "math_056",
+    "question": "Convert $773_9$ to base 10.",
+    "answer": "633"
+  },
+  {
+    "id": "math_057",
+    "question": "Determine the remainder of 53 (mod 1).",
+    "answer": "0"
+  },
+  {
+    "id": "math_057",
+    "question": "Determine the remainder of 25 (mod 9).",
+    "answer": "7"
+  },
+  {
+    "id": "math_057",
+    "question": "Determine the remainder of 47 (mod 10).",
+    "answer": "7"
+  },
+  {
+    "id": "math_057",
+    "question": "Determine the remainder of 97 (mod 8).",
+    "answer": "1"
+  },
+  {
+    "id": "math_057",
+    "question": "Determine the remainder of 81 (mod 8).",
+    "answer": "1"
+  },
+  {
+    "id": "math_058",
+    "question": "Find the greatest common divisor of $9998$, $3146$, and $5719$.",
+    "answer": "1"
+  },
+  {
+    "id": "math_058",
+    "question": "Find the greatest common divisor of $8178$, $8941$, and $2989$.",
+    "answer": "1"
+  },
+  {
+    "id": "math_058",
+    "question": "Find the greatest common divisor of $1472$, $4920$, and $3594$.",
+    "answer": "2"
+  },
+  {
+    "id": "math_058",
+    "question": "Find the greatest common divisor of $6091$, $1224$, and $7684$.",
+    "answer": "1"
+  },
+  {
+    "id": "math_058",
+    "question": "Find the greatest common divisor of $2527$, $4681$, and $2858$.",
+    "answer": "1"
+  },
+  {
+    "id": "math_059",
+    "question": "What is the sum of $1010010_2$ and $10011_2$? Express your answer in base 2.",
+    "answer": "1100101"
+  },
+  {
+    "id": "math_059",
+    "question": "What is the sum of $111111_2$ and $1011011_2$? Express your answer in base 2.",
+    "answer": "10011010"
+  },
+  {
+    "id": "math_059",
+    "question": "What is the sum of $100101_2$ and $1000001_2$? Express your answer in base 2.",
+    "answer": "1100110"
+  },
+  {
+    "id": "math_059",
+    "question": "What is the sum of $1011010_2$ and $100010_2$? Express your answer in base 2.",
+    "answer": "1111100"
+  },
+  {
+    "id": "math_059",
+    "question": "What is the sum of $110101_2$ and $111101_2$? Express your answer in base 2.",
+    "answer": "1110010"
+  },
+  {
+    "id": "math_060",
+    "question": "Express $0.\\overline{32}$ as a fraction in lowest terms.",
+    "answer": "\\frac{32}{99}"
+  },
+  {
+    "id": "math_060",
+    "question": "Express $0.\\overline{59}$ as a fraction in lowest terms.",
+    "answer": "\\frac{59}{99}"
+  },
+  {
+    "id": "math_060",
+    "question": "Express $0.\\overline{71}$ as a fraction in lowest terms.",
+    "answer": "\\frac{71}{99}"
+  },
+  {
+    "id": "math_060",
+    "question": "Express $0.\\overline{19}$ as a fraction in lowest terms.",
+    "answer": "\\frac{19}{99}"
+  },
+  {
+    "id": "math_060",
+    "question": "Express $0.\\overline{50}$ as a fraction in lowest terms.",
+    "answer": "\\frac{50}{99}"
+  },
+  {
+    "id": "math_061",
+    "question": "Find the number of positive divisors of 21!.",
+    "answer": "60800"
+  },
+  {
+    "id": "math_061",
+    "question": "Find the number of positive divisors of 18!.",
+    "answer": "14688"
+  },
+  {
+    "id": "math_061",
+    "question": "Find the number of positive divisors of 25!.",
+    "answer": "340032"
+  },
+  {
+    "id": "math_061",
+    "question": "Find the number of positive divisors of 30!.",
+    "answer": "2332800"
+  },
+  {
+    "id": "math_061",
+    "question": "Find the number of positive divisors of 6!.",
+    "answer": "30"
+  },
+  {
+    "id": "math_062",
+    "question": "Convert $891_7$ to a base 10 integer.",
+    "answer": "456"
+  },
+  {
+    "id": "math_062",
+    "question": "Convert $448_9$ to a base 10 integer.",
+    "answer": "368"
+  },
+  {
+    "id": "math_062",
+    "question": "Convert $373_1$ to a base 10 integer.",
+    "answer": "13"
+  },
+  {
+    "id": "math_062",
+    "question": "Convert $389_5$ to a base 10 integer.",
+    "answer": "124"
+  },
+  {
+    "id": "math_062",
+    "question": "Convert $701_10$ to a base 10 integer.",
+    "answer": "701"
+  },
+  {
+    "id": "math_063",
+    "question": "Isabella normally has a snack consisting of eight 14-calorie crackers. How many 56-calorie cookies would he have to eat to consume the same number of calories?",
+    "answer": "2"
+  },
+  {
+    "id": "math_063",
+    "question": "Sophia normally has a snack consisting of ten 11-calorie crackers. How many 55-calorie cookies would he have to eat to consume the same number of calories?",
+    "answer": "2"
+  },
+  {
+    "id": "math_063",
+    "question": "Daniel normally has a snack consisting of eight 12-calorie crackers. How many 48-calorie cookies would he have to eat to consume the same number of calories?",
+    "answer": "2"
+  },
+  {
+    "id": "math_063",
+    "question": "Sophia normally has a snack consisting of four 19-calorie crackers. How many 38-calorie cookies would he have to eat to consume the same number of calories?",
+    "answer": "2"
+  },
+  {
+    "id": "math_063",
+    "question": "Emma normally has a snack consisting of eight 15-calorie crackers. How many 60-calorie cookies would he have to eat to consume the same number of calories?",
+    "answer": "2"
+  },
+  {
+    "id": "math_064",
+    "question": "The product of all the prime numbers between 22 and 39 (inclusive) is equal to $P$. What is the remainder when $P$ is divided by 10? If you don't find any prime number, the answer should be -1.",
+    "answer": "9"
+  },
+  {
+    "id": "math_064",
+    "question": "The product of all the prime numbers between 26 and 32 (inclusive) is equal to $P$. What is the remainder when $P$ is divided by 12? If you don't find any prime number, the answer should be -1.",
+    "answer": "11"
+  },
+  {
+    "id": "math_064",
+    "question": "The product of all the prime numbers between 4 and 10 (inclusive) is equal to $P$. What is the remainder when $P$ is divided by 16? If you don't find any prime number, the answer should be -1.",
+    "answer": "3"
+  },
+  {
+    "id": "math_064",
+    "question": "The product of all the prime numbers between 39 and 51 (inclusive) is equal to $P$. What is the remainder when $P$ is divided by 5? If you don't find any prime number, the answer should be -1.",
+    "answer": "1"
+  },
+  {
+    "id": "math_064",
+    "question": "The product of all the prime numbers between 30 and 35 (inclusive) is equal to $P$. What is the remainder when $P$ is divided by 16? If you don't find any prime number, the answer should be -1.",
+    "answer": "15"
+  },
+  {
+    "id": "math_065",
+    "question": "Patty ordered a pizza to be delivered. The bill was $\\$$24.00. Patty pays $\\$$31 and tells the delivery person to keep the change as a tip. What percent tip did she give? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "29.17; 29.17"
+  },
+  {
+    "id": "math_065",
+    "question": "Patty ordered a pizza to be delivered. The bill was $\\$$40.00. Patty pays $\\$$43 and tells the delivery person to keep the change as a tip. What percent tip did she give? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "7.50; 7.50"
+  },
+  {
+    "id": "math_065",
+    "question": "Patty ordered a pizza to be delivered. The bill was $\\$$22.00. Patty pays $\\$$30 and tells the delivery person to keep the change as a tip. What percent tip did she give? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "36.36; 36.36"
+  },
+  {
+    "id": "math_065",
+    "question": "Patty ordered a pizza to be delivered. The bill was $\\$$28.00. Patty pays $\\$$34 and tells the delivery person to keep the change as a tip. What percent tip did she give? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "21.43; 21.43"
+  },
+  {
+    "id": "math_065",
+    "question": "Patty ordered a pizza to be delivered. The bill was $\\$$39.00. Patty pays $\\$$46 and tells the delivery person to keep the change as a tip. What percent tip did she give? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "17.95; 17.95"
+  },
+  {
+    "id": "math_066",
+    "question": "Simplify the fraction $\\frac{8744}{6228}$. Do not express in mixed fraction form.",
+    "answer": "\\frac{2186}{1557}"
+  },
+  {
+    "id": "math_066",
+    "question": "Simplify the fraction $\\frac{5190}{7996}$. Do not express in mixed fraction form.",
+    "answer": "\\frac{2595}{3998}"
+  },
+  {
+    "id": "math_066",
+    "question": "Simplify the fraction $\\frac{8866}{590}$. Do not express in mixed fraction form.",
+    "answer": "\\frac{4433}{295}"
+  },
+  {
+    "id": "math_066",
+    "question": "Simplify the fraction $\\frac{1123}{3848}$. Do not express in mixed fraction form.",
+    "answer": "\\frac{1123}{3848}"
+  },
+  {
+    "id": "math_066",
+    "question": "Simplify the fraction $\\frac{4710}{3729}$. Do not express in mixed fraction form.",
+    "answer": "\\frac{1570}{1243}"
+  },
+  {
+    "id": "math_067",
+    "question": "A number is selected at random from 56 through 156, inclusive.  What is the probability that the number is a perfect square?",
+    "answer": "\\frac{5}{101}"
+  },
+  {
+    "id": "math_067",
+    "question": "A number is selected at random from 98 through 746, inclusive.  What is the probability that the number is a perfect square?",
+    "answer": "\\frac{18}{649}"
+  },
+  {
+    "id": "math_067",
+    "question": "A number is selected at random from 91 through 984, inclusive.  What is the probability that the number is a perfect square?",
+    "answer": "\\frac{11}{447}"
+  },
+  {
+    "id": "math_067",
+    "question": "A number is selected at random from 13 through 467, inclusive.  What is the probability that the number is a perfect square?",
+    "answer": "\\frac{18}{455}"
+  },
+  {
+    "id": "math_067",
+    "question": "A number is selected at random from 22 through 732, inclusive.  What is the probability that the number is a perfect square?",
+    "answer": "\\frac{23}{711}"
+  },
+  {
+    "id": "math_068",
+    "question": "What is the least common multiple of 6 and 42?",
+    "answer": "42"
+  },
+  {
+    "id": "math_068",
+    "question": "What is the least common multiple of 8 and 38?",
+    "answer": "152"
+  },
+  {
+    "id": "math_068",
+    "question": "What is the least common multiple of 46 and 48?",
+    "answer": "1104"
+  },
+  {
+    "id": "math_068",
+    "question": "What is the least common multiple of 56 and 19?",
+    "answer": "1064"
+  },
+  {
+    "id": "math_068",
+    "question": "What is the least common multiple of 32 and 68?",
+    "answer": "544"
+  },
+  {
+    "id": "math_069",
+    "question": "Catherine has 6 gallons of milk and uses 1 gallons to make cookies. How much milk does she have left? Express in the form of integer or fraction (but do not use mixed fractions).",
+    "answer": "5"
+  },
+  {
+    "id": "math_069",
+    "question": "Catherine has 5 gallons of milk and uses 5/2 gallons to make cookies. How much milk does she have left? Express in the form of integer or fraction (but do not use mixed fractions).",
+    "answer": "\\frac{5}{2}"
+  },
+  {
+    "id": "math_069",
+    "question": "Catherine has 9 gallons of milk and uses 1 gallons to make cookies. How much milk does she have left? Express in the form of integer or fraction (but do not use mixed fractions).",
+    "answer": "8"
+  },
+  {
+    "id": "math_069",
+    "question": "Catherine has 9 gallons of milk and uses 5/6 gallons to make cookies. How much milk does she have left? Express in the form of integer or fraction (but do not use mixed fractions).",
+    "answer": "\\frac{49}{6}"
+  },
+  {
+    "id": "math_069",
+    "question": "Catherine has 8 gallons of milk and uses 9/8 gallons to make cookies. How much milk does she have left? Express in the form of integer or fraction (but do not use mixed fractions).",
+    "answer": "\\frac{55}{8}"
+  },
+  {
+    "id": "math_070",
+    "question": "Person A has 30 peaches and divides them into 15 meals of equal size. Person B divides his peaches into meals of 27.04 peaches per meal. Who has larger meals?",
+    "answer": "Person B"
+  },
+  {
+    "id": "math_070",
+    "question": "Person A has 26 peaches and divides them into 18 meals of equal size. Person B divides his peaches into meals of 4.11 peaches per meal. Who has larger meals?",
+    "answer": "Person B"
+  },
+  {
+    "id": "math_070",
+    "question": "Person A has 19 peaches and divides them into 12 meals of equal size. Person B divides his peaches into meals of 18.77 peaches per meal. Who has larger meals?",
+    "answer": "Person B"
+  },
+  {
+    "id": "math_070",
+    "question": "Person A has 14 peaches and divides them into 11 meals of equal size. Person B divides his peaches into meals of 13.47 peaches per meal. Who has larger meals?",
+    "answer": "Person B"
+  },
+  {
+    "id": "math_070",
+    "question": "Person A has 27 peaches and divides them into 9 meals of equal size. Person B divides his peaches into meals of 12.33 peaches per meal. Who has larger meals?",
+    "answer": "Person B"
+  },
+  {
+    "id": "math_071",
+    "question": "How many multiples of $7$ are greater than $-50$ and less than $50$?",
+    "answer": "15"
+  },
+  {
+    "id": "math_071",
+    "question": "How many multiples of $13$ are greater than $-50$ and less than $50$?",
+    "answer": "7"
+  },
+  {
+    "id": "math_071",
+    "question": "How many multiples of $16$ are greater than $-50$ and less than $50$?",
+    "answer": "7"
+  },
+  {
+    "id": "math_071",
+    "question": "How many multiples of $4$ are greater than $-50$ and less than $50$?",
+    "answer": "25"
+  },
+  {
+    "id": "math_071",
+    "question": "How many multiples of $8$ are greater than $-50$ and less than $50$?",
+    "answer": "13"
+  },
+  {
+    "id": "math_072",
+    "question": "How many odd five-digit counting numbers can be formed by choosing digits from the set $\\{7, 5, 1, 8, 9, 4, 2\\}$ if digits can be repeated?",
+    "answer": "9604"
+  },
+  {
+    "id": "math_072",
+    "question": "How many odd five-digit counting numbers can be formed by choosing digits from the set $\\{4, 6, 2, 8, 7, 3, 9\\}$ if digits can be repeated?",
+    "answer": "7203"
+  },
+  {
+    "id": "math_072",
+    "question": "How many odd five-digit counting numbers can be formed by choosing digits from the set $\\{3, 2, 6, 7, 1, 9, 8\\}$ if digits can be repeated?",
+    "answer": "9604"
+  },
+  {
+    "id": "math_072",
+    "question": "How many odd five-digit counting numbers can be formed by choosing digits from the set $\\{1, 6, 8, 2, 9, 3, 7\\}$ if digits can be repeated?",
+    "answer": "9604"
+  },
+  {
+    "id": "math_072",
+    "question": "How many odd five-digit counting numbers can be formed by choosing digits from the set $\\{7, 3, 2, 9, 5, 8, 4\\}$ if digits can be repeated?",
+    "answer": "9604"
+  },
+  {
+    "id": "math_073",
+    "question": "Someone has the following 5 quiz scores: 93, 96, 93, 75, 85. What must the sum of her next 4 quiz scores be in order to have an overall average of 93?",
+    "answer": "395"
+  },
+  {
+    "id": "math_073",
+    "question": "Someone has the following 4 quiz scores: 50, 66, 84, 57. What must the sum of her next 6 quiz scores be in order to have an overall average of 78?",
+    "answer": "523"
+  },
+  {
+    "id": "math_073",
+    "question": "Someone has the following 8 quiz scores: 87, 74, 90, 73, 56, 93, 64, 80. What must the sum of her next 5 quiz scores be in order to have an overall average of 77?",
+    "answer": "384"
+  },
+  {
+    "id": "math_073",
+    "question": "Someone has the following 8 quiz scores: 64, 91, 54, 90, 79, 94, 69, 91. What must the sum of her next 7 quiz scores be in order to have an overall average of 82?",
+    "answer": "598"
+  },
+  {
+    "id": "math_073",
+    "question": "Someone has the following 5 quiz scores: 52, 69, 81, 57, 56. What must the sum of her next 3 quiz scores be in order to have an overall average of 70?",
+    "answer": "245"
+  },
+  {
+    "id": "math_074",
+    "question": "What is the largest prime factor of 551?",
+    "answer": "29"
+  },
+  {
+    "id": "math_074",
+    "question": "What is the largest prime factor of 139?",
+    "answer": "139"
+  },
+  {
+    "id": "math_074",
+    "question": "What is the largest prime factor of 398?",
+    "answer": "199"
+  },
+  {
+    "id": "math_074",
+    "question": "What is the largest prime factor of 465?",
+    "answer": "31"
+  },
+  {
+    "id": "math_074",
+    "question": "What is the largest prime factor of 380?",
+    "answer": "19"
+  },
+  {
+    "id": "math_075",
+    "question": "Simplify the radical $\\sqrt{97414}$.",
+    "answer": "\\sqrt{97414}"
+  },
+  {
+    "id": "math_075",
+    "question": "Simplify the radical $\\sqrt{91299}$.",
+    "answer": "\\sqrt{91299}"
+  },
+  {
+    "id": "math_075",
+    "question": "Simplify the radical $\\sqrt{70814}$.",
+    "answer": "\\sqrt{70814}"
+  },
+  {
+    "id": "math_075",
+    "question": "Simplify the radical $\\sqrt{54945}$.",
+    "answer": "\\sqrt{54945}"
+  },
+  {
+    "id": "math_075",
+    "question": "Simplify the radical $\\sqrt{76993}$.",
+    "answer": "\\sqrt{76993}"
+  },
+  {
+    "id": "math_076",
+    "question": "What is the largest multiple of 20 which is less than 926?",
+    "answer": "920"
+  },
+  {
+    "id": "math_076",
+    "question": "What is the largest multiple of 54 which is less than 724?",
+    "answer": "702"
+  },
+  {
+    "id": "math_076",
+    "question": "What is the largest multiple of 13 which is less than 866?",
+    "answer": "858"
+  },
+  {
+    "id": "math_076",
+    "question": "What is the largest multiple of 63 which is less than 693?",
+    "answer": "693"
+  },
+  {
+    "id": "math_076",
+    "question": "What is the largest multiple of 53 which is less than 339?",
+    "answer": "318"
+  },
+  {
+    "id": "math_077",
+    "question": "What fraction of 28 feet is 48 inches? Express your answer as a common fraction.",
+    "answer": "\\frac{1}{7}"
+  },
+  {
+    "id": "math_077",
+    "question": "What fraction of 57 feet is 57 inches? Express your answer as a common fraction.",
+    "answer": "\\frac{1}{12}"
+  },
+  {
+    "id": "math_077",
+    "question": "What fraction of 47 feet is 31 inches? Express your answer as a common fraction.",
+    "answer": "\\frac{31}{564}"
+  },
+  {
+    "id": "math_077",
+    "question": "What fraction of 88 feet is 13 inches? Express your answer as a common fraction.",
+    "answer": "\\frac{13}{1056}"
+  },
+  {
+    "id": "math_077",
+    "question": "What fraction of 70 feet is 48 inches? Express your answer as a common fraction.",
+    "answer": "\\frac{2}{35}"
+  },
+  {
+    "id": "math_078",
+    "question": "Calculate $-2^4 + -7^8$.",
+    "answer": "5764817"
+  },
+  {
+    "id": "math_078",
+    "question": "Calculate $-8^4 + 10^10$.",
+    "answer": "10000004096"
+  },
+  {
+    "id": "math_078",
+    "question": "Calculate $-10^1 + 0^4$.",
+    "answer": "-10"
+  },
+  {
+    "id": "math_078",
+    "question": "Calculate $-6^10 + -4^2$.",
+    "answer": "60466192"
+  },
+  {
+    "id": "math_078",
+    "question": "Calculate $7^4 + 8^4$.",
+    "answer": "6497"
+  },
+  {
+    "id": "math_079",
+    "question": "How many distinct diagonals of a convex hexadecagon can be drawn?",
+    "answer": "104"
+  },
+  {
+    "id": "math_079",
+    "question": "How many distinct diagonals of a convex hexagon can be drawn?",
+    "answer": "9"
+  },
+  {
+    "id": "math_079",
+    "question": "How many distinct diagonals of a convex octagon can be drawn?",
+    "answer": "20"
+  },
+  {
+    "id": "math_079",
+    "question": "How many distinct diagonals of a convex pentadecagon can be drawn?",
+    "answer": "90"
+  },
+  {
+    "id": "math_079",
+    "question": "How many distinct diagonals of a convex pentagon can be drawn?",
+    "answer": "5"
+  },
+  {
+    "id": "math_080",
+    "question": "Convert $\\frac{36}{10}$ to a mixed number.",
+    "answer": "3\\frac{3}{5}"
+  },
+  {
+    "id": "math_080",
+    "question": "Convert $\\frac{95}{7}$ to a mixed number.",
+    "answer": "13\\frac{4}{7}"
+  },
+  {
+    "id": "math_080",
+    "question": "Convert $\\frac{22}{4}$ to a mixed number.",
+    "answer": "5\\frac{1}{2}"
+  },
+  {
+    "id": "math_080",
+    "question": "Convert $\\frac{53}{2}$ to a mixed number.",
+    "answer": "26\\frac{1}{2}"
+  },
+  {
+    "id": "math_080",
+    "question": "Convert $\\frac{36}{8}$ to a mixed number.",
+    "answer": "4\\frac{1}{2}"
+  },
+  {
+    "id": "math_081",
+    "question": "How many positive integers less than 1962 have an odd number of positive divisors?",
+    "answer": "44"
+  },
+  {
+    "id": "math_081",
+    "question": "How many positive integers less than 1141 have an odd number of positive divisors?",
+    "answer": "33"
+  },
+  {
+    "id": "math_081",
+    "question": "How many positive integers less than 7902 have an odd number of positive divisors?",
+    "answer": "88"
+  },
+  {
+    "id": "math_081",
+    "question": "How many positive integers less than 7444 have an odd number of positive divisors?",
+    "answer": "86"
+  },
+  {
+    "id": "math_081",
+    "question": "How many positive integers less than 6031 have an odd number of positive divisors?",
+    "answer": "77"
+  },
+  {
+    "id": "math_082",
+    "question": "2 typists can type a total of 430 memos in three days. At that rate, how many memos can three typists type in one day?",
+    "answer": "215"
+  },
+  {
+    "id": "math_082",
+    "question": "9 typists can type a total of 1404 memos in three days. At that rate, how many memos can three typists type in one day?",
+    "answer": "156"
+  },
+  {
+    "id": "math_082",
+    "question": "10 typists can type a total of 1110 memos in three days. At that rate, how many memos can three typists type in one day?",
+    "answer": "111"
+  },
+  {
+    "id": "math_082",
+    "question": "9 typists can type a total of 1593 memos in three days. At that rate, how many memos can three typists type in one day?",
+    "answer": "177"
+  },
+  {
+    "id": "math_082",
+    "question": "8 typists can type a total of 2112 memos in three days. At that rate, how many memos can three typists type in one day?",
+    "answer": "264"
+  },
+  {
+    "id": "math_083",
+    "question": "Someone can read 8 pages of Class1 book or 9 pages of Class2 textbook in 15 minutes. If This person wants to read 29 pages of Class1 book and read 30 pages of Class2 textbook, for how many minutes in total must this person read? Only final answer should be rounded to one decimal places but intermediate results should not.",
+    "answer": "104.4; 104.4"
+  },
+  {
+    "id": "math_083",
+    "question": "Someone can read 15 pages of Class1 book or 4 pages of Class2 textbook in 3 minutes. If This person wants to read 36 pages of Class1 book and read 55 pages of Class2 textbook, for how many minutes in total must this person read? Only final answer should be rounded to one decimal places but intermediate results should not.",
+    "answer": "48.5; 48.4"
+  },
+  {
+    "id": "math_083",
+    "question": "Someone can read 15 pages of Class1 book or 8 pages of Class2 textbook in 20 minutes. If This person wants to read 87 pages of Class1 book and read 57 pages of Class2 textbook, for how many minutes in total must this person read? Only final answer should be rounded to one decimal places but intermediate results should not.",
+    "answer": "258.5; 258.5"
+  },
+  {
+    "id": "math_083",
+    "question": "Someone can read 19 pages of Class1 book or 10 pages of Class2 textbook in 20 minutes. If This person wants to read 75 pages of Class1 book and read 32 pages of Class2 textbook, for how many minutes in total must this person read? Only final answer should be rounded to one decimal places but intermediate results should not.",
+    "answer": "142.9; 142.9"
+  },
+  {
+    "id": "math_083",
+    "question": "Someone can read 8 pages of Class1 book or 10 pages of Class2 textbook in 7 minutes. If This person wants to read 75 pages of Class1 book and read 77 pages of Class2 textbook, for how many minutes in total must this person read? Only final answer should be rounded to one decimal places but intermediate results should not.",
+    "answer": "119.5; 119.5"
+  },
+  {
+    "id": "math_084",
+    "question": "Determine the average of the integers [465, 409, 426, 748, 98]",
+    "answer": "429.2"
+  },
+  {
+    "id": "math_084",
+    "question": "Determine the average of the integers [321, 438, 321, 682, 262]",
+    "answer": "404.8"
+  },
+  {
+    "id": "math_084",
+    "question": "Determine the average of the integers [384, 977, 157, 704, 946]",
+    "answer": "633.6"
+  },
+  {
+    "id": "math_084",
+    "question": "Determine the average of the integers [486, 69, 94, 852, 88]",
+    "answer": "317.8"
+  },
+  {
+    "id": "math_084",
+    "question": "Determine the average of the integers [96, 443, 99, 763, 757]",
+    "answer": "431.6"
+  },
+  {
+    "id": "math_085",
+    "question": "If the mean (average) of eleven consecutive integers is $17$, what is the smallest of the eleven integers?",
+    "answer": "12"
+  },
+  {
+    "id": "math_085",
+    "question": "If the mean (average) of eleven consecutive integers is $81$, what is the smallest of the eleven integers?",
+    "answer": "76"
+  },
+  {
+    "id": "math_085",
+    "question": "If the mean (average) of eleven consecutive integers is $52$, what is the smallest of the eleven integers?",
+    "answer": "47"
+  },
+  {
+    "id": "math_085",
+    "question": "If the mean (average) of three consecutive integers is $62$, what is the smallest of the three integers?",
+    "answer": "61"
+  },
+  {
+    "id": "math_085",
+    "question": "If the mean (average) of seven consecutive integers is $95$, what is the smallest of the seven integers?",
+    "answer": "92"
+  },
+  {
+    "id": "math_086",
+    "question": "2 fair 6-sided dice are rolled. What is the probability that the numbers shown sum to 6? Express the answer in fraction form.",
+    "answer": "\\frac{5}{36}"
+  },
+  {
+    "id": "math_086",
+    "question": "4 fair 6-sided dice are rolled. What is the probability that the numbers shown sum to 15? Express the answer in fraction form.",
+    "answer": "\\frac{35}{324}"
+  },
+  {
+    "id": "math_086",
+    "question": "2 fair 6-sided dice are rolled. What is the probability that the numbers shown sum to 11? Express the answer in fraction form.",
+    "answer": "\\frac{1}{18}"
+  },
+  {
+    "id": "math_086",
+    "question": "3 fair 6-sided dice are rolled. What is the probability that the numbers shown sum to 7? Express the answer in fraction form.",
+    "answer": "\\frac{5}{72}"
+  },
+  {
+    "id": "math_086",
+    "question": "5 fair 6-sided dice are rolled. What is the probability that the numbers shown sum to 12? Express the answer in fraction form.",
+    "answer": "\\frac{305}{7776}"
+  },
+  {
+    "id": "math_087",
+    "question": "How many odd perfect squares are between 72 and 449?",
+    "answer": "7"
+  },
+  {
+    "id": "math_087",
+    "question": "How many odd perfect squares are between 15 and 796?",
+    "answer": "12"
+  },
+  {
+    "id": "math_087",
+    "question": "How many odd perfect squares are between 36 and 624?",
+    "answer": "9"
+  },
+  {
+    "id": "math_087",
+    "question": "How many odd perfect squares are between 29 and 856?",
+    "answer": "12"
+  },
+  {
+    "id": "math_087",
+    "question": "How many odd perfect squares are between 55 and 921?",
+    "answer": "11"
+  },
+  {
+    "id": "math_088",
+    "question": "The equation of a circle which has a center at $(-3,-2)$ can be written as $Ax^2 + 2y^2 + Bx + Cy = 6$. Let $r$ be the radius of the circle. Find $A+B+C+r$.",
+    "answer": "26"
+  },
+  {
+    "id": "math_088",
+    "question": "The equation of a circle which has a center at $(2,3)$ can be written as $Ax^2 + 2y^2 + Bx + Cy = 6$. Let $r$ be the radius of the circle. Find $A+B+C+r$.",
+    "answer": "-14"
+  },
+  {
+    "id": "math_088",
+    "question": "The equation of a circle which has a center at $(-1,-1)$ can be written as $Ax^2 + 2y^2 + Bx + Cy = 4$. Let $r$ be the radius of the circle. Find $A+B+C+r$.",
+    "answer": "12"
+  },
+  {
+    "id": "math_088",
+    "question": "The equation of a circle which has a center at $(-2,3)$ can be written as $Ax^2 + 2y^2 + Bx + Cy = 24$. Let $r$ be the radius of the circle. Find $A+B+C+r$.",
+    "answer": "3"
+  },
+  {
+    "id": "math_088",
+    "question": "The equation of a circle which has a center at $(-3,-2)$ can be written as $Ax^2 + 2y^2 + Bx + Cy = 24$. Let $r$ be the radius of the circle. Find $A+B+C+r$.",
+    "answer": "27"
+  },
+  {
+    "id": "math_089",
+    "question": "Suppose that we roll 4 fair 6-sided dice. What is the probability that the  4 numbers rolled sum to 9?",
+    "answer": "\\frac{7}{162}"
+  },
+  {
+    "id": "math_089",
+    "question": "Suppose that we roll 4 fair 6-sided dice. What is the probability that the  4 numbers rolled sum to 13?",
+    "answer": "\\frac{35}{324}"
+  },
+  {
+    "id": "math_089",
+    "question": "Suppose that we roll 4 fair 6-sided dice. What is the probability that the  4 numbers rolled sum to 22?",
+    "answer": "\\frac{5}{648}"
+  },
+  {
+    "id": "math_089",
+    "question": "Suppose that we roll 2 fair 6-sided dice. What is the probability that the  2 numbers rolled sum to 2?",
+    "answer": "\\frac{1}{36}"
+  },
+  {
+    "id": "math_089",
+    "question": "Suppose that we roll 3 fair 6-sided dice. What is the probability that the  3 numbers rolled sum to 8?",
+    "answer": "\\frac{7}{72}"
+  },
+  {
+    "id": "math_090",
+    "question": "What is 87$\\%$ of 11$\\%$ of 134? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "12.82"
+  },
+  {
+    "id": "math_090",
+    "question": "What is 57$\\%$ of 85$\\%$ of 154? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "74.61"
+  },
+  {
+    "id": "math_090",
+    "question": "What is 63$\\%$ of 78$\\%$ of 156? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "76.66"
+  },
+  {
+    "id": "math_090",
+    "question": "What is 54$\\%$ of 35$\\%$ of 127? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "24.00"
+  },
+  {
+    "id": "math_090",
+    "question": "What is 97$\\%$ of 66$\\%$ of 114? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "72.98"
+  },
+  {
+    "id": "math_091",
+    "question": "A suitcase lock has 7 dials with the digits $0, 1, 2,..., 9$ on each. How many different settings are possible if all 7 digits have to be different?",
+    "answer": "604800"
+  },
+  {
+    "id": "math_091",
+    "question": "A suitcase lock has 2 dials with the digits $0, 1, 2,..., 9$ on each. How many different settings are possible if all 2 digits have to be different?",
+    "answer": "90"
+  },
+  {
+    "id": "math_091",
+    "question": "A suitcase lock has 5 dials with the digits $0, 1, 2,..., 9$ on each. How many different settings are possible if all 5 digits have to be different?",
+    "answer": "30240"
+  },
+  {
+    "id": "math_091",
+    "question": "A suitcase lock has 10 dials with the digits $0, 1, 2,..., 9$ on each. How many different settings are possible if all 10 digits have to be different?",
+    "answer": "3628800"
+  },
+  {
+    "id": "math_091",
+    "question": "A suitcase lock has 8 dials with the digits $0, 1, 2,..., 9$ on each. How many different settings are possible if all 8 digits have to be different?",
+    "answer": "1814400"
+  },
+  {
+    "id": "math_092",
+    "question": "Divide the reciprocal of $\\frac{1}{4}$ by the reciprocal of the reciprocal of $\\frac{1}{4}$.",
+    "answer": "16"
+  },
+  {
+    "id": "math_092",
+    "question": "Divide the reciprocal of $\\frac{7}{10}$ by the reciprocal of the reciprocal of $\\frac{7}{10}$.",
+    "answer": "\\frac{100}{49}"
+  },
+  {
+    "id": "math_092",
+    "question": "Divide the reciprocal of $\\frac{1}{1}$ by the reciprocal of the reciprocal of $\\frac{1}{1}$.",
+    "answer": "1"
+  },
+  {
+    "id": "math_092",
+    "question": "Divide the reciprocal of $\\frac{4}{5}$ by the reciprocal of the reciprocal of $\\frac{4}{5}$.",
+    "answer": "\\frac{25}{16}"
+  },
+  {
+    "id": "math_092",
+    "question": "Divide the reciprocal of $\\frac{4}{3}$ by the reciprocal of the reciprocal of $\\frac{4}{3}$.",
+    "answer": "\\frac{9}{16}"
+  },
+  {
+    "id": "math_093",
+    "question": "Line $l$ is a straight line. What is the value of $x$ in the diagram? ($x$ ends with $^\\circ$) [asy]\n\nsize(100); defaultpen(linewidth(0.497385)); import geometry;\n\ndraw(origin--(10,0),Arrows);\n\npair X = (5,0) + 5*dir(74);\n\ndraw((5,0)--X,EndArrow);\n\nlabel(\"$x + 23^\\circ$\",(5,0),NE);\n\nlabel(\"$2x+6^\\circ$\",(5,0),NW);\n\nlabel(\"$l$\",(0,0),NW);\n\n[/asy]",
+    "answer": "50.33^\\circ; 50.33^\\circ"
+  },
+  {
+    "id": "math_093",
+    "question": "Line $l$ is a straight line. What is the value of $x$ in the diagram? ($x$ ends with $^\\circ$) [asy]\n\nsize(108); defaultpen(linewidth(0.380207)); import geometry;\n\ndraw(origin--(10,0),Arrows);\n\npair X = (5,0) + 5*dir(74);\n\ndraw((5,0)--X,EndArrow);\n\nlabel(\"$x + 32^\\circ$\",(5,0),NE);\n\nlabel(\"$2x+8^\\circ$\",(5,0),NW);\n\nlabel(\"$l$\",(0,0),NW);\n\n[/asy]",
+    "answer": "46.67^\\circ; 46.67^\\circ"
+  },
+  {
+    "id": "math_093",
+    "question": "Line $l$ is a straight line. What is the value of $x$ in the diagram? ($x$ ends with $^\\circ$) [asy]\n\nsize(132); defaultpen(linewidth(0.558724)); import geometry;\n\ndraw(origin--(10,0),Arrows);\n\npair X = (5,0) + 5*dir(74);\n\ndraw((5,0)--X,EndArrow);\n\nlabel(\"$x + 31^\\circ$\",(5,0),NE);\n\nlabel(\"$2x+26^\\circ$\",(5,0),NW);\n\nlabel(\"$l$\",(0,0),NW);\n\n[/asy]",
+    "answer": "41.00^\\circ; 41.00^\\circ"
+  },
+  {
+    "id": "math_093",
+    "question": "Line $l$ is a straight line. What is the value of $x$ in the diagram? ($x$ ends with $^\\circ$) [asy]\n\nsize(122); defaultpen(linewidth(0.072075)); import geometry;\n\ndraw(origin--(10,0),Arrows);\n\npair X = (5,0) + 5*dir(74);\n\ndraw((5,0)--X,EndArrow);\n\nlabel(\"$x + 37^\\circ$\",(5,0),NE);\n\nlabel(\"$2x+24^\\circ$\",(5,0),NW);\n\nlabel(\"$l$\",(0,0),NW);\n\n[/asy]",
+    "answer": "39.67^\\circ; 39.67^\\circ"
+  },
+  {
+    "id": "math_093",
+    "question": "Line $l$ is a straight line. What is the value of $x$ in the diagram? ($x$ ends with $^\\circ$) [asy]\n\nsize(102); defaultpen(linewidth(0.436220)); import geometry;\n\ndraw(origin--(10,0),Arrows);\n\npair X = (5,0) + 5*dir(74);\n\ndraw((5,0)--X,EndArrow);\n\nlabel(\"$x + 24^\\circ$\",(5,0),NE);\n\nlabel(\"$2x+30^\\circ$\",(5,0),NW);\n\nlabel(\"$l$\",(0,0),NW);\n\n[/asy]",
+    "answer": "42.00^\\circ; 42.00^\\circ"
+  },
+  {
+    "id": "math_094",
+    "question": "Let $8x^2 + 3x + c = 0.$ What value of $c$ will give us exactly one solution for $x$? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "0.28"
+  },
+  {
+    "id": "math_094",
+    "question": "Let $8x^2 + 2x + c = 0.$ What value of $c$ will give us exactly one solution for $x$? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "0.12"
+  },
+  {
+    "id": "math_094",
+    "question": "Let $10x^2 + 3x + c = 0.$ What value of $c$ will give us exactly one solution for $x$? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "0.23"
+  },
+  {
+    "id": "math_094",
+    "question": "Let $-1x^2 + -7x + c = 0.$ What value of $c$ will give us exactly one solution for $x$? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "-12.25"
+  },
+  {
+    "id": "math_094",
+    "question": "Let $2x^2 + -10x + c = 0.$ What value of $c$ will give us exactly one solution for $x$? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "12.50"
+  },
+  {
+    "id": "math_095",
+    "question": "For a certain species of ocean fish, 10 fish can exist per cubic meter of water without the symptoms of overcrowding. If doctors want to study 571 fish, what is the minimum number of cubic meters of water necessary to maintain a healthy study environment?",
+    "answer": "58"
+  },
+  {
+    "id": "math_095",
+    "question": "For a certain species of ocean fish, 6 fish can exist per cubic meter of water without the symptoms of overcrowding. If doctors want to study 190 fish, what is the minimum number of cubic meters of water necessary to maintain a healthy study environment?",
+    "answer": "32"
+  },
+  {
+    "id": "math_095",
+    "question": "For a certain species of ocean fish, 7 fish can exist per cubic meter of water without the symptoms of overcrowding. If doctors want to study 964 fish, what is the minimum number of cubic meters of water necessary to maintain a healthy study environment?",
+    "answer": "138"
+  },
+  {
+    "id": "math_095",
+    "question": "For a certain species of ocean fish, 2 fish can exist per cubic meter of water without the symptoms of overcrowding. If doctors want to study 349 fish, what is the minimum number of cubic meters of water necessary to maintain a healthy study environment?",
+    "answer": "175"
+  },
+  {
+    "id": "math_095",
+    "question": "For a certain species of ocean fish, 7 fish can exist per cubic meter of water without the symptoms of overcrowding. If doctors want to study 703 fish, what is the minimum number of cubic meters of water necessary to maintain a healthy study environment?",
+    "answer": "101"
+  },
+  {
+    "id": "math_096",
+    "question": "If $5x+6y = 4$ and $y = 6$, what is the value of $x$? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "-6.40; -6.40"
+  },
+  {
+    "id": "math_096",
+    "question": "If $3x+2y = 9$ and $y = 2$, what is the value of $x$? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "1.67; 1.67"
+  },
+  {
+    "id": "math_096",
+    "question": "If $9x+9y = 4$ and $y = 6$, what is the value of $x$? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "-5.56; -5.56"
+  },
+  {
+    "id": "math_096",
+    "question": "If $6x+3y = 4$ and $y = 2$, what is the value of $x$? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "-0.33; -0.33"
+  },
+  {
+    "id": "math_096",
+    "question": "If $3x+5y = 4$ and $y = 3$, what is the value of $x$? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "-3.67; -3.67"
+  },
+  {
+    "id": "math_097",
+    "question": "I have twenty balls numbered 1 through 46 in a bin.  In how many ways can I select 5 balls, if the order in which I draw them doesn't matter?",
+    "answer": "1370754"
+  },
+  {
+    "id": "math_097",
+    "question": "I have twenty balls numbered 1 through 16 in a bin.  In how many ways can I select 16 balls, if the order in which I draw them doesn't matter?",
+    "answer": "1"
+  },
+  {
+    "id": "math_097",
+    "question": "I have twenty balls numbered 1 through 34 in a bin.  In how many ways can I select 29 balls, if the order in which I draw them doesn't matter?",
+    "answer": "278256"
+  },
+  {
+    "id": "math_097",
+    "question": "I have twenty balls numbered 1 through 48 in a bin.  In how many ways can I select 37 balls, if the order in which I draw them doesn't matter?",
+    "answer": "22595200368"
+  },
+  {
+    "id": "math_097",
+    "question": "I have twenty balls numbered 1 through 46 in a bin.  In how many ways can I select 41 balls, if the order in which I draw them doesn't matter?",
+    "answer": "1370754"
+  },
+  {
+    "id": "math_098",
+    "question": "What is the perimeter of a rhombus with diagonals of lengths 41 and 21 units? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "92.13"
+  },
+  {
+    "id": "math_098",
+    "question": "What is the perimeter of a rhombus with diagonals of lengths 10 and 29 units? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "61.35"
+  },
+  {
+    "id": "math_098",
+    "question": "What is the perimeter of a rhombus with diagonals of lengths 5 and 31 units? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "62.80"
+  },
+  {
+    "id": "math_098",
+    "question": "What is the perimeter of a rhombus with diagonals of lengths 29 and 41 units? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "100.44"
+  },
+  {
+    "id": "math_098",
+    "question": "What is the perimeter of a rhombus with diagonals of lengths 20 and 18 units? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "53.81"
+  },
+  {
+    "id": "math_099",
+    "question": "A right triangle has two sides of length 8 units each.  What is the area of the triangle, in square units?",
+    "answer": "32"
+  },
+  {
+    "id": "math_099",
+    "question": "A right triangle has two sides of length 46 units each.  What is the area of the triangle, in square units?",
+    "answer": "1058"
+  },
+  {
+    "id": "math_099",
+    "question": "A right triangle has two sides of length 65 units each.  What is the area of the triangle, in square units?",
+    "answer": "2112.5"
+  },
+  {
+    "id": "math_099",
+    "question": "A right triangle has two sides of length 10 units each.  What is the area of the triangle, in square units?",
+    "answer": "50"
+  },
+  {
+    "id": "math_099",
+    "question": "A right triangle has two sides of length 40 units each.  What is the area of the triangle, in square units?",
+    "answer": "800"
+  },
+  {
+    "id": "math_100",
+    "question": "Let $$x={8\\over{(\\sqrt9+1)(\\root 4\\of9+1)(\\root 8\\of9+1)(\\root\n{16}\\of9+1)}}.$$Find $(x+1)^{48}$.",
+    "answer": "729"
+  },
+  {
+    "id": "math_100",
+    "question": "Let $$x={1\\over{(\\sqrt2+1)(\\root 4\\of2+1)(\\root 8\\of2+1)(\\root\n{16}\\of2+1)}}.$$Find $(x+1)^{48}$.",
+    "answer": "8"
+  },
+  {
+    "id": "math_100",
+    "question": "Let $$x={6\\over{(\\sqrt7+1)(\\root 4\\of7+1)(\\root 8\\of7+1)(\\root\n{16}\\of7+1)}}.$$Find $(x+1)^{48}$.",
+    "answer": "343"
+  },
+  {
+    "id": "math_100",
+    "question": "Let $$x={5\\over{(\\sqrt6+1)(\\root 4\\of6+1)(\\root 8\\of6+1)(\\root\n{16}\\of6+1)}}.$$Find $(x+1)^{48}$.",
+    "answer": "216"
+  },
+  {
+    "id": "math_100",
+    "question": "Let $$x={2\\over{(\\sqrt3+1)(\\root 4\\of3+1)(\\root 8\\of3+1)(\\root\n{16}\\of3+1)}}.$$Find $(x+1)^{48}$.",
+    "answer": "27"
+  },
+  {
+    "id": "math_101",
+    "question": "In right triangle $ABC$, we have $AB = {24}$, $BC = {24}$, and $\\angle ABC = 90^\\circ$. If $M$ is on $\\overline{AC}$ such that $\\overline{BM}$ is a median of $\\triangle ABC$, then what is $\\cos \\angle ABM$? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "0.71"
+  },
+  {
+    "id": "math_101",
+    "question": "In right triangle $ABC$, we have $AB = {21}$, $BC = {17}$, and $\\angle ABC = 90^\\circ$. If $M$ is on $\\overline{AC}$ such that $\\overline{BM}$ is a median of $\\triangle ABC$, then what is $\\cos \\angle ABM$? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "0.78"
+  },
+  {
+    "id": "math_101",
+    "question": "In right triangle $ABC$, we have $AB = {19}$, $BC = {23}$, and $\\angle ABC = 90^\\circ$. If $M$ is on $\\overline{AC}$ such that $\\overline{BM}$ is a median of $\\triangle ABC$, then what is $\\cos \\angle ABM$? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "0.64"
+  },
+  {
+    "id": "math_101",
+    "question": "In right triangle $ABC$, we have $AB = {22}$, $BC = {30}$, and $\\angle ABC = 90^\\circ$. If $M$ is on $\\overline{AC}$ such that $\\overline{BM}$ is a median of $\\triangle ABC$, then what is $\\cos \\angle ABM$? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "0.59"
+  },
+  {
+    "id": "math_101",
+    "question": "In right triangle $ABC$, we have $AB = {28}$, $BC = {6}$, and $\\angle ABC = 90^\\circ$. If $M$ is on $\\overline{AC}$ such that $\\overline{BM}$ is a median of $\\triangle ABC$, then what is $\\cos \\angle ABM$? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "0.98"
+  },
+  {
+    "id": "math_102",
+    "question": "Find the smallest positive value of $x$ such that\n\\[\\tan 60^\\circ + 2 \\tan 80^\\circ = \\tan x^\\circ.\\] Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "85.63"
+  },
+  {
+    "id": "math_102",
+    "question": "Find the smallest positive value of $x$ such that\n\\[\\tan 90^\\circ + 2 \\tan 30^\\circ = \\tan x^\\circ.\\] Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "90.00"
+  },
+  {
+    "id": "math_102",
+    "question": "Find the smallest positive value of $x$ such that\n\\[\\tan 10^\\circ + 2 \\tan 80^\\circ = \\tan x^\\circ.\\] Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "85.04"
+  },
+  {
+    "id": "math_102",
+    "question": "Find the smallest positive value of $x$ such that\n\\[\\tan 20^\\circ + 2 \\tan 60^\\circ = \\tan x^\\circ.\\] Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "75.36"
+  },
+  {
+    "id": "math_102",
+    "question": "Find the smallest positive value of $x$ such that\n\\[\\tan 20^\\circ + 2 \\tan 90^\\circ = \\tan x^\\circ.\\] Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "90.00"
+  },
+  {
+    "id": "math_103",
+    "question": "In coordinate space, $A = (59, 39, 27),$ $B = (50, 33, 22),$ $C = (-22, -12, -19),$ and $D = (-49, -21, -37).$  Find the intersection point of lines $AB$ and $CD.$",
+    "answer": "[-13  -9 -13]"
+  },
+  {
+    "id": "math_103",
+    "question": "In coordinate space, $A = (7, 25, 13),$ $B = (31, 61, 33),$ $C = (-92, -47, -74),$ and $D = (-38, -17, -26).$  Find the intersection point of lines $AB$ and $CD.$",
+    "answer": "[-11  -2  -2]"
+  },
+  {
+    "id": "math_103",
+    "question": "In coordinate space, $A = (21, 26, 28),$ $B = (26, 33, 37),$ $C = (-22, -21, -23),$ and $D = (-67, -51, -38).$  Find the intersection point of lines $AB$ and $CD.$",
+    "answer": "[ -4  -9 -17]"
+  },
+  {
+    "id": "math_103",
+    "question": "In coordinate space, $A = (25, 71, 59),$ $B = (15, 31, 24),$ $C = (-1, -10, -5),$ and $D = (-1, -10, -5).$  Find the intersection point of lines $AB$ and $CD.$",
+    "answer": "[ 7 -1 -4]"
+  },
+  {
+    "id": "math_103",
+    "question": "In coordinate space, $A = (5, 10, -10),$ $B = (23, 58, 26),$ $C = (-13, -48, -66),$ and $D = (-25, -88, -106).$  Find the intersection point of lines $AB$ and $CD.$",
+    "answer": "[  2   2 -16]"
+  },
+  {
+    "id": "math_104",
+    "question": "If $\\tan x+\\tan y=4$ and $\\cot x+\\cot y=8$, compute $\\tan (x+y)$. Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "8.00; 8.00"
+  },
+  {
+    "id": "math_104",
+    "question": "If $\\tan x+\\tan y=8$ and $\\cot x+\\cot y=9$, compute $\\tan (x+y)$. Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "72.00; 72.00"
+  },
+  {
+    "id": "math_104",
+    "question": "If $\\tan x+\\tan y=9$ and $\\cot x+\\cot y=10$, compute $\\tan (x+y)$. Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "90.00; 90.00"
+  },
+  {
+    "id": "math_104",
+    "question": "If $\\tan x+\\tan y=3$ and $\\cot x+\\cot y=6$, compute $\\tan (x+y)$. Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "6.00; 6.00"
+  },
+  {
+    "id": "math_104",
+    "question": "If $\\tan x+\\tan y=6$ and $\\cot x+\\cot y=5$, compute $\\tan (x+y)$. Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "-30.00; -30.00"
+  },
+  {
+    "id": "math_105",
+    "question": "Find the value of $a_2+a_4+a_6+\\dots+a_{48}$ if $ a_1, a_2, a_3, \\ldots $ is an arithmetic progression with common difference $1$ and \\[a_1+a_2+a_3+\\dots+a_{48}=318.\\]",
+    "answer": "171"
+  },
+  {
+    "id": "math_105",
+    "question": "Find the value of $a_2+a_4+a_6+\\dots+a_{30}$ if $ a_1, a_2, a_3, \\ldots $ is an arithmetic progression with common difference $1$ and \\[a_1+a_2+a_3+\\dots+a_{30}=289.\\]",
+    "answer": "152"
+  },
+  {
+    "id": "math_105",
+    "question": "Find the value of $a_2+a_4+a_6+\\dots+a_{34}$ if $ a_1, a_2, a_3, \\ldots $ is an arithmetic progression with common difference $3$ and \\[a_1+a_2+a_3+\\dots+a_{34}=97.\\]",
+    "answer": "74"
+  },
+  {
+    "id": "math_105",
+    "question": "Find the value of $a_2+a_4+a_6+\\dots+a_{48}$ if $ a_1, a_2, a_3, \\ldots $ is an arithmetic progression with common difference $2$ and \\[a_1+a_2+a_3+\\dots+a_{48}=142.\\]",
+    "answer": "95"
+  },
+  {
+    "id": "math_105",
+    "question": "Find the value of $a_2+a_4+a_6+\\dots+a_{14}$ if $ a_1, a_2, a_3, \\ldots $ is an arithmetic progression with common difference $5$ and \\[a_1+a_2+a_3+\\dots+a_{14}=323.\\]",
+    "answer": "179"
+  },
+  {
+    "id": "math_106",
+    "question": "A number $x$ is 7 larger than its reciprocal. What is the value of $\\left(x-\\frac{1}{x}\\right)^3$?",
+    "answer": "343"
+  },
+  {
+    "id": "math_106",
+    "question": "A number $x$ is 10 larger than its reciprocal. What is the value of $\\left(x-\\frac{1}{x}\\right)^2$?",
+    "answer": "100"
+  },
+  {
+    "id": "math_106",
+    "question": "A number $x$ is 5 larger than its reciprocal. What is the value of $\\left(x-\\frac{1}{x}\\right)^1$?",
+    "answer": "5"
+  },
+  {
+    "id": "math_106",
+    "question": "A number $x$ is 7 larger than its reciprocal. What is the value of $\\left(x-\\frac{1}{x}\\right)^5$?",
+    "answer": "16807"
+  },
+  {
+    "id": "math_106",
+    "question": "A number $x$ is 3 larger than its reciprocal. What is the value of $\\left(x-\\frac{1}{x}\\right)^3$?",
+    "answer": "27"
+  },
+  {
+    "id": "math_107",
+    "question": "A function is defined as $q(x) = x^7 - 10.3626x + 4$. What expression can be used to describe $f(4x)$? Express your answer in simplified form in terms of $x$.",
+    "answer": "16384x^7 - 41.4504x + 4"
+  },
+  {
+    "id": "math_107",
+    "question": "A function is defined as $g(x) = x^7 - 40.7662x + 4$. What expression can be used to describe $f(5x)$? Express your answer in simplified form in terms of $x$.",
+    "answer": "78125x^7 - 203.831x + 4"
+  },
+  {
+    "id": "math_107",
+    "question": "A function is defined as $h(x) = x^4 - 14.0772x + 4$. What expression can be used to describe $f(3x)$? Express your answer in simplified form in terms of $x$.",
+    "answer": "81x^4 - 42.2316x + 4"
+  },
+  {
+    "id": "math_107",
+    "question": "A function is defined as $q(x) = x^10 - 36.7386x + 4$. What expression can be used to describe $f(10x)$? Express your answer in simplified form in terms of $x$.",
+    "answer": "10000000000x^10 - 367.38599999999997x + 4"
+  },
+  {
+    "id": "math_107",
+    "question": "A function is defined as $b(x) = x^7 - 38.7663x + 4$. What expression can be used to describe $f(4x)$? Express your answer in simplified form in terms of $x$.",
+    "answer": "16384x^7 - 155.0652x + 4"
+  },
+  {
+    "id": "math_108",
+    "question": "What is the value of $b+c$ if $x^2+bx+c>0$ only when $x\\in (-\\infty, -6)\\cup(-5, \\infty)$?",
+    "answer": "41"
+  },
+  {
+    "id": "math_108",
+    "question": "What is the value of $b+c$ if $x^2+bx+c>0$ only when $x\\in (-\\infty, -5)\\cup(9, \\infty)$?",
+    "answer": "-49"
+  },
+  {
+    "id": "math_108",
+    "question": "What is the value of $b+c$ if $x^2+bx+c>0$ only when $x\\in (-\\infty, -5)\\cup(4, \\infty)$?",
+    "answer": "-19"
+  },
+  {
+    "id": "math_108",
+    "question": "What is the value of $b+c$ if $x^2+bx+c>0$ only when $x\\in (-\\infty, -9)\\cup(3, \\infty)$?",
+    "answer": "-21"
+  },
+  {
+    "id": "math_108",
+    "question": "What is the value of $b+c$ if $x^2+bx+c>0$ only when $x\\in (-\\infty, 1)\\cup(-3, \\infty)$?",
+    "answer": "-1"
+  },
+  {
+    "id": "math_109",
+    "question": "If $x$ is the average of $8$, $-6$, and $14$ and if $y$ is the cube root of $245$, find $x^2 + y^3$. Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "273.44; 273.44"
+  },
+  {
+    "id": "math_109",
+    "question": "If $x$ is the average of $-1$, $10$, and $-8$ and if $y$ is the cube root of $377$, find $x^2 + y^3$. Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "377.11; 377.11"
+  },
+  {
+    "id": "math_109",
+    "question": "If $x$ is the average of $16$, $8$, and $9$ and if $y$ is the cube root of $788$, find $x^2 + y^3$. Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "909.00; 909.00"
+  },
+  {
+    "id": "math_109",
+    "question": "If $x$ is the average of $-2$, $4$, and $12$ and if $y$ is the cube root of $541$, find $x^2 + y^3$. Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "562.78; 562.78"
+  },
+  {
+    "id": "math_109",
+    "question": "If $x$ is the average of $6$, $-10$, and $-8$ and if $y$ is the cube root of $821$, find $x^2 + y^3$. Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "837.00; 837.00"
+  },
+  {
+    "id": "math_110",
+    "question": "A parabola $ax^2+bx+c$ contains the points $(-5,0)$, $(0,4)$, and $(3,0)$. Find the value $100a+10b+c$. Express the answer in fraction from or integer.",
+    "answer": "-28"
+  },
+  {
+    "id": "math_110",
+    "question": "A parabola $ax^2+bx+c$ contains the points $(-1,0)$, $(0,1)$, and $(5,0)$. Find the value $100a+10b+c$. Express the answer in fraction from or integer.",
+    "answer": "-11"
+  },
+  {
+    "id": "math_110",
+    "question": "A parabola $ax^2+bx+c$ contains the points $(-5,0)$, $(0,3)$, and $(1,0)$. Find the value $100a+10b+c$. Express the answer in fraction from or integer.",
+    "answer": "-81"
+  },
+  {
+    "id": "math_110",
+    "question": "A parabola $ax^2+bx+c$ contains the points $(-4,0)$, $(0,3)$, and $(4,0)$. Find the value $100a+10b+c$. Express the answer in fraction from or integer.",
+    "answer": "\\frac{-63}{4}"
+  },
+  {
+    "id": "math_110",
+    "question": "A parabola $ax^2+bx+c$ contains the points $(-1,0)$, $(0,2)$, and $(4,0)$. Find the value $100a+10b+c$. Express the answer in fraction from or integer.",
+    "answer": "-33"
+  },
+  {
+    "id": "math_111",
+    "question": "At Central Middle School the $106$ students who take the AMC 8 meet in the evening to talk about problems and eat an average of two cookies apiece. James and Kate are baking Bonnie's Best Bar Cookies this year. Their recipe, which makes a pan of $16$ cookies, list these items:\n\n$\\bullet$ $1\\frac{1}{6}$ cups of flour\n\n$\\bullet$ $6$ eggs\n\n$\\bullet$ $6$ tablespoons butter\n\n$\\bullet$ $\\frac{3}{7}$ cups sugar\n\n$\\bullet$ $1$ package of chocolate drops.\n\nThey will make only full recipes, no partial recipes.\n\nJames and Kate must make enough pans of cookies. There are $6$ tablespoons in a stick of butter. How many sticks of butter will be needed? (Some butter may be left over, of course.)",
+    "answer": "14"
+  },
+  {
+    "id": "math_111",
+    "question": "At Central Middle School the $147$ students who take the AMC 8 meet in the evening to talk about problems and eat an average of two cookies apiece. James and Kate are baking Bonnie's Best Bar Cookies this year. Their recipe, which makes a pan of $13$ cookies, list these items:\n\n$\\bullet$ $1\\frac{1}{2}$ cups of flour\n\n$\\bullet$ $6$ eggs\n\n$\\bullet$ $4$ tablespoons butter\n\n$\\bullet$ $\\frac{3}{6}$ cups sugar\n\n$\\bullet$ $1$ package of chocolate drops.\n\nThey will make only full recipes, no partial recipes.\n\nJames and Kate must make enough pans of cookies. There are $7$ tablespoons in a stick of butter. How many sticks of butter will be needed? (Some butter may be left over, of course.)",
+    "answer": "14"
+  },
+  {
+    "id": "math_111",
+    "question": "At Central Middle School the $117$ students who take the AMC 8 meet in the evening to talk about problems and eat an average of two cookies apiece. James and Kate are baking Bonnie's Best Bar Cookies this year. Their recipe, which makes a pan of $10$ cookies, list these items:\n\n$\\bullet$ $1\\frac{1}{4}$ cups of flour\n\n$\\bullet$ $8$ eggs\n\n$\\bullet$ $5$ tablespoons butter\n\n$\\bullet$ $\\frac{3}{7}$ cups sugar\n\n$\\bullet$ $1$ package of chocolate drops.\n\nThey will make only full recipes, no partial recipes.\n\nJames and Kate must make enough pans of cookies. There are $9$ tablespoons in a stick of butter. How many sticks of butter will be needed? (Some butter may be left over, of course.)",
+    "answer": "14"
+  },
+  {
+    "id": "math_111",
+    "question": "At Central Middle School the $178$ students who take the AMC 8 meet in the evening to talk about problems and eat an average of two cookies apiece. James and Kate are baking Bonnie's Best Bar Cookies this year. Their recipe, which makes a pan of $10$ cookies, list these items:\n\n$\\bullet$ $1\\frac{1}{2}$ cups of flour\n\n$\\bullet$ $1$ eggs\n\n$\\bullet$ $7$ tablespoons butter\n\n$\\bullet$ $\\frac{3}{5}$ cups sugar\n\n$\\bullet$ $1$ package of chocolate drops.\n\nThey will make only full recipes, no partial recipes.\n\nJames and Kate must make enough pans of cookies. There are $7$ tablespoons in a stick of butter. How many sticks of butter will be needed? (Some butter may be left over, of course.)",
+    "answer": "36"
+  },
+  {
+    "id": "math_111",
+    "question": "At Central Middle School the $170$ students who take the AMC 8 meet in the evening to talk about problems and eat an average of two cookies apiece. James and Kate are baking Bonnie's Best Bar Cookies this year. Their recipe, which makes a pan of $19$ cookies, list these items:\n\n$\\bullet$ $1\\frac{1}{6}$ cups of flour\n\n$\\bullet$ $7$ eggs\n\n$\\bullet$ $4$ tablespoons butter\n\n$\\bullet$ $\\frac{3}{6}$ cups sugar\n\n$\\bullet$ $1$ package of chocolate drops.\n\nThey will make only full recipes, no partial recipes.\n\nJames and Kate must make enough pans of cookies. There are $7$ tablespoons in a stick of butter. How many sticks of butter will be needed? (Some butter may be left over, of course.)",
+    "answer": "11"
+  },
+  {
+    "id": "math_112",
+    "question": "Find the smallest number $y$ such that $y^2 = 16$.",
+    "answer": "-4"
+  },
+  {
+    "id": "math_112",
+    "question": "Find the smallest number $y$ such that $y^2 = 4$.",
+    "answer": "-2"
+  },
+  {
+    "id": "math_112",
+    "question": "Find the smallest number $y$ such that $y^2 = 64$.",
+    "answer": "-8"
+  },
+  {
+    "id": "math_112",
+    "question": "Find the smallest number $y$ such that $y^2 = 196$.",
+    "answer": "-14"
+  },
+  {
+    "id": "math_112",
+    "question": "Find the smallest number $y$ such that $y^2 = 400$.",
+    "answer": "-20"
+  },
+  {
+    "id": "math_113",
+    "question": "Given $x = 9$, find the value of $7x^2 + -10x + 10$.",
+    "answer": "487"
+  },
+  {
+    "id": "math_113",
+    "question": "Given $x = 6$, find the value of $8x^2 + -3x + -6$.",
+    "answer": "264"
+  },
+  {
+    "id": "math_113",
+    "question": "Given $x = -1$, find the value of $3x^2 + -10x + 9$.",
+    "answer": "22"
+  },
+  {
+    "id": "math_113",
+    "question": "Given $x = 1$, find the value of $-3x^2 + 8x + 3$.",
+    "answer": "8"
+  },
+  {
+    "id": "math_113",
+    "question": "Given $x = -5$, find the value of $-8x^2 + 6x + 1$.",
+    "answer": "-229"
+  },
+  {
+    "id": "math_114",
+    "question": "Let $f(x) = 2x+7$ and $g(x) = 9x+1$. What is the value of g(f(7)+6)?",
+    "answer": "244"
+  },
+  {
+    "id": "math_114",
+    "question": "Let $f(x) = 6x+1$ and $g(x) = 7x+2$. What is the value of g(f(6)+4)?",
+    "answer": "289"
+  },
+  {
+    "id": "math_114",
+    "question": "Let $f(x) = 3x+10$ and $g(x) = 7x+3$. What is the value of g(f(1)+6)?",
+    "answer": "136"
+  },
+  {
+    "id": "math_114",
+    "question": "Let $f(x) = 10x+6$ and $g(x) = 4x+8$. What is the value of g(f(8)+3)?",
+    "answer": "364"
+  },
+  {
+    "id": "math_114",
+    "question": "Let $f(x) = 4x+2$ and $g(x) = 9x+1$. What is the value of g(f(5)+4)?",
+    "answer": "235"
+  },
+  {
+    "id": "math_115",
+    "question": "Given the equations $3x+y=21,5y+z=20$ and $3x+5z=33$, what is the value of the sum $x+y+z$? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "12.33; 12.33"
+  },
+  {
+    "id": "math_115",
+    "question": "Given the equations $3x+y=26,5y+z=35$ and $3x+5z=31$, what is the value of the sum $x+y+z$? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "15.33; 15.33"
+  },
+  {
+    "id": "math_115",
+    "question": "Given the equations $3x+y=17,5y+z=3$ and $3x+5z=49$, what is the value of the sum $x+y+z$? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "11.50; 11.50"
+  },
+  {
+    "id": "math_115",
+    "question": "Given the equations $3x+y=42,5y+z=13$ and $3x+5z=19$, what is the value of the sum $x+y+z$? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "12.33; 12.33"
+  },
+  {
+    "id": "math_115",
+    "question": "Given the equations $3x+y=23,5y+z=50$ and $3x+5z=4$, what is the value of the sum $x+y+z$? Only final answer should be rounded to two decimal places but intermediate results should not be rounded.",
+    "answer": "12.83; 12.83"
+  }
+]

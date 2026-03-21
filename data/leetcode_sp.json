@@ -1,0 +1,577 @@
+[
+  {
+    "id": "3380",
+    "question": "Given the points: [(1,1),(1,3),(3,1),(3,3)], find the maximum area of a rectangle that can be formed such that no points lie strictly inside the rectangle.",
+    "answer": "4"
+  },
+  {
+    "id": "3378",
+    "question": "Given an array of positive integers A = [2,4,8,3,9] and a threshold t = 5, find the number of connected components in the graph where there is an edge between two nodes a and b if and only if the least common multiple (LCM) of a and b is less than or equal to t.",
+    "answer": "4"
+  },
+  {
+    "id": "3370",
+    "question": "Given an integer n = 5, find the smallest number that has all set bits such that the binary representation of the result is a superset of the binary representation of n.",
+    "answer": "7"
+  },
+  {
+    "id": "3345",
+    "question": "Find the smallest number greater than or equal to 10 such that the product of its digits is divisible by 2.",
+    "answer": "10"
+  },
+  {
+    "id": "3001",
+    "question": "On an 8x8 chessboard, a king is at position (1, 1), a queen is at position (8, 8), and the target position to capture the queen is (2, 3). Find the minimum number of moves the king needs to capture the queen.",
+    "answer": "2"
+  },
+  {
+    "id": "2939",
+    "question": "Given integers a = 12, b = 5, and n = 4, determine the maximum product of a and b after at most n XOR operations, where each XOR operation can toggle a bit in both a and b.",
+    "answer": "98"
+  },
+  {
+    "id": "2928",
+    "question": "Suppose there are 5 candies and 3 children. Each child can receive up to 2 candies. How many ways can you distribute the candies among the children?",
+    "answer": "3"
+  },
+  {
+    "id": "2894",
+    "question": "Given a range of integers from 1 to 10, calculate the difference between the sum of numbers not divisible by 3 and the sum of numbers divisible by 3.",
+    "answer": "19"
+  },
+  {
+    "id": "2867",
+    "question": "Given a tree with 5 nodes and the following edges:\n[[1, 2],[1, 3],[2, 4],[2, 5]]\nCount the number of valid paths such that:\n1. Each path starts and ends at a non-prime node.\n2. The path contains at least one prime node.",
+    "answer": "4"
+  },
+  {
+    "id": "2849",
+    "question": "Starting at cell (2, 4), determine if it is possible to reach cell (7, 7) in exactly 6 time steps. You can move one step horizontally, vertically, or diagonally in one unit of time.",
+    "answer": "True"
+  },
+  {
+    "id": "2843",
+    "question": "Given two integers, low = 1 and high = 100, count how many symmetric integers exist in the range [low, high] (inclusive). An integer is symmetric if it has an even number of digits and the sum of the first half of the digits equals the sum of the second half.",
+    "answer": "9"
+  },
+  {
+    "id": "2806",
+    "question": "Suppose you have an initial balance of 100 dollars. If you make a purchase of 9 dollars, the amount will be rounded to the nearest multiple of 10 dollars. What will your remaining balance be after the purchase?",
+    "answer": "90"
+  },
+  {
+    "id": "2769",
+    "question": "Given a number 4 and an integer 1, you can perform at most 1 operations. Each operation allows you to increment or decrement the number by 1. What is the maximum achievable number after performing at most these operations?",
+    "answer": "6"
+  },
+  {
+    "id": "2761",
+    "question": "Given a target sum 10, find all pairs of prime numbers (p1, p2) such that p1 + p2 = target_sum and p1 <= p2.",
+    "answer": "[[3, 7], [5, 5]]"
+  },
+  {
+    "id": "2739",
+    "question": "A vehicle starts with 5 units of fuel and has access to 10 additional fuel tanks. Each additional tank can be used to extend the range by 10 units. The vehicle consumes 1 unit of fuel every 10 units of distance traveled, and for every 4 units of initial fuel, it can use one additional tank. What is the total distance the vehicle can travel?",
+    "answer": "60"
+  },
+  {
+    "id": "2709",
+    "question": "Given the array [2, 3, 6], determine if it is possible to traverse all elements starting from any number such that each step is between two numbers with a GCD greater than 1. Is it possible to traverse all pairs?",
+    "answer": "True"
+  },
+  {
+    "id": "2652",
+    "question": "Given a positive integer n = 7, calculate the sum of all integers between 1 and n (inclusive) that are divisible by 3, 5, or 7.",
+    "answer": "21"
+  },
+  {
+    "id": "2651",
+    "question": "A train is scheduled to arrive at 15:00 hours. However, due to a delay of 5 hours, calculate the updated arrival time (in 24-hour format).",
+    "answer": "20:00"
+  },
+  {
+    "id": "2601",
+    "question": "Given an array of integers [4,9,6,10], perform the following operation on each element: subtract the largest prime number less than the difference between the current element and the previous element (or the element itself if it is the first element). Determine if it is possible to make the array strictly increasing after these operations.",
+    "answer": "True"
+  },
+  {
+    "id": "2591",
+    "question": "You have 20 dollars to distribute among 3 children. The distribution must satisfy the following rules:\n1. All money must be distributed.\n2. Each child receives at least 1 dollar.\n3. No child receives 4 dollars.\nDetermine the maximum number of children who can receive exactly 8 dollars.",
+    "answer": "1"
+  },
+  {
+    "id": "2582",
+    "question": "There are 4 players standing in a circle, and they start passing a pillow clockwise.\nInitially, player 1 has the pillow, and the pillow is passed to the next player every second.\nThe direction alternates every 3 seconds (after a full cycle).\nWho will have the pillow after 5 seconds?",
+    "answer": "2"
+  },
+  {
+    "id": "2579",
+    "question": "A pattern starts with a single colored cell at the center.\nAt each step, the pattern expands such that each cell from the previous step is surrounded by new cells.\nAfter 1 steps, how many cells are colored in total?",
+    "answer": "1"
+  },
+  {
+    "id": "2550",
+    "question": "There are 3 monkeys sitting on the vertices of a regular polygon with 3 sides. Each monkey randomly chooses a direction (clockwise or counterclockwise) to jump to an adjacent vertex. If two monkeys collide on the same vertex, it counts as a collision. Calculate the total number of possible collisions, modulo $10^9 + 7$.",
+    "answer": "6"
+  },
+  {
+    "id": "2525",
+    "question": "A box has a length of 1000 units, a width of 35 units, a height of 700 units, and a mass of 300 kilograms. Categorize the box based on the following criteria:\n- If the box's volume is greater than or equal to 10^9 cubic units or any of its dimensions are greater than or equal to 10,000 units, it is 'Bulky'.\n- If the mass of the box is greater than or equal to 100 kilograms, it is 'Heavy'.\n- If the box is both 'Bulky' and 'Heavy', it is categorized as 'Both'.\n- If the box is neither 'Bulky' nor 'Heavy', it is categorized as 'Neither'.\nWhat is the category of the box?",
+    "answer": "Heavy"
+  },
+  {
+    "id": "2514",
+    "question": "Given the sentence: 'too hot', count the number of distinct anagrams of the sentence. An anagram is a rearrangement of letters to form a new word or phrase. Answer the result modulo 10^9 + 7.",
+    "answer": "18"
+  },
+  {
+    "id": "2481",
+    "question": "A circle is to be divided into 4 equal slices. What is the minimum number of straight cuts required to achieve this?",
+    "answer": "2"
+  },
+  {
+    "id": "2469",
+    "question": "Given a temperature of 36.50°C, convert it to Kelvin and Fahrenheit. Provide the results as a list [Kelvin, Fahrenheit], rounded to two decimal places.",
+    "answer": "[309.65, 97.70]"
+  },
+  {
+    "id": "2427",
+    "question": "Given two integers 12 and 6, find the number of common factors of both numbers. A common factor is an integer that divides both 12 and 6 without leaving a remainder.",
+    "answer": "4"
+  },
+  {
+    "id": "2409",
+    "question": "Alice and Bob are traveling to a city. Alice arrives on 08-15 and leaves on 08-18. Bob arrives on 08-16 and leaves on 08-19. How many days do Alice and Bob spend together in the city?",
+    "answer": "3"
+  },
+  {
+    "id": "2396",
+    "question": "Is the number 9 strictly palindromic? A strictly palindromic number is a number that is palindromic in every base from 2 to 7. Answer True if it is strictly palindromic, otherwise answer False.",
+    "answer": "False"
+  },
+  {
+    "id": "2376",
+    "question": "Given a positive integer 20, count the number of special integers between 1 and 20 (inclusive). A special integer is a number that has all unique digits.",
+    "answer": "19"
+  },
+  {
+    "id": "2249",
+    "question": "Given 1 circle(s) with the following properties:\n- Circle 1: Center at (2, 2), Radius = 1\nCount the number of lattice points (points with integer coordinates) that lie inside or on the boundary of the circle(s).",
+    "answer": "5"
+  },
+  {
+    "id": "2235",
+    "question": "Given two integers 12 and 5, answer their sum.",
+    "answer": "17"
+  },
+  {
+    "id": "2177",
+    "question": "Given an integer 33, find three consecutive integers that sum to 33. If such integers exist, answer them as a list in ascending order. Otherwise, answer an empty list.",
+    "answer": "[10, 11, 12]"
+  },
+  {
+    "id": "2169",
+    "question": "Given two positive integers 2 and 3, count the number of operations required to reduce one of them to zero. In each operation, subtract the smaller number from the larger one. Answer the total number of operations.",
+    "answer": "3"
+  },
+  {
+    "id": "2162",
+    "question": "A microwave has a numeric keypad, and you start at digit 1. It costs 2 to move your finger to another digit and 1 to press a digit. Given a target cooking time of 600 seconds, calculate the minimum cost to set the microwave to the target time. The cooking time can be set in the format MMSS (minutes and seconds), where MM and SS are two-digit numbers.",
+    "answer": "6"
+  },
+  {
+    "id": "2139",
+    "question": "Given a target score of 19 and a maximum of 2 doubling operations, calculate the minimum number of moves required to reach the target score. In each move, you can either increment the current score by 1 or double it (if you have remaining doubling operations).",
+    "answer": "7"
+  },
+  {
+    "id": "2125",
+    "question": "Given a bank represented as a list of binary strings, calculate the total number of laser beams between rows. Each '1' in a row represents a security device, and a laser beam exists between two devices in different rows if there are no devices in the rows between them. The bank is as follows:\n- 011001\n- 000000\n- 010100\n- 001000\nAnswer the total number of laser beams.",
+    "answer": "8"
+  },
+  {
+    "id": "2119",
+    "question": "Given an integer 526, determine if it is the same after being reversed twice. Answer True if the number remains the same after double reversal, otherwise answer False.",
+    "answer": "True"
+  },
+  {
+    "id": "2110",
+    "question": "Given an array of stock prices [3, 2, 1, 4], count the number of smooth descent periods. A smooth descent period is a sequence of consecutive days where the price decreases by exactly 1 each day. Answer the total number of such periods.",
+    "answer": "7"
+  },
+  {
+    "id": "2081",
+    "question": "Find the sum of the smallest 5 numbers that are palindromic in both base 10 and base 2. A number is palindromic if it reads the same forwards and backwards.",
+    "answer": "25"
+  },
+  {
+    "id": "2038",
+    "question": "Given a string of colors AAABABB, determine the winner of the game. Alice and Bob take turns removing pieces from the string. A player can only remove a piece if both of its neighbors are the same color as the piece being removed. Alice starts first. Answer True if Alice wins, otherwise answer False.",
+    "answer": "True"
+  },
+  {
+    "id": "2029",
+    "question": "Given a list of stones with values [2, 1], determine if Alice can win the game. Alice and Bob take turns removing stones from the list, and the sum of the removed stones must be divisible by 3. Alice starts first. Answer True if Alice can win, otherwise answer False.",
+    "answer": "True"
+  },
+  {
+    "id": "2019",
+    "question": "Given the math expression '7+3*1*2' and a list of student answers [20, 13, 42], calculate the total score of the students. Each correct answer scores 5 points, and each incorrect but valid answer scores 2 points. Answer the total score.",
+    "answer": "7"
+  },
+  {
+    "id": "2001",
+    "question": "Given a list of rectangles with dimensions [[4, 8],[3, 6],[10, 20],[15, 30]], count the number of pairs of interchangeable rectangles. Two rectangles are interchangeable if they have the same width-to-height ratio. Answer the total number of such pairs.",
+    "answer": "6"
+  },
+  {
+    "id": "1954",
+    "question": "Given that you need to collect at least 13 apples from a square garden, determine the minimum perimeter of the garden such that the total number of apples collected is at least 13. The garden is centered at the origin, and the number of apples at each point (i, j) is given by the formula |i| + |j|.",
+    "answer": "16"
+  },
+  {
+    "id": "1952",
+    "question": "Given an integer 4, determine if it has exactly three divisors. Answer True if it has exactly three divisors, otherwise answer False.",
+    "answer": "True"
+  },
+  {
+    "id": "1927",
+    "question": "Given a string 5023, determine if Alice can win the sum game. Alice and Bob take turns replacing question marks with digits (0-9). Alice starts first. The game ends when there are no more question marks. Alice wins if the sum of the first half of the string is not equal to the sum of the second half. Answer True if Alice can win, otherwise answer False.",
+    "answer": "False"
+  },
+  {
+    "id": "1925",
+    "question": "Given an integer n = 5, count the number of square sum triples (a, b, c) such that a² + b² = c², where a, b, and c are integers between 1 and 5. Answer the total number of such triples.",
+    "answer": "2"
+  },
+  {
+    "id": "1916",
+    "question": "Given an array [-1,0,1] representing the parent-child relationship of rooms in an ant colony, count the number of ways to build all the rooms. The first room (room 0) has no parent, and each subsequent room's parent is a previous room. Answer the number of ways modulo 10^9 + 7.",
+    "answer": "1"
+  },
+  {
+    "id": "1904",
+    "question": "You are given the start time 09:31 and the finish time 10:14. Calculate the number of full 15-minute rounds you have played. A full round starts at the beginning of a 15-minute interval (e.g., 00:00, 00:15, 00:30, 00:45). Answer the number of full rounds.",
+    "answer": "1"
+  },
+  {
+    "id": "1896",
+    "question": "Given the boolean expression '1&(0|1)', determine the minimum number of operations required to change its final value. An operation consists of flipping a bit (0 to 1 or 1 to 0) or changing an operator (AND to OR or OR to AND). Answer the minimum number of operations.",
+    "answer": "1"
+  },
+  {
+    "id": "1884",
+    "question": "You are given a building with 100 floors and 2 eggs. Determine the minimum number of attempts needed to find the critical floor (the highest floor from which an egg can be dropped without breaking). Answer the minimum number of attempts.",
+    "answer": "14"
+  },
+  {
+    "id": "1872",
+    "question": "Given a list of stones with values [-1, 2, -3, 4, -5], determine the maximum score difference that the first player can achieve over the second player in the stone game. The game rules are as follows: 1. Players take turns removing stones from the pile. 2. The first player removes one stone, and each subsequent move removes one more stone than the previous move. 3. The game ends when there are no more stones to remove. Answer the maximum score difference.",
+    "answer": "5"
+  },
+  {
+    "id": "1862",
+    "question": "Given a list of numbers [2, 5, 9], calculate the sum of the floor division of all pairs of numbers. The floor division of two numbers x and y is defined as the greatest integer less than or equal to x / y. Answer the sum modulo 1,000,000,007.",
+    "answer": "10"
+  },
+  {
+    "id": "1860",
+    "question": "You are given two integers, memory1 = 2 and memory2 = 2. Every second, a memory leak occurs, and the memory with more available memory loses 1, 2, 3, ... units of memory sequentially until both memories are less than the current second's required memory. Answer the number of seconds needed for the memory leak to stop and the remaining memory in each memory unit.",
+    "answer": "[3, 1, 0]"
+  },
+  {
+    "id": "1799",
+    "question": "You are given an array of 4 positive integers: [3, 4, 6, 8]. In each operation, you select two numbers from the array, compute their greatest common divisor (GCD), and add the product of the GCD and the operation number to your score. After performing 2 operations, answer the maximum score you can achieve.",
+    "answer": "11"
+  },
+  {
+    "id": "1776",
+    "question": "There are 4 cars traveling in the same direction along a one-lane road. The positions and speeds of the cars are given as follows: [(1,2), (2,1), (4,3), (7,2)]. Each car will catch up to the next car ahead of it, forming a car fleet. Answer an array of the time each car will collide with the next car ahead of it, or -1 if it will never collide.",
+    "answer": "[1.00, -1.00, 3.00, -1.00]"
+  },
+  {
+    "id": "1742",
+    "question": "You are given a range of ball numbers from 1 to 10. Each ball is placed in a box labeled with the sum of its digits. What is the maximum number of balls in any box?",
+    "answer": "2"
+  },
+  {
+    "id": "1739",
+    "question": "You are given a task to build a staircase-like structure using 3 boxes. The structure is built as follows: the first level has 1 box, the second level has 2 boxes, the third level has 3 boxes, and so on. Each level must be completely filled before moving to the next level. What is the minimum number of boxes you need to build the structure?",
+    "answer": "3"
+  },
+  {
+    "id": "1728",
+    "question": "In a 4x4 grid, the mouse 'M' starts at one position, the cat 'C' at another, and the food 'F' at a third position. The mouse can jump up to 2 cells per move, and the cat can jump up to 2 cells per move. The grid contains walls ('#') that block movement. The mouse wins if it reaches the food before the cat catches it. Can the mouse win? Here is the grid:\n\n...#\n....\n.F..\n#MC#",
+    "answer": "True"
+  },
+  {
+    "id": "1716",
+    "question": "Hercy wants to save money in the Leetcode bank. He starts by putting in $1 on Monday, $2 on Tuesday, $3 on Wednesday, and so on, increasing by $1 each day. Every subsequent Monday, he increases the base amount by $1 (e.g., the next Monday, he starts with $2 instead of $1). Given that he saves money for 4 days, how much money will he have in total?",
+    "answer": "10"
+  },
+  {
+    "id": "1688",
+    "question": "In a single-elimination tournament with 7 teams, each match results in one team advancing and the other being eliminated. How many matches are played in total until a winner is determined?",
+    "answer": "6"
+  },
+  {
+    "id": "1648",
+    "question": "You have an inventory of colored balls, where the value of each ball is represented by the list [2, 5]. You need to sell 4 balls. Each time you sell a ball, its value decreases by 1. What is the maximum profit you can achieve?",
+    "answer": "14"
+  },
+  {
+    "id": "1641",
+    "question": "Given an integer n = 2, answer the number of strings of length n that consist only of vowels (a, e, i, o, u) and are lexicographically sorted. A string s is lexicographically sorted if for all valid i, s[i] is the same as or comes before s[i+1] in the alphabet.",
+    "answer": "15"
+  },
+  {
+    "id": "1588",
+    "question": "Given an array of positive integers arr = [1, 4, 2, 5, 3], answer the sum of all possible odd-length subarrays of arr. A subarray is a contiguous subsequence of the array.",
+    "answer": "58"
+  },
+  {
+    "id": "1573",
+    "question": "Given a binary string s = \"10101\", you can split s into 3 non-empty strings s1, s2, and s3 where s1 + s2 + s3 = s. Answer the number of ways s can be split such that the number of ones is the same in s1, s2, and s3. Since the answer may be too large, answer it modulo 10^9 + 7.",
+    "answer": "4"
+  },
+  {
+    "id": "1563",
+    "question": "There are several stones arranged in a row, and each stone has an associated value which is an integer given in the array stoneValue = [6, 2, 3, 4, 5, 5]. In each round of the game, Alice divides the row into two non-empty rows (i.e. left row and right row), then Bob calculates the value of each row which is the sum of the values of all the stones in this row. Bob throws away the row which has the maximum value, and Alice's score increases by the value of the remaining row. If the value of the two rows are equal, Bob lets Alice decide which row will be thrown away. The next round starts with the remaining row. The game ends when there is only one stone remaining. Alice's score is initially zero. Answer the maximum score that Alice can obtain.",
+    "answer": "18"
+  },
+  {
+    "id": "1561",
+    "question": "There are 3n piles of coins of varying size, you and your friends will take piles of coins as follows: In each step, you will choose any 3 piles of coins (not necessarily consecutive). Of your choice, Alice will pick the pile with the maximum number of coins. You will pick the next pile with the maximum number of coins. Your friend Bob will pick the last pile. Repeat until there are no more piles of coins. Given an array of integers piles = [2, 4, 1, 2, 7, 8] where piles[i] is the number of coins in the ith pile. Answer the maximum number of coins that you can have.",
+    "answer": "9"
+  },
+  {
+    "id": "1551",
+    "question": "You have an array arr of length n where arr[i] = (2 * i) + 1 for all valid values of i (i.e., 0 <= i < n). In one operation, you can select two indices x and y where 0 <= x, y < n and subtract 1 from arr[x] and add 1 to arr[y] (i.e., perform arr[x] -= 1 and arr[y] += 1). The goal is to make all the elements of the array equal. It is guaranteed that all the elements of the array can be made equal using some operations. Given an integer n = 3, the length of the array, answer the minimum number of operations needed to make all the elements of arr equal.",
+    "answer": "2"
+  },
+  {
+    "id": "1524",
+    "question": "Given an array of integers arr = [1, 3, 5], answer the number of subarrays with an odd sum. Since the answer can be very large, answer it modulo 10^9 + 7.",
+    "answer": "4"
+  },
+  {
+    "id": "1523",
+    "question": "Given two non-negative integers low = 3 and high = 7. Answer the count of odd numbers between low and high (inclusive).",
+    "answer": "3"
+  },
+  {
+    "id": "1513",
+    "question": "Given a binary string s = \"0110111\", answer the number of substrings with all characters 1's. Since the answer may be too large, answer it modulo 10^9 + 7.",
+    "answer": "9"
+  },
+  {
+    "id": "1512",
+    "question": "Given an array of integers nums = [1, 2, 3, 1, 1, 3], answer the number of good pairs. A pair (i, j) is called good if nums[i] == nums[j] and i < j.",
+    "answer": "4"
+  },
+  {
+    "id": "1510",
+    "question": "Alice and Bob take turns playing a game, with Alice starting first. Initially, there are 4 stones in a pile. On each player's turn, that player makes a move consisting of removing any non-zero square number of stones in the pile. If a player cannot make a move, he/she loses the game. Given a positive integer 4, answer true if and only if Alice wins the game otherwise answer false, assuming both players play optimally.",
+    "answer": "True"
+  },
+  {
+    "id": "1492",
+    "question": "Given two positive integers n = 12 and k = 3, consider a list of all the factors of n sorted in ascending order. Answer the kth factor in this list or answer -1 if n has fewer than k factors.",
+    "answer": "3"
+  },
+  {
+    "id": "1478",
+    "question": "Given the positions of 5 houses at [1, 4, 8, 10, 20] and 3 mailboxes, allocate the mailboxes such that the total distance between each house and its nearest mailbox is minimized. What is the minimum total distance?",
+    "answer": "5"
+  },
+  {
+    "id": "1467",
+    "question": "Given 3 colors of balls with counts [2, 1, 1], what is the probability that two boxes will have the same number of distinct balls when the balls are randomly divided into two equal groups?",
+    "answer": "0.67"
+  },
+  {
+    "id": "1453",
+    "question": "Given 4 points on a 2D plane at coordinates [[-2, 0], [2, 0], [0, 2], [0, -2]] and a dartboard of radius 2, what is the maximum number of points that can be enclosed by the dartboard when it is placed optimally?",
+    "answer": "4"
+  },
+  {
+    "id": "1406",
+    "question": "Alice and Bob are playing a game with 4 stones, where each stone has a value. The values of the stones are [1, 2, 3, 7]. Players take turns, and on each turn, a player can take 1, 2, or 3 stones from the remaining stones. The score of a player is the sum of the values of the stones they have taken. The goal is to end the game with the highest score. Assuming both players play optimally, answer True if Alice can win, otherwise answer False.",
+    "answer": "False"
+  },
+  {
+    "id": "1401",
+    "question": "Given a circle with radius 1 centered at (0, 0) and a rectangle with bottom-left corner at (1, -1) and top-right corner at (3, 1), answer True if the circle and rectangle overlap, else answer False.",
+    "answer": "True"
+  },
+  {
+    "id": "1390",
+    "question": "Given a list of numbers: [21, 4, 7], calculate the sum of all divisors of numbers in the list that have exactly four divisors.",
+    "answer": "32"
+  },
+  {
+    "id": "1362",
+    "question": "Given a number 123, find two integers whose product is closest to either 124 or 125 and answer them in any order.",
+    "answer": "[5, 25]"
+  },
+  {
+    "id": "1344",
+    "question": "Given a clock showing 12 hour(s) and 30 minute(s), calculate the smaller angle (in degrees, e.g. 90^\\circ) between the hour and minute hands.",
+    "answer": "165^\\circ"
+  },
+  {
+    "id": "1323",
+    "question": "Given the number 9669, change at most one digit (6 to 9) to maximize the number. What is the resulting maximum number?",
+    "answer": "9969"
+  },
+  {
+    "id": "1307",
+    "question": "In a verbal arithmetic puzzle, each letter represents a unique digit (0-9). Given the words [\"SEND\", \"MORE\"] and the result \"MONEY\", find a mapping of letters to digits such that the sum of the numbers represented by the words equals the number represented by the result. Answer True if the equation is solvable, otherwise answer False.",
+    "answer": "True"
+  },
+  {
+    "id": "1304",
+    "question": "Generate 3 unique integers that sum up to 0.",
+    "answer": "[-2, 0, 2]"
+  },
+  {
+    "id": "1281",
+    "question": "Given the number 4421, what is the result of subtracting the sum of its digits from the product of its digits?",
+    "answer": "21"
+  },
+  {
+    "id": "1276",
+    "question": "Given 16 tomatoes and 7 cheeses, how many jumbo burgers and small burgers can be made without any leftover ingredients? Jumbo Burger: 4 tomato slices and 1 cheese slice. Small Burger: 2 Tomato slices and 1 cheese slice. Answer [jumbo_burgers, small_burgers] so that the number of remaining tomatoes equal to 0 and the number of remaining cheeses equal to 0. If it is not possible to make the remaining tomatoes and cheeses equal to 0, answer [].",
+    "answer": "[1, 6]"
+  },
+  {
+    "id": "1250",
+    "question": "Given an array of integers [12, 5, 7, 23], determine if it is a good array. An array is good if the greatest common divisor (GCD) of all its elements is 1. Answer True if the array is good otherwise answer False.",
+    "answer": "True"
+  },
+  {
+    "id": "1247",
+    "question": "Given two strings s1 = 'xy' and s2 = 'yx', consisting of characters 'x' and 'y', determine the minimum number of swaps needed to make the two strings equal. If it's not possible, answer -1.",
+    "answer": "2"
+  },
+  {
+    "id": "1237",
+    "question": "Given a custom function defined as f(x, y) = x * y, find all pairs (x, y) of positive integers such that f(x, y) = 3. Both x and y are in the range [1, 100]..",
+    "answer": "[[1, 3], [3, 1]]"
+  },
+  {
+    "id": "1227",
+    "question": "An airplane has 2 seats and 2 passengers. Each passenger has a ticket for a specific seat, but the first passenger to board loses their ticket and sits randomly in one of the seats. Each subsequent passenger sits in their assigned seat if it's available, or otherwise in a random empty seat. What is the probability that the 2-th passenger ends up in their assigned seat?",
+    "answer": "0.5"
+  },
+  {
+    "id": "1201",
+    "question": "An ugly number is a positive integer that is divisible by at least one of the numbers 2, 3, or 5. Find the 3-th ugly number.",
+    "answer": "4"
+  },
+  {
+    "id": "1185",
+    "question": "Given the date 2019-08-31 in the format YYYY-MM-DD, determine the day of the week. The output should be one of ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'].",
+    "answer": "Saturday"
+  },
+  {
+    "id": "1140",
+    "question": "A game involves 5 piles of stones where the piles contain [2, 7, 9, 4, 4] stones respectively. Two players take turns, and in each turn, a player can take between 1 and 2M piles of stones, where M starts at 1 and increases based on the maximum stones taken by the previous player. What is the maximum number of stones the first player can collect if both players play optimally?",
+    "answer": "10"
+  },
+  {
+    "id": "1137",
+    "question": "The Tribonacci sequence T(n) is defined as follows: T(0) = 0, T(1) = 1, T(2) = 1, and T(n) = T(n-1) + T(n-2) + T(n-3) for n >= 3. What is the value of T(25)?",
+    "answer": "1389537"
+  },
+  {
+    "id": "1104",
+    "question": "Consider a binary tree with a zigzag labeling. In this tree, the root is labeled 1, the second level is labeled from right to left as [3, 2], the third level from left to right as [4, 5, 6, 7], and so on. Given the label 18, find the path from the root to this label.",
+    "answer": "[1, 3, 4, 14, 18]"
+  },
+  {
+    "id": "1041",
+    "question": "A robot starts at the origin (0, 0) on a 2D plane and faces north. It can be given a sequence of instructions where:\n- 'G' means go straight one unit.\n- 'L' means turn 90 degrees to the left.\n- 'R' means turn 90 degrees to the right.\nGiven the sequence of instructions 'GGLLGG', determine if the robot is bounded in a circle. The robot is considered bounded in a circle if it returns to the origin after following the instructions indefinitely, or if it ends up facing a different direction than it started. Answer True if and only if there exists a circle in the plane such that the robot never leaves the circle, else False.",
+    "answer": "True"
+  },
+  {
+    "id": "1033",
+    "question": "Given three stones at positions 1, 2, and 5 on a number line, you can move each stone to any unoccupied position on the number line. The goal is to make the positions of the stones consecutive. Find the minimum and maximum number of moves required to achieve this. Answer an integer array answer of length 2 where: answer[0] is the minimum number of moves you can play, and answer[1] is the maximum number of moves you can play.",
+    "answer": "[1, 2]"
+  },
+  {
+    "id": "1030",
+    "question": "Given a matrix with 2 rows and 2 columns, and a center cell at (0, 1), answer all cells of the matrix in the order of their distance from the center cell. The distance between two cells (r1, c1) and (r2, c2) is |r1 - r2| + |c1 - c2|.",
+    "answer": "[[0, 1], [0, 0], [1, 1], [1, 0]]"
+  },
+  {
+    "id": "1025",
+    "question": "Alice and Bob take turns playing a game, with Alice starting first. Initially, there is a number N = 2 on the board. On each player's turn, they must choose a divisor x of the current number N such that 1 <= x < N and replace N with N - x. The player who cannot make a move loses the game. Will Alice win the game if both play optimally? Answer True if Alice win the game, else answer False.",
+    "answer": "True"
+  },
+  {
+    "id": "1017",
+    "question": "Convert the number 3 into its representation in base -2.",
+    "answer": "111"
+  },
+  {
+    "id": "1006",
+    "question": "Calculate the clumsy factorial of 10. The clumsy factorial is defined as applying the operations multiplication, division, addition, and subtraction in a cyclic order on 10 down to 1, starting with multiplication. For example, clumsy factorial of 4 is calculated as 4 * 3 // 2 + 1. What is the result of clumsy factorial of 10?",
+    "answer": "12"
+  },
+  {
+    "id": "991",
+    "question": "Starting with the number 5, how many operations are required to convert it to 8 using the following operations:\n1. Multiply the number by 2.\n2. Subtract 1 from the number.\nYou must minimize the total number of operations.\n",
+    "answer": "2"
+  },
+  {
+    "id": "976",
+    "question": "Given the side lengths 2, 1, and 2, what is the largest perimeter of a valid triangle that can be formed?",
+    "answer": "5"
+  },
+  {
+    "id": "973",
+    "question": "Given the points [(1, 3), (-2, 2)], what are the 1 closest points to the origin?",
+    "answer": "[(-2, 2)]"
+  },
+  {
+    "id": "972",
+    "question": "Are the two rational numbers S = 0.(52) and T = 0.5(25) equal?",
+    "answer": "True"
+  },
+  {
+    "id": "963",
+    "question": "Given the following points: [(1, 2), (2, 1), (1, 0), (0, 1)], what is the minimum area of a rectangle that can be formed?",
+    "answer": "2.00"
+  },
+  {
+    "id": "957",
+    "question": "Given the initial configuration of prison cells: [0, 1, 0, 1, 1, 0, 0, 1], after 7 days, what will the final configuration of the cells be?",
+    "answer": "[0, 0, 1, 1, 0, 0, 0, 0]"
+  },
+  {
+    "id": "939",
+    "question": "Given a set of points: [(1, 1), (1,3), (3,1), (3,3), (2,2)], what is the minimum area of a rectangle that can be formed by these points?",
+    "answer": "4"
+  },
+  {
+    "id": "920",
+    "question": "Given 3 different songs, you need to create a playlist of length 3. Each song must appear at least once, and a song can only be replayed after at least 1 other songs have been played. How many different playlists can be created?",
+    "answer": "6"
+  },
+  {
+    "id": "914",
+    "question": "You are given a deck of cards represented as [1, 2, 3, 4, 4, 3, 2, 1]. Can the deck be evenly divided into groups of size X (X ≥ 2) where each group contains exactly the same card values? Answer True if possible; otherwise, answer False.",
+    "answer": "True"
+  },
+  {
+    "id": "913",
+    "question": "Given an undirected graph representing a game between a mouse and a cat, where the graph is represented as {0: [1, 2, 3], 1: [0, 2, 3], 2: [0, 1, 3], 3: [0, 1, 2]}, the mouse starts at node 3, and the cat starts at node 1, determine the result of the game. The mouse wins if it can reach node 0 without being caught by the cat, the cat wins if it catches the mouse, and the game is a draw otherwise.",
+    "answer": "Mouse wins"
+  },
+  {
+    "id": "877",
+    "question": "Given piles of stones [5, 3, 4, 5], two players (Alice and Lee) take turns picking stones from either the start or end of the row. Alice starts first. Determine if Alice can always win assuming both players play optimally. Answer True if Alice wins the game, or False if Bob wins.",
+    "answer": "True"
+  }
+]

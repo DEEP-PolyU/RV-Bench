@@ -1,0 +1,2877 @@
+[
+  {
+    "id": "lc_001",
+    "question": "Calculate the clumsy factorial of 11. The clumsy factorial is defined as applying the operations multiplication, division, addition, and subtraction in a cyclic order on 11 down to 1, starting with multiplication. For example, clumsy factorial of 4 is calculated as 4 * 3 // 2 + 1. What is the result of clumsy factorial of 11?",
+    "answer": "10"
+  },
+  {
+    "id": "lc_001",
+    "question": "Calculate the clumsy factorial of 9. The clumsy factorial is defined as applying the operations multiplication, division, addition, and subtraction in a cyclic order on 9 down to 1, starting with multiplication. For example, clumsy factorial of 4 is calculated as 4 * 3 // 2 + 1. What is the result of clumsy factorial of 9?",
+    "answer": "11"
+  },
+  {
+    "id": "lc_001",
+    "question": "Calculate the clumsy factorial of 4. The clumsy factorial is defined as applying the operations multiplication, division, addition, and subtraction in a cyclic order on 4 down to 1, starting with multiplication. For example, clumsy factorial of 4 is calculated as 4 * 3 // 2 + 1. What is the result of clumsy factorial of 4?",
+    "answer": "7"
+  },
+  {
+    "id": "lc_001",
+    "question": "Calculate the clumsy factorial of 12. The clumsy factorial is defined as applying the operations multiplication, division, addition, and subtraction in a cyclic order on 12 down to 1, starting with multiplication. For example, clumsy factorial of 4 is calculated as 4 * 3 // 2 + 1. What is the result of clumsy factorial of 12?",
+    "answer": "13"
+  },
+  {
+    "id": "lc_001",
+    "question": "Calculate the clumsy factorial of 14. The clumsy factorial is defined as applying the operations multiplication, division, addition, and subtraction in a cyclic order on 14 down to 1, starting with multiplication. For example, clumsy factorial of 4 is calculated as 4 * 3 // 2 + 1. What is the result of clumsy factorial of 14?",
+    "answer": "16"
+  },
+  {
+    "id": "lc_002",
+    "question": "Convert the number 26 into its representation in base -2.",
+    "answer": "1101110"
+  },
+  {
+    "id": "lc_002",
+    "question": "Convert the number 25 into its representation in base -2.",
+    "answer": "1101001"
+  },
+  {
+    "id": "lc_002",
+    "question": "Convert the number 12 into its representation in base -2.",
+    "answer": "11100"
+  },
+  {
+    "id": "lc_002",
+    "question": "Convert the number 45 into its representation in base -2.",
+    "answer": "1111101"
+  },
+  {
+    "id": "lc_002",
+    "question": "Convert the number 24 into its representation in base -2.",
+    "answer": "1101000"
+  },
+  {
+    "id": "lc_003",
+    "question": "Alice and Bob take turns playing a game, with Alice starting first. Initially, there is a number N = 2 on the board. On each player's turn, they must choose a divisor x of the current number N such that 1 <= x < N and replace N with N - x. The player who cannot make a move loses the game. Will Alice win the game if both play optimally? Answer True if Alice win the game, else answer False.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_003",
+    "question": "Alice and Bob take turns playing a game, with Alice starting first. Initially, there is a number N = 7 on the board. On each player's turn, they must choose a divisor x of the current number N such that 1 <= x < N and replace N with N - x. The player who cannot make a move loses the game. Will Alice win the game if both play optimally? Answer True if Alice win the game, else answer False.",
+    "answer": "False"
+  },
+  {
+    "id": "lc_003",
+    "question": "Alice and Bob take turns playing a game, with Alice starting first. Initially, there is a number N = 10 on the board. On each player's turn, they must choose a divisor x of the current number N such that 1 <= x < N and replace N with N - x. The player who cannot make a move loses the game. Will Alice win the game if both play optimally? Answer True if Alice win the game, else answer False.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_003",
+    "question": "Alice and Bob take turns playing a game, with Alice starting first. Initially, there is a number N = 3 on the board. On each player's turn, they must choose a divisor x of the current number N such that 1 <= x < N and replace N with N - x. The player who cannot make a move loses the game. Will Alice win the game if both play optimally? Answer True if Alice win the game, else answer False.",
+    "answer": "False"
+  },
+  {
+    "id": "lc_003",
+    "question": "Alice and Bob take turns playing a game, with Alice starting first. Initially, there is a number N = 9 on the board. On each player's turn, they must choose a divisor x of the current number N such that 1 <= x < N and replace N with N - x. The player who cannot make a move loses the game. Will Alice win the game if both play optimally? Answer True if Alice win the game, else answer False.",
+    "answer": "False"
+  },
+  {
+    "id": "lc_004",
+    "question": "Given a matrix with 3 rows and 3 columns, and a center cell at (0, 0), return all cells of the matrix in the order of their distance from the center cell. The distance between two cells (r1, c1) and (r2, c2) is |r1 - r2| + |c1 - c2|.",
+    "answer": "[[0, 0], [0, 1], [1, 0], [0, 2], [1, 1], [2, 0], [1, 2], [2, 1], [2, 2]]"
+  },
+  {
+    "id": "lc_004",
+    "question": "Given a matrix with 3 rows and 3 columns, and a center cell at (1, 1), return all cells of the matrix in the order of their distance from the center cell. The distance between two cells (r1, c1) and (r2, c2) is |r1 - r2| + |c1 - c2|.",
+    "answer": "[[1, 1], [0, 1], [1, 0], [1, 2], [2, 1], [0, 0], [0, 2], [2, 0], [2, 2]]"
+  },
+  {
+    "id": "lc_004",
+    "question": "Given a matrix with 5 rows and 4 columns, and a center cell at (1, 3), return all cells of the matrix in the order of their distance from the center cell. The distance between two cells (r1, c1) and (r2, c2) is |r1 - r2| + |c1 - c2|.",
+    "answer": "[[1, 3], [0, 3], [1, 2], [2, 3], [0, 2], [1, 1], [2, 2], [3, 3], [0, 1], [1, 0], [2, 1], [3, 2], [4, 3], [0, 0], [2, 0], [3, 1], [4, 2], [3, 0], [4, 1], [4, 0]]"
+  },
+  {
+    "id": "lc_004",
+    "question": "Given a matrix with 3 rows and 4 columns, and a center cell at (0, 2), return all cells of the matrix in the order of their distance from the center cell. The distance between two cells (r1, c1) and (r2, c2) is |r1 - r2| + |c1 - c2|.",
+    "answer": "[[0, 2], [0, 1], [0, 3], [1, 2], [0, 0], [1, 1], [1, 3], [2, 2], [1, 0], [2, 1], [2, 3], [2, 0]]"
+  },
+  {
+    "id": "lc_004",
+    "question": "Given a matrix with 5 rows and 4 columns, and a center cell at (2, 0), return all cells of the matrix in the order of their distance from the center cell. The distance between two cells (r1, c1) and (r2, c2) is |r1 - r2| + |c1 - c2|.",
+    "answer": "[[2, 0], [1, 0], [2, 1], [3, 0], [0, 0], [1, 1], [2, 2], [3, 1], [4, 0], [0, 1], [1, 2], [2, 3], [3, 2], [4, 1], [0, 2], [1, 3], [3, 3], [4, 2], [0, 3], [4, 3]]"
+  },
+  {
+    "id": "lc_005",
+    "question": "Given three stones at positions 2, 6, and 7 on a number line, you can move each stone to any unoccupied position on the number line. The goal is to make the positions of the stones consecutive. Find the minimum and maximum number of moves required to achieve this. Answer an integer array answer of length 2 where: answer[0] is the minimum number of moves you can play, and answer[1] is the maximum number of moves you can play.",
+    "answer": "[1, 3]"
+  },
+  {
+    "id": "lc_005",
+    "question": "Given three stones at positions 1, 3, and 9 on a number line, you can move each stone to any unoccupied position on the number line. The goal is to make the positions of the stones consecutive. Find the minimum and maximum number of moves required to achieve this. Answer an integer array answer of length 2 where: answer[0] is the minimum number of moves you can play, and answer[1] is the maximum number of moves you can play.",
+    "answer": "[2, 6]"
+  },
+  {
+    "id": "lc_005",
+    "question": "Given three stones at positions 3, 8, and 10 on a number line, you can move each stone to any unoccupied position on the number line. The goal is to make the positions of the stones consecutive. Find the minimum and maximum number of moves required to achieve this. Answer an integer array answer of length 2 where: answer[0] is the minimum number of moves you can play, and answer[1] is the maximum number of moves you can play.",
+    "answer": "[2, 5]"
+  },
+  {
+    "id": "lc_005",
+    "question": "Given three stones at positions 1, 2, and 3 on a number line, you can move each stone to any unoccupied position on the number line. The goal is to make the positions of the stones consecutive. Find the minimum and maximum number of moves required to achieve this. Answer an integer array answer of length 2 where: answer[0] is the minimum number of moves you can play, and answer[1] is the maximum number of moves you can play.",
+    "answer": "[0, 0]"
+  },
+  {
+    "id": "lc_005",
+    "question": "Given three stones at positions 4, 7, and 10 on a number line, you can move each stone to any unoccupied position on the number line. The goal is to make the positions of the stones consecutive. Find the minimum and maximum number of moves required to achieve this. Answer an integer array answer of length 2 where: answer[0] is the minimum number of moves you can play, and answer[1] is the maximum number of moves you can play.",
+    "answer": "[3, 4]"
+  },
+  {
+    "id": "lc_006",
+    "question": "A robot starts at the origin (0, 0) on a 2D plane and faces north. It can be given a sequence of instructions where:\n- 'G' means go straight one unit.\n- 'L' means turn 90 degrees to the left.\n- 'R' means turn 90 degrees to the right.\nGiven the sequence of instructions 'LRR', determine if the robot is bounded in a circle. The robot is considered bounded in a circle if it returns to the origin after following the instructions indefinitely, or if it ends up facing a different direction than it started. Answer True if and only if there exists a circle in the plane such that the robot never leaves the circle, else False.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_006",
+    "question": "A robot starts at the origin (0, 0) on a 2D plane and faces north. It can be given a sequence of instructions where:\n- 'G' means go straight one unit.\n- 'L' means turn 90 degrees to the left.\n- 'R' means turn 90 degrees to the right.\nGiven the sequence of instructions 'LGGLG', determine if the robot is bounded in a circle. The robot is considered bounded in a circle if it returns to the origin after following the instructions indefinitely, or if it ends up facing a different direction than it started. Answer True if and only if there exists a circle in the plane such that the robot never leaves the circle, else False.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_006",
+    "question": "A robot starts at the origin (0, 0) on a 2D plane and faces north. It can be given a sequence of instructions where:\n- 'G' means go straight one unit.\n- 'L' means turn 90 degrees to the left.\n- 'R' means turn 90 degrees to the right.\nGiven the sequence of instructions 'GGRLL', determine if the robot is bounded in a circle. The robot is considered bounded in a circle if it returns to the origin after following the instructions indefinitely, or if it ends up facing a different direction than it started. Answer True if and only if there exists a circle in the plane such that the robot never leaves the circle, else False.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_006",
+    "question": "A robot starts at the origin (0, 0) on a 2D plane and faces north. It can be given a sequence of instructions where:\n- 'G' means go straight one unit.\n- 'L' means turn 90 degrees to the left.\n- 'R' means turn 90 degrees to the right.\nGiven the sequence of instructions 'GRRGLRR', determine if the robot is bounded in a circle. The robot is considered bounded in a circle if it returns to the origin after following the instructions indefinitely, or if it ends up facing a different direction than it started. Answer True if and only if there exists a circle in the plane such that the robot never leaves the circle, else False.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_006",
+    "question": "A robot starts at the origin (0, 0) on a 2D plane and faces north. It can be given a sequence of instructions where:\n- 'G' means go straight one unit.\n- 'L' means turn 90 degrees to the left.\n- 'R' means turn 90 degrees to the right.\nGiven the sequence of instructions 'GRLR', determine if the robot is bounded in a circle. The robot is considered bounded in a circle if it returns to the origin after following the instructions indefinitely, or if it ends up facing a different direction than it started. Answer True if and only if there exists a circle in the plane such that the robot never leaves the circle, else False.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_007",
+    "question": "Consider a binary tree with a zigzag labeling. In this tree, the root is labeled 1, the second level is labeled from right to left as [3, 2], the third level from left to right as [4, 5, 6, 7], and so on. Given the label 24, find the path from the root to this label.",
+    "answer": "[1, 2, 6, 11, 24]"
+  },
+  {
+    "id": "lc_007",
+    "question": "Consider a binary tree with a zigzag labeling. In this tree, the root is labeled 1, the second level is labeled from right to left as [3, 2], the third level from left to right as [4, 5, 6, 7], and so on. Given the label 12, find the path from the root to this label.",
+    "answer": "[1, 3, 5, 12]"
+  },
+  {
+    "id": "lc_007",
+    "question": "Consider a binary tree with a zigzag labeling. In this tree, the root is labeled 1, the second level is labeled from right to left as [3, 2], the third level from left to right as [4, 5, 6, 7], and so on. Given the label 20, find the path from the root to this label.",
+    "answer": "[1, 3, 5, 13, 20]"
+  },
+  {
+    "id": "lc_007",
+    "question": "Consider a binary tree with a zigzag labeling. In this tree, the root is labeled 1, the second level is labeled from right to left as [3, 2], the third level from left to right as [4, 5, 6, 7], and so on. Given the label 21, find the path from the root to this label.",
+    "answer": "[1, 3, 5, 13, 21]"
+  },
+  {
+    "id": "lc_007",
+    "question": "Consider a binary tree with a zigzag labeling. In this tree, the root is labeled 1, the second level is labeled from right to left as [3, 2], the third level from left to right as [4, 5, 6, 7], and so on. Given the label 27, find the path from the root to this label.",
+    "answer": "[1, 2, 6, 10, 27]"
+  },
+  {
+    "id": "lc_008",
+    "question": "The Tribonacci sequence T(n) is defined as follows: T(0) = 0, T(1) = 1, T(2) = 1, and T(n) = T(n-1) + T(n-2) + T(n-3) for n >= 3. What is the value of T(17)?",
+    "answer": "10609"
+  },
+  {
+    "id": "lc_008",
+    "question": "The Tribonacci sequence T(n) is defined as follows: T(0) = 0, T(1) = 1, T(2) = 1, and T(n) = T(n-1) + T(n-2) + T(n-3) for n >= 3. What is the value of T(9)?",
+    "answer": "81"
+  },
+  {
+    "id": "lc_008",
+    "question": "The Tribonacci sequence T(n) is defined as follows: T(0) = 0, T(1) = 1, T(2) = 1, and T(n) = T(n-1) + T(n-2) + T(n-3) for n >= 3. What is the value of T(5)?",
+    "answer": "7"
+  },
+  {
+    "id": "lc_008",
+    "question": "The Tribonacci sequence T(n) is defined as follows: T(0) = 0, T(1) = 1, T(2) = 1, and T(n) = T(n-1) + T(n-2) + T(n-3) for n >= 3. What is the value of T(20)?",
+    "answer": "66012"
+  },
+  {
+    "id": "lc_008",
+    "question": "The Tribonacci sequence T(n) is defined as follows: T(0) = 0, T(1) = 1, T(2) = 1, and T(n) = T(n-1) + T(n-2) + T(n-3) for n >= 3. What is the value of T(11)?",
+    "answer": "274"
+  },
+  {
+    "id": "lc_009",
+    "question": "A game involves 6 piles of stones where the piles contain [8, 4, 7, 5, 8, 16] stones respectively. Two players take turns, and in each turn, a player can take between 1 and 2M piles of stones, where M starts at 1 and increases based on the maximum stones taken by the previous player. What is the maximum number of stones the first player can collect if both players play optimally?",
+    "answer": "31"
+  },
+  {
+    "id": "lc_009",
+    "question": "A game involves 2 piles of stones where the piles contain [12, 18] stones respectively. Two players take turns, and in each turn, a player can take between 1 and 2M piles of stones, where M starts at 1 and increases based on the maximum stones taken by the previous player. What is the maximum number of stones the first player can collect if both players play optimally?",
+    "answer": "30"
+  },
+  {
+    "id": "lc_009",
+    "question": "A game involves 6 piles of stones where the piles contain [12, 15, 18, 5, 20, 3] stones respectively. Two players take turns, and in each turn, a player can take between 1 and 2M piles of stones, where M starts at 1 and increases based on the maximum stones taken by the previous player. What is the maximum number of stones the first player can collect if both players play optimally?",
+    "answer": "35"
+  },
+  {
+    "id": "lc_009",
+    "question": "A game involves 2 piles of stones where the piles contain [10, 13] stones respectively. Two players take turns, and in each turn, a player can take between 1 and 2M piles of stones, where M starts at 1 and increases based on the maximum stones taken by the previous player. What is the maximum number of stones the first player can collect if both players play optimally?",
+    "answer": "23"
+  },
+  {
+    "id": "lc_009",
+    "question": "A game involves 5 piles of stones where the piles contain [17, 14, 14, 19, 3] stones respectively. Two players take turns, and in each turn, a player can take between 1 and 2M piles of stones, where M starts at 1 and increases based on the maximum stones taken by the previous player. What is the maximum number of stones the first player can collect if both players play optimally?",
+    "answer": "39"
+  },
+  {
+    "id": "lc_010",
+    "question": "Given the date 2016-06-21 in the format YYYY-MM-DD, determine the day of the week. The output should be one of ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'].",
+    "answer": "Tuesday"
+  },
+  {
+    "id": "lc_010",
+    "question": "Given the date 2009-08-15 in the format YYYY-MM-DD, determine the day of the week. The output should be one of ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'].",
+    "answer": "Saturday"
+  },
+  {
+    "id": "lc_010",
+    "question": "Given the date 2087-09-12 in the format YYYY-MM-DD, determine the day of the week. The output should be one of ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'].",
+    "answer": "Friday"
+  },
+  {
+    "id": "lc_010",
+    "question": "Given the date 2016-09-21 in the format YYYY-MM-DD, determine the day of the week. The output should be one of ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'].",
+    "answer": "Wednesday"
+  },
+  {
+    "id": "lc_010",
+    "question": "Given the date 2075-03-25 in the format YYYY-MM-DD, determine the day of the week. The output should be one of ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'].",
+    "answer": "Monday"
+  },
+  {
+    "id": "lc_011",
+    "question": "An ugly number is a positive integer that is divisible by at least one of the numbers 4, 9, or 1. Find the 3-th ugly number.",
+    "answer": "3"
+  },
+  {
+    "id": "lc_011",
+    "question": "An ugly number is a positive integer that is divisible by at least one of the numbers 5, 3, or 5. Find the 2-th ugly number.",
+    "answer": "5"
+  },
+  {
+    "id": "lc_011",
+    "question": "An ugly number is a positive integer that is divisible by at least one of the numbers 2, 6, or 12. Find the 3-th ugly number.",
+    "answer": "6"
+  },
+  {
+    "id": "lc_011",
+    "question": "An ugly number is a positive integer that is divisible by at least one of the numbers 3, 9, or 5. Find the 3-th ugly number.",
+    "answer": "6"
+  },
+  {
+    "id": "lc_011",
+    "question": "An ugly number is a positive integer that is divisible by at least one of the numbers 3, 4, or 11. Find the 2-th ugly number.",
+    "answer": "4"
+  },
+  {
+    "id": "lc_012",
+    "question": "An airplane has 18 seats and 18 passengers. Each passenger has a ticket for a specific seat, but the first passenger to board loses their ticket and sits randomly in one of the seats. Each subsequent passenger sits in their assigned seat if it's available, or otherwise in a random empty seat. What is the probability that the 18-th passenger ends up in their assigned seat?",
+    "answer": "0.5"
+  },
+  {
+    "id": "lc_012",
+    "question": "An airplane has 9 seats and 9 passengers. Each passenger has a ticket for a specific seat, but the first passenger to board loses their ticket and sits randomly in one of the seats. Each subsequent passenger sits in their assigned seat if it's available, or otherwise in a random empty seat. What is the probability that the 9-th passenger ends up in their assigned seat?",
+    "answer": "0.5"
+  },
+  {
+    "id": "lc_012",
+    "question": "An airplane has 5 seats and 5 passengers. Each passenger has a ticket for a specific seat, but the first passenger to board loses their ticket and sits randomly in one of the seats. Each subsequent passenger sits in their assigned seat if it's available, or otherwise in a random empty seat. What is the probability that the 5-th passenger ends up in their assigned seat?",
+    "answer": "0.5"
+  },
+  {
+    "id": "lc_012",
+    "question": "An airplane has 10 seats and 10 passengers. Each passenger has a ticket for a specific seat, but the first passenger to board loses their ticket and sits randomly in one of the seats. Each subsequent passenger sits in their assigned seat if it's available, or otherwise in a random empty seat. What is the probability that the 10-th passenger ends up in their assigned seat?",
+    "answer": "0.5"
+  },
+  {
+    "id": "lc_012",
+    "question": "An airplane has 20 seats and 20 passengers. Each passenger has a ticket for a specific seat, but the first passenger to board loses their ticket and sits randomly in one of the seats. Each subsequent passenger sits in their assigned seat if it's available, or otherwise in a random empty seat. What is the probability that the 20-th passenger ends up in their assigned seat?",
+    "answer": "0.5"
+  },
+  {
+    "id": "lc_013",
+    "question": "Given a custom function defined as f(x, y) = x + y, find all pairs (x, y) of positive integers such that f(x, y) = 7. Both x and y are in the range [1, 100].",
+    "answer": "[[1, 6], [2, 5], [3, 4], [4, 3], [5, 2], [6, 1]]"
+  },
+  {
+    "id": "lc_013",
+    "question": "Given a custom function defined as f(x, y) = x^2 + y^2, find all pairs (x, y) of positive integers such that f(x, y) = 7. Both x and y are in the range [1, 100].",
+    "answer": "[]"
+  },
+  {
+    "id": "lc_013",
+    "question": "Given a custom function defined as f(x, y) = x^2 + y^2, find all pairs (x, y) of positive integers such that f(x, y) = 4. Both x and y are in the range [1, 100].",
+    "answer": "[]"
+  },
+  {
+    "id": "lc_013",
+    "question": "Given a custom function defined as f(x, y) = x * y, find all pairs (x, y) of positive integers such that f(x, y) = 7. Both x and y are in the range [1, 100].",
+    "answer": "[[1, 7], [7, 1]]"
+  },
+  {
+    "id": "lc_013",
+    "question": "Given a custom function defined as f(x, y) = x + y, find all pairs (x, y) of positive integers such that f(x, y) = 3. Both x and y are in the range [1, 100].",
+    "answer": "[[1, 2], [2, 1]]"
+  },
+  {
+    "id": "lc_014",
+    "question": "Given two strings s1 = 'yy' and s2 = 'xx', consisting of characters 'x' and 'y', determine the minimum number of swaps needed to make the two strings equal. If it's not possible, answer -1.",
+    "answer": "1"
+  },
+  {
+    "id": "lc_014",
+    "question": "Given two strings s1 = 'yxyyy' and s2 = 'xxyxx', consisting of characters 'x' and 'y', determine the minimum number of swaps needed to make the two strings equal. If it's not possible, answer -1.",
+    "answer": "-1"
+  },
+  {
+    "id": "lc_014",
+    "question": "Given two strings s1 = 'xx' and s2 = 'xx', consisting of characters 'x' and 'y', determine the minimum number of swaps needed to make the two strings equal. If it's not possible, answer -1.",
+    "answer": "0"
+  },
+  {
+    "id": "lc_014",
+    "question": "Given two strings s1 = 'xyy' and s2 = 'yyx', consisting of characters 'x' and 'y', determine the minimum number of swaps needed to make the two strings equal. If it's not possible, answer -1.",
+    "answer": "2"
+  },
+  {
+    "id": "lc_014",
+    "question": "Given two strings s1 = 'yxxx' and s2 = 'xxxy', consisting of characters 'x' and 'y', determine the minimum number of swaps needed to make the two strings equal. If it's not possible, answer -1.",
+    "answer": "2"
+  },
+  {
+    "id": "lc_015",
+    "question": "Given an array of integers [8, 28, 29, 6, 27], determine if it is a good array. An array is good if the greatest common divisor (GCD) of all its elements is 1. Answer True if the array is good otherwise answer False.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_015",
+    "question": "Given an array of integers [30, 19, 24, 11], determine if it is a good array. An array is good if the greatest common divisor (GCD) of all its elements is 1. Answer True if the array is good otherwise answer False.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_015",
+    "question": "Given an array of integers [25, 6, 16], determine if it is a good array. An array is good if the greatest common divisor (GCD) of all its elements is 1. Answer True if the array is good otherwise answer False.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_015",
+    "question": "Given an array of integers [16, 29, 10, 16, 1], determine if it is a good array. An array is good if the greatest common divisor (GCD) of all its elements is 1. Answer True if the array is good otherwise answer False.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_015",
+    "question": "Given an array of integers [13, 17], determine if it is a good array. An array is good if the greatest common divisor (GCD) of all its elements is 1. Answer True if the array is good otherwise answer False.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_016",
+    "question": "Given 60 tomatoes and 15 cheeses, how many jumbo burgers and small burgers can be made without any leftover ingredients? Jumbo Burger: 4 tomato slices and 1 cheese slice. Small Burger: 2 Tomato slices and 1 cheese slice. Answer [jumbo_burgers, small_burgers] so that the number of remaining tomatoes equal to 0 and the number of remaining cheeses equal to 0. If it is not possible to make the remaining tomatoes and cheeses equal to 0, answer [].",
+    "answer": "[15, 0]"
+  },
+  {
+    "id": "lc_016",
+    "question": "Given 22 tomatoes and 8 cheeses, how many jumbo burgers and small burgers can be made without any leftover ingredients? Jumbo Burger: 4 tomato slices and 1 cheese slice. Small Burger: 2 Tomato slices and 1 cheese slice. Answer [jumbo_burgers, small_burgers] so that the number of remaining tomatoes equal to 0 and the number of remaining cheeses equal to 0. If it is not possible to make the remaining tomatoes and cheeses equal to 0, answer [].",
+    "answer": "[3, 5]"
+  },
+  {
+    "id": "lc_016",
+    "question": "Given 60 tomatoes and 19 cheeses, how many jumbo burgers and small burgers can be made without any leftover ingredients? Jumbo Burger: 4 tomato slices and 1 cheese slice. Small Burger: 2 Tomato slices and 1 cheese slice. Answer [jumbo_burgers, small_burgers] so that the number of remaining tomatoes equal to 0 and the number of remaining cheeses equal to 0. If it is not possible to make the remaining tomatoes and cheeses equal to 0, answer [].",
+    "answer": "[11, 8]"
+  },
+  {
+    "id": "lc_016",
+    "question": "Given 4 tomatoes and 2 cheeses, how many jumbo burgers and small burgers can be made without any leftover ingredients? Jumbo Burger: 4 tomato slices and 1 cheese slice. Small Burger: 2 Tomato slices and 1 cheese slice. Answer [jumbo_burgers, small_burgers] so that the number of remaining tomatoes equal to 0 and the number of remaining cheeses equal to 0. If it is not possible to make the remaining tomatoes and cheeses equal to 0, answer [].",
+    "answer": "[0, 2]"
+  },
+  {
+    "id": "lc_016",
+    "question": "Given 35 tomatoes and 10 cheeses, how many jumbo burgers and small burgers can be made without any leftover ingredients? Jumbo Burger: 4 tomato slices and 1 cheese slice. Small Burger: 2 Tomato slices and 1 cheese slice. Answer [jumbo_burgers, small_burgers] so that the number of remaining tomatoes equal to 0 and the number of remaining cheeses equal to 0. If it is not possible to make the remaining tomatoes and cheeses equal to 0, answer [].",
+    "answer": "[]"
+  },
+  {
+    "id": "lc_017",
+    "question": "Given the number 4904, what is the result of subtracting the sum of its digits from the product of its digits?",
+    "answer": "-17"
+  },
+  {
+    "id": "lc_017",
+    "question": "Given the number 3865, what is the result of subtracting the sum of its digits from the product of its digits?",
+    "answer": "698"
+  },
+  {
+    "id": "lc_017",
+    "question": "Given the number 2350, what is the result of subtracting the sum of its digits from the product of its digits?",
+    "answer": "-10"
+  },
+  {
+    "id": "lc_017",
+    "question": "Given the number 4406, what is the result of subtracting the sum of its digits from the product of its digits?",
+    "answer": "-14"
+  },
+  {
+    "id": "lc_017",
+    "question": "Given the number 76, what is the result of subtracting the sum of its digits from the product of its digits?",
+    "answer": "29"
+  },
+  {
+    "id": "lc_018",
+    "question": "Generate 3 unique integers that sum up to 0.",
+    "answer": "[-2, 0, 2]"
+  },
+  {
+    "id": "lc_018",
+    "question": "Generate 8 unique integers that sum up to 0.",
+    "answer": "[-7, -5, -3, -1, 1, 3, 5, 7]"
+  },
+  {
+    "id": "lc_018",
+    "question": "Generate 4 unique integers that sum up to 0.",
+    "answer": "[-3, -1, 1, 3]"
+  },
+  {
+    "id": "lc_018",
+    "question": "Generate 6 unique integers that sum up to 0.",
+    "answer": "[-5, -3, -1, 1, 3, 5]"
+  },
+  {
+    "id": "lc_018",
+    "question": "Generate 7 unique integers that sum up to 0.",
+    "answer": "[-6, -4, -2, 0, 2, 4, 6]"
+  },
+  {
+    "id": "lc_019",
+    "question": "In a verbal arithmetic puzzle, each letter represents a unique digit (0-9). Given the words ['LEET', 'CODE'] and the result POINT, find a mapping of letters to digits such that the sum of the numbers represented by the words equals the number represented by the result. Answer True if the equation is solvable, otherwise answer False.",
+    "answer": "False"
+  },
+  {
+    "id": "lc_019",
+    "question": "In a verbal arithmetic puzzle, each letter represents a unique digit (0-9). Given the words ['LEAD', 'CODE'] and the result WORK, find a mapping of letters to digits such that the sum of the numbers represented by the words equals the number represented by the result. Answer True if the equation is solvable, otherwise answer False.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_019",
+    "question": "In a verbal arithmetic puzzle, each letter represents a unique digit (0-9). Given the words ['BASE', 'BALL'] and the result GAMES, find a mapping of letters to digits such that the sum of the numbers represented by the words equals the number represented by the result. Answer True if the equation is solvable, otherwise answer False.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_019",
+    "question": "In a verbal arithmetic puzzle, each letter represents a unique digit (0-9). Given the words ['SEND', 'MORE'] and the result MONEY, find a mapping of letters to digits such that the sum of the numbers represented by the words equals the number represented by the result. Answer True if the equation is solvable, otherwise answer False.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_019",
+    "question": "In a verbal arithmetic puzzle, each letter represents a unique digit (0-9). Given the words ['SMART', 'LOGIC'] and the result THINK, find a mapping of letters to digits such that the sum of the numbers represented by the words equals the number represented by the result. Answer True if the equation is solvable, otherwise answer False.",
+    "answer": "False"
+  },
+  {
+    "id": "lc_020",
+    "question": "Given the number 69699, change at most one digit (6 to 9) to maximize the number. What is the resulting maximum number?",
+    "answer": "99699"
+  },
+  {
+    "id": "lc_020",
+    "question": "Given the number 9996, change at most one digit (6 to 9) to maximize the number. What is the resulting maximum number?",
+    "answer": "9999"
+  },
+  {
+    "id": "lc_020",
+    "question": "Given the number 696, change at most one digit (6 to 9) to maximize the number. What is the resulting maximum number?",
+    "answer": "996"
+  },
+  {
+    "id": "lc_020",
+    "question": "Given the number 9699, change at most one digit (6 to 9) to maximize the number. What is the resulting maximum number?",
+    "answer": "9999"
+  },
+  {
+    "id": "lc_020",
+    "question": "Given the number 699, change at most one digit (6 to 9) to maximize the number. What is the resulting maximum number?",
+    "answer": "999"
+  },
+  {
+    "id": "lc_021",
+    "question": "Given a clock showing 9 hour(s) and 29 minute(s), calculate the smaller angle (in degrees, e.g. 90^\\circ) between the hour and minute hands.",
+    "answer": "110.5^\\circ"
+  },
+  {
+    "id": "lc_021",
+    "question": "Given a clock showing 3 hour(s) and 38 minute(s), calculate the smaller angle (in degrees, e.g. 90^\\circ) between the hour and minute hands.",
+    "answer": "119.0^\\circ"
+  },
+  {
+    "id": "lc_021",
+    "question": "Given a clock showing 9 hour(s) and 8 minute(s), calculate the smaller angle (in degrees, e.g. 90^\\circ) between the hour and minute hands.",
+    "answer": "134.0^\\circ"
+  },
+  {
+    "id": "lc_021",
+    "question": "Given a clock showing 6 hour(s) and 59 minute(s), calculate the smaller angle (in degrees, e.g. 90^\\circ) between the hour and minute hands.",
+    "answer": "144.5^\\circ"
+  },
+  {
+    "id": "lc_021",
+    "question": "Given a clock showing 10 hour(s) and 20 minute(s), calculate the smaller angle (in degrees, e.g. 90^\\circ) between the hour and minute hands.",
+    "answer": "170.0^\\circ"
+  },
+  {
+    "id": "lc_022",
+    "question": "Given a number 176, find two integers whose product is closest to either 177 or 178 and answer them in any order.",
+    "answer": "[3, 59]"
+  },
+  {
+    "id": "lc_022",
+    "question": "Given a number 412, find two integers whose product is closest to either 413 or 414 and answer them in any order.",
+    "answer": "[18, 23]"
+  },
+  {
+    "id": "lc_022",
+    "question": "Given a number 641, find two integers whose product is closest to either 642 or 643 and answer them in any order.",
+    "answer": "[6, 107]"
+  },
+  {
+    "id": "lc_022",
+    "question": "Given a number 767, find two integers whose product is closest to either 768 or 769 and answer them in any order.",
+    "answer": "[24, 32]"
+  },
+  {
+    "id": "lc_022",
+    "question": "Given a number 872, find two integers whose product is closest to either 873 or 874 and answer them in any order.",
+    "answer": "[23, 38]"
+  },
+  {
+    "id": "lc_023",
+    "question": "Given a list of numbers: [47, 31, 42, 42], calculate the sum of all divisors of numbers in the list that have exactly four divisors.",
+    "answer": "0"
+  },
+  {
+    "id": "lc_023",
+    "question": "Given a list of numbers: [41, 46, 29, 40, 11], calculate the sum of all divisors of numbers in the list that have exactly four divisors.",
+    "answer": "72"
+  },
+  {
+    "id": "lc_023",
+    "question": "Given a list of numbers: [31, 17, 36, 47], calculate the sum of all divisors of numbers in the list that have exactly four divisors.",
+    "answer": "0"
+  },
+  {
+    "id": "lc_023",
+    "question": "Given a list of numbers: [50, 11, 48, 40], calculate the sum of all divisors of numbers in the list that have exactly four divisors.",
+    "answer": "0"
+  },
+  {
+    "id": "lc_023",
+    "question": "Given a list of numbers: [47, 46, 24, 13], calculate the sum of all divisors of numbers in the list that have exactly four divisors.",
+    "answer": "72"
+  },
+  {
+    "id": "lc_024",
+    "question": "Given a circle with radius 5 centered at (2, -3) and a rectangle with bottom-left corner at (3, 5) and top-right corner at (8, 9), answer True if the circle and rectangle overlap, else answer False.",
+    "answer": "False"
+  },
+  {
+    "id": "lc_024",
+    "question": "Given a circle with radius 2 centered at (5, -2) and a rectangle with bottom-left corner at (-5, 4) and top-right corner at (-4, 6), answer True if the circle and rectangle overlap, else answer False.",
+    "answer": "False"
+  },
+  {
+    "id": "lc_024",
+    "question": "Given a circle with radius 1 centered at (2, 0) and a rectangle with bottom-left corner at (1, -3) and top-right corner at (5, -1), answer True if the circle and rectangle overlap, else answer False.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_024",
+    "question": "Given a circle with radius 4 centered at (3, 4) and a rectangle with bottom-left corner at (2, -5) and top-right corner at (4, 0), answer True if the circle and rectangle overlap, else answer False.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_024",
+    "question": "Given a circle with radius 2 centered at (3, 0) and a rectangle with bottom-left corner at (5, 2) and top-right corner at (10, 6), answer True if the circle and rectangle overlap, else answer False.",
+    "answer": "False"
+  },
+  {
+    "id": "lc_025",
+    "question": "Alice and Bob are playing a game with 3 stones, where each stone has a value. The values of the stones are [-5, 4, 7]. Players take turns, and on each turn, a player can take 1, 2, or 3 stones from the remaining stones. The score of a player is the sum of the values of the stones they have taken. The goal is to end the game with the highest score. Assuming both players play optimally, answer True if Alice can win, otherwise answer False.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_025",
+    "question": "Alice and Bob are playing a game with 3 stones, where each stone has a value. The values of the stones are [7, 1, 10]. Players take turns, and on each turn, a player can take 1, 2, or 3 stones from the remaining stones. The score of a player is the sum of the values of the stones they have taken. The goal is to end the game with the highest score. Assuming both players play optimally, answer True if Alice can win, otherwise answer False.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_025",
+    "question": "Alice and Bob are playing a game with 3 stones, where each stone has a value. The values of the stones are [9, 5, -4]. Players take turns, and on each turn, a player can take 1, 2, or 3 stones from the remaining stones. The score of a player is the sum of the values of the stones they have taken. The goal is to end the game with the highest score. Assuming both players play optimally, answer True if Alice can win, otherwise answer False.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_025",
+    "question": "Alice and Bob are playing a game with 2 stones, where each stone has a value. The values of the stones are [-2, 7]. Players take turns, and on each turn, a player can take 1, 2, or 3 stones from the remaining stones. The score of a player is the sum of the values of the stones they have taken. The goal is to end the game with the highest score. Assuming both players play optimally, answer True if Alice can win, otherwise answer False.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_025",
+    "question": "Alice and Bob are playing a game with 3 stones, where each stone has a value. The values of the stones are [-3, -1, -1]. Players take turns, and on each turn, a player can take 1, 2, or 3 stones from the remaining stones. The score of a player is the sum of the values of the stones they have taken. The goal is to end the game with the highest score. Assuming both players play optimally, answer True if Alice can win, otherwise answer False.",
+    "answer": "False"
+  },
+  {
+    "id": "lc_026",
+    "question": "Given 3 points on a 2D plane at coordinates [[5, 0], [5, 1], [7, -2]] and a dartboard of radius 5, what is the maximum number of points that can be enclosed by the dartboard when it is placed optimally?",
+    "answer": "3"
+  },
+  {
+    "id": "lc_026",
+    "question": "Given 2 points on a 2D plane at coordinates [[8, 7], [2, 2]] and a dartboard of radius 6, what is the maximum number of points that can be enclosed by the dartboard when it is placed optimally?",
+    "answer": "2"
+  },
+  {
+    "id": "lc_026",
+    "question": "Given 3 points on a 2D plane at coordinates [[-1, -9], [-1, -8], [1, 4]] and a dartboard of radius 5, what is the maximum number of points that can be enclosed by the dartboard when it is placed optimally?",
+    "answer": "2"
+  },
+  {
+    "id": "lc_026",
+    "question": "Given 5 points on a 2D plane at coordinates [[-4, -4], [7, -2], [7, -2], [-6, -7], [9, 8]] and a dartboard of radius 4, what is the maximum number of points that can be enclosed by the dartboard when it is placed optimally?",
+    "answer": "2"
+  },
+  {
+    "id": "lc_026",
+    "question": "Given 3 points on a 2D plane at coordinates [[-9, 6], [-3, 10], [-3, -9]] and a dartboard of radius 2, what is the maximum number of points that can be enclosed by the dartboard when it is placed optimally?",
+    "answer": "1"
+  },
+  {
+    "id": "lc_027",
+    "question": "Given 3 colors of balls with counts [2, 3, 2], what is the probability that two boxes will have the same number of distinct balls when the balls are randomly divided into two equal groups?",
+    "answer": "0.0"
+  },
+  {
+    "id": "lc_027",
+    "question": "Given 2 colors of balls with counts [3, 1], what is the probability that two boxes will have the same number of distinct balls when the balls are randomly divided into two equal groups?",
+    "answer": "0.0"
+  },
+  {
+    "id": "lc_027",
+    "question": "Given 3 colors of balls with counts [3, 2, 2], what is the probability that two boxes will have the same number of distinct balls when the balls are randomly divided into two equal groups?",
+    "answer": "0.0"
+  },
+  {
+    "id": "lc_027",
+    "question": "Given 4 colors of balls with counts [1, 2, 2, 2], what is the probability that two boxes will have the same number of distinct balls when the balls are randomly divided into two equal groups?",
+    "answer": "0.0"
+  },
+  {
+    "id": "lc_027",
+    "question": "Given 4 colors of balls with counts [1, 1, 3, 3], what is the probability that two boxes will have the same number of distinct balls when the balls are randomly divided into two equal groups?",
+    "answer": "0.5714"
+  },
+  {
+    "id": "lc_028",
+    "question": "Given the positions of 2 houses at [6, 14] and 1 mailboxes, allocate the mailboxes such that the total distance between each house and its nearest mailbox is minimized. What is the minimum total distance?",
+    "answer": "8"
+  },
+  {
+    "id": "lc_028",
+    "question": "Given the positions of 2 houses at [13, 16] and 1 mailboxes, allocate the mailboxes such that the total distance between each house and its nearest mailbox is minimized. What is the minimum total distance?",
+    "answer": "3"
+  },
+  {
+    "id": "lc_028",
+    "question": "Given the positions of 2 houses at [1, 2] and 2 mailboxes, allocate the mailboxes such that the total distance between each house and its nearest mailbox is minimized. What is the minimum total distance?",
+    "answer": "0"
+  },
+  {
+    "id": "lc_028",
+    "question": "Given the positions of 3 houses at [4, 11, 20] and 3 mailboxes, allocate the mailboxes such that the total distance between each house and its nearest mailbox is minimized. What is the minimum total distance?",
+    "answer": "0"
+  },
+  {
+    "id": "lc_028",
+    "question": "Given the positions of 3 houses at [16, 17, 18] and 2 mailboxes, allocate the mailboxes such that the total distance between each house and its nearest mailbox is minimized. What is the minimum total distance?",
+    "answer": "1"
+  },
+  {
+    "id": "lc_029",
+    "question": "Given two positive integers n = 29 and k = 2, consider a list of all the factors of n sorted in ascending order. Answer the kth factor in this list or answer -1 if n has fewer than k factors.",
+    "answer": "29"
+  },
+  {
+    "id": "lc_029",
+    "question": "Given two positive integers n = 28 and k = 5, consider a list of all the factors of n sorted in ascending order. Answer the kth factor in this list or answer -1 if n has fewer than k factors.",
+    "answer": "14"
+  },
+  {
+    "id": "lc_029",
+    "question": "Given two positive integers n = 15 and k = 3, consider a list of all the factors of n sorted in ascending order. Answer the kth factor in this list or answer -1 if n has fewer than k factors.",
+    "answer": "5"
+  },
+  {
+    "id": "lc_029",
+    "question": "Given two positive integers n = 7 and k = 1, consider a list of all the factors of n sorted in ascending order. Answer the kth factor in this list or answer -1 if n has fewer than k factors.",
+    "answer": "1"
+  },
+  {
+    "id": "lc_029",
+    "question": "Given two positive integers n = 11 and k = 2, consider a list of all the factors of n sorted in ascending order. Answer the kth factor in this list or answer -1 if n has fewer than k factors.",
+    "answer": "11"
+  },
+  {
+    "id": "lc_030",
+    "question": "Alice and Bob take turns playing a game, with Alice starting first. Initially, there are 15 stones in a pile. On each player's turn, that player makes a move consisting of removing any non-zero square number of stones in the pile. If a player cannot make a move, he/she loses the game. Given a positive integer 15, answer True if and only if Alice wins the game otherwise answer False, assuming both players play optimally.",
+    "answer": "False"
+  },
+  {
+    "id": "lc_030",
+    "question": "Alice and Bob take turns playing a game, with Alice starting first. Initially, there are 9 stones in a pile. On each player's turn, that player makes a move consisting of removing any non-zero square number of stones in the pile. If a player cannot make a move, he/she loses the game. Given a positive integer 9, answer True if and only if Alice wins the game otherwise answer False, assuming both players play optimally.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_030",
+    "question": "Alice and Bob take turns playing a game, with Alice starting first. Initially, there are 6 stones in a pile. On each player's turn, that player makes a move consisting of removing any non-zero square number of stones in the pile. If a player cannot make a move, he/she loses the game. Given a positive integer 6, answer True if and only if Alice wins the game otherwise answer False, assuming both players play optimally.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_030",
+    "question": "Alice and Bob take turns playing a game, with Alice starting first. Initially, there are 1 stones in a pile. On each player's turn, that player makes a move consisting of removing any non-zero square number of stones in the pile. If a player cannot make a move, he/she loses the game. Given a positive integer 1, answer True if and only if Alice wins the game otherwise answer False, assuming both players play optimally.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_030",
+    "question": "Alice and Bob take turns playing a game, with Alice starting first. Initially, there are 11 stones in a pile. On each player's turn, that player makes a move consisting of removing any non-zero square number of stones in the pile. If a player cannot make a move, he/she loses the game. Given a positive integer 11, answer True if and only if Alice wins the game otherwise answer False, assuming both players play optimally.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_031",
+    "question": "Given an array of integers nums = [5, 2, 2, 5, 4], answer the number of good pairs. A pair (i, j) is called good if nums[i] == nums[j] and i < j.",
+    "answer": "2"
+  },
+  {
+    "id": "lc_031",
+    "question": "Given an array of integers nums = [5, 3, 1, 4, 1, 2, 2], answer the number of good pairs. A pair (i, j) is called good if nums[i] == nums[j] and i < j.",
+    "answer": "2"
+  },
+  {
+    "id": "lc_031",
+    "question": "Given an array of integers nums = [3, 2, 1, 3, 4, 2, 4, 3], answer the number of good pairs. A pair (i, j) is called good if nums[i] == nums[j] and i < j.",
+    "answer": "5"
+  },
+  {
+    "id": "lc_031",
+    "question": "Given an array of integers nums = [3, 5, 5, 1, 3, 3], answer the number of good pairs. A pair (i, j) is called good if nums[i] == nums[j] and i < j.",
+    "answer": "4"
+  },
+  {
+    "id": "lc_031",
+    "question": "Given an array of integers nums = [1, 1, 4, 3], answer the number of good pairs. A pair (i, j) is called good if nums[i] == nums[j] and i < j.",
+    "answer": "1"
+  },
+  {
+    "id": "lc_032",
+    "question": "Given a binary string s = \"110\", answer the number of substrings with all characters 1's. Since the answer may be too large, answer it modulo 10^9 + 7.",
+    "answer": "3"
+  },
+  {
+    "id": "lc_032",
+    "question": "Given a binary string s = \"10001\", answer the number of substrings with all characters 1's. Since the answer may be too large, answer it modulo 10^9 + 7.",
+    "answer": "2"
+  },
+  {
+    "id": "lc_032",
+    "question": "Given a binary string s = \"111\", answer the number of substrings with all characters 1's. Since the answer may be too large, answer it modulo 10^9 + 7.",
+    "answer": "6"
+  },
+  {
+    "id": "lc_032",
+    "question": "Given a binary string s = \"100011000\", answer the number of substrings with all characters 1's. Since the answer may be too large, answer it modulo 10^9 + 7.",
+    "answer": "4"
+  },
+  {
+    "id": "lc_032",
+    "question": "Given a binary string s = \"000110010\", answer the number of substrings with all characters 1's. Since the answer may be too large, answer it modulo 10^9 + 7.",
+    "answer": "4"
+  },
+  {
+    "id": "lc_033",
+    "question": "Given two non-negative integers low = 920 and high = 1965. Answer the count of odd numbers between low and high (inclusive).",
+    "answer": "523"
+  },
+  {
+    "id": "lc_033",
+    "question": "Given two non-negative integers low = 456 and high = 569. Answer the count of odd numbers between low and high (inclusive).",
+    "answer": "57"
+  },
+  {
+    "id": "lc_033",
+    "question": "Given two non-negative integers low = 464 and high = 734. Answer the count of odd numbers between low and high (inclusive).",
+    "answer": "135"
+  },
+  {
+    "id": "lc_033",
+    "question": "Given two non-negative integers low = 525 and high = 1375. Answer the count of odd numbers between low and high (inclusive).",
+    "answer": "426"
+  },
+  {
+    "id": "lc_033",
+    "question": "Given two non-negative integers low = 467 and high = 1621. Answer the count of odd numbers between low and high (inclusive).",
+    "answer": "578"
+  },
+  {
+    "id": "lc_034",
+    "question": "Given an array of integers arr = [9], answer the number of subarrays with an odd sum. Since the answer can be very large, answer it modulo 10^9 + 7.",
+    "answer": "1"
+  },
+  {
+    "id": "lc_034",
+    "question": "Given an array of integers arr = [5, 1, 7, 5, 1, 4, 10, 2], answer the number of subarrays with an odd sum. Since the answer can be very large, answer it modulo 10^9 + 7.",
+    "answer": "18"
+  },
+  {
+    "id": "lc_034",
+    "question": "Given an array of integers arr = [7], answer the number of subarrays with an odd sum. Since the answer can be very large, answer it modulo 10^9 + 7.",
+    "answer": "1"
+  },
+  {
+    "id": "lc_034",
+    "question": "Given an array of integers arr = [2, 9, 1, 2, 8, 1], answer the number of subarrays with an odd sum. Since the answer can be very large, answer it modulo 10^9 + 7.",
+    "answer": "10"
+  },
+  {
+    "id": "lc_034",
+    "question": "Given an array of integers arr = [7, 3, 3, 7, 6], answer the number of subarrays with an odd sum. Since the answer can be very large, answer it modulo 10^9 + 7.",
+    "answer": "8"
+  },
+  {
+    "id": "lc_035",
+    "question": "You have an array arr of length n where arr[i] = (2 * i) + 1 for all valid values of i (i.e., 0 <= i < n). In one operation, you can select two indices x and y where 0 <= x, y < n and subtract 1 from arr[x] and add 1 to arr[y] (i.e., perform arr[x] -= 1 and arr[y] += 1). The goal is to make all the elements of the array equal. It is guaranteed that all the elements of the array can be made equal using some operations. Given an integer n = 49, the length of the array, answer the minimum number of operations needed to make all the elements of arr equal.",
+    "answer": "600"
+  },
+  {
+    "id": "lc_035",
+    "question": "You have an array arr of length n where arr[i] = (2 * i) + 1 for all valid values of i (i.e., 0 <= i < n). In one operation, you can select two indices x and y where 0 <= x, y < n and subtract 1 from arr[x] and add 1 to arr[y] (i.e., perform arr[x] -= 1 and arr[y] += 1). The goal is to make all the elements of the array equal. It is guaranteed that all the elements of the array can be made equal using some operations. Given an integer n = 58, the length of the array, answer the minimum number of operations needed to make all the elements of arr equal.",
+    "answer": "841"
+  },
+  {
+    "id": "lc_035",
+    "question": "You have an array arr of length n where arr[i] = (2 * i) + 1 for all valid values of i (i.e., 0 <= i < n). In one operation, you can select two indices x and y where 0 <= x, y < n and subtract 1 from arr[x] and add 1 to arr[y] (i.e., perform arr[x] -= 1 and arr[y] += 1). The goal is to make all the elements of the array equal. It is guaranteed that all the elements of the array can be made equal using some operations. Given an integer n = 11, the length of the array, answer the minimum number of operations needed to make all the elements of arr equal.",
+    "answer": "30"
+  },
+  {
+    "id": "lc_035",
+    "question": "You have an array arr of length n where arr[i] = (2 * i) + 1 for all valid values of i (i.e., 0 <= i < n). In one operation, you can select two indices x and y where 0 <= x, y < n and subtract 1 from arr[x] and add 1 to arr[y] (i.e., perform arr[x] -= 1 and arr[y] += 1). The goal is to make all the elements of the array equal. It is guaranteed that all the elements of the array can be made equal using some operations. Given an integer n = 88, the length of the array, answer the minimum number of operations needed to make all the elements of arr equal.",
+    "answer": "1936"
+  },
+  {
+    "id": "lc_035",
+    "question": "You have an array arr of length n where arr[i] = (2 * i) + 1 for all valid values of i (i.e., 0 <= i < n). In one operation, you can select two indices x and y where 0 <= x, y < n and subtract 1 from arr[x] and add 1 to arr[y] (i.e., perform arr[x] -= 1 and arr[y] += 1). The goal is to make all the elements of the array equal. It is guaranteed that all the elements of the array can be made equal using some operations. Given an integer n = 85, the length of the array, answer the minimum number of operations needed to make all the elements of arr equal.",
+    "answer": "1806"
+  },
+  {
+    "id": "lc_036",
+    "question": "There are 3n piles of coins of varying size, you and your friends will take piles of coins as follows: In each step, you will choose any 3 piles of coins (not necessarily consecutive). Of your choice, Alice will pick the pile with the maximum number of coins. You will pick the next pile with the maximum number of coins. Your friend Bob will pick the last pile. Repeat until there are no more piles of coins. Given an array of integers piles = [18, 84, 45, 16, 23, 69, 51, 68, 17, 94, 29, 1, 97, 3, 39, 60, 87, 93, 70, 55, 69, 49, 30, 32, 59, 45, 20] where piles[i] is the number of coins in the ith pile. Answer the maximum number of coins that you can have.",
+    "answer": "561"
+  },
+  {
+    "id": "lc_036",
+    "question": "There are 3n piles of coins of varying size, you and your friends will take piles of coins as follows: In each step, you will choose any 3 piles of coins (not necessarily consecutive). Of your choice, Alice will pick the pile with the maximum number of coins. You will pick the next pile with the maximum number of coins. Your friend Bob will pick the last pile. Repeat until there are no more piles of coins. Given an array of integers piles = [25, 93, 98, 15, 5, 85, 54, 79, 99, 3, 31, 27, 9, 13, 77] where piles[i] is the number of coins in the ith pile. Answer the maximum number of coins that you can have.",
+    "answer": "316"
+  },
+  {
+    "id": "lc_036",
+    "question": "There are 3n piles of coins of varying size, you and your friends will take piles of coins as follows: In each step, you will choose any 3 piles of coins (not necessarily consecutive). Of your choice, Alice will pick the pile with the maximum number of coins. You will pick the next pile with the maximum number of coins. Your friend Bob will pick the last pile. Repeat until there are no more piles of coins. Given an array of integers piles = [58, 77, 87] where piles[i] is the number of coins in the ith pile. Answer the maximum number of coins that you can have.",
+    "answer": "77"
+  },
+  {
+    "id": "lc_036",
+    "question": "There are 3n piles of coins of varying size, you and your friends will take piles of coins as follows: In each step, you will choose any 3 piles of coins (not necessarily consecutive). Of your choice, Alice will pick the pile with the maximum number of coins. You will pick the next pile with the maximum number of coins. Your friend Bob will pick the last pile. Repeat until there are no more piles of coins. Given an array of integers piles = [32, 95, 6] where piles[i] is the number of coins in the ith pile. Answer the maximum number of coins that you can have.",
+    "answer": "32"
+  },
+  {
+    "id": "lc_036",
+    "question": "There are 3n piles of coins of varying size, you and your friends will take piles of coins as follows: In each step, you will choose any 3 piles of coins (not necessarily consecutive). Of your choice, Alice will pick the pile with the maximum number of coins. You will pick the next pile with the maximum number of coins. Your friend Bob will pick the last pile. Repeat until there are no more piles of coins. Given an array of integers piles = [57, 30, 70, 28, 97, 100, 8, 18, 65, 38, 30, 94, 74, 41, 74, 77, 99, 87, 42, 31, 39] where piles[i] is the number of coins in the ith pile. Answer the maximum number of coins that you can have.",
+    "answer": "490"
+  },
+  {
+    "id": "lc_037",
+    "question": "There are several stones arranged in a row, and each stone has an associated value which is an integer given in the array stoneValue = [43, 34, 15, 27, 20]. In each round of the game, Alice divides the row into two non-empty rows (i.e. left row and right row), then Bob calculates the value of each row which is the sum of the values of all the stones in this row. Bob throws away the row which has the maximum value, and Alice's score increases by the value of the remaining row. If the value of the two rows are equal, Bob lets Alice decide which row will be thrown away. The next round starts with the remaining row. The game ends when there is only one stone remaining. Alice's score is initially zero. Answer the maximum score that Alice can obtain.",
+    "answer": "82"
+  },
+  {
+    "id": "lc_037",
+    "question": "There are several stones arranged in a row, and each stone has an associated value which is an integer given in the array stoneValue = [4, 36, 38, 48, 12, 41, 44, 28, 36]. In each round of the game, Alice divides the row into two non-empty rows (i.e. left row and right row), then Bob calculates the value of each row which is the sum of the values of all the stones in this row. Bob throws away the row which has the maximum value, and Alice's score increases by the value of the remaining row. If the value of the two rows are equal, Bob lets Alice decide which row will be thrown away. The next round starts with the remaining row. The game ends when there is only one stone remaining. Alice's score is initially zero. Answer the maximum score that Alice can obtain.",
+    "answer": "210"
+  },
+  {
+    "id": "lc_037",
+    "question": "There are several stones arranged in a row, and each stone has an associated value which is an integer given in the array stoneValue = [4, 23, 42, 43, 25, 34, 21, 45, 27, 27, 10, 20, 25, 12, 49, 35]. In each round of the game, Alice divides the row into two non-empty rows (i.e. left row and right row), then Bob calculates the value of each row which is the sum of the values of all the stones in this row. Bob throws away the row which has the maximum value, and Alice's score increases by the value of the remaining row. If the value of the two rows are equal, Bob lets Alice decide which row will be thrown away. The next round starts with the remaining row. The game ends when there is only one stone remaining. Alice's score is initially zero. Answer the maximum score that Alice can obtain.",
+    "answer": "336"
+  },
+  {
+    "id": "lc_037",
+    "question": "There are several stones arranged in a row, and each stone has an associated value which is an integer given in the array stoneValue = [16, 15, 20, 46, 10, 30, 4, 36, 27, 27, 36, 34, 9, 25, 16, 17]. In each round of the game, Alice divides the row into two non-empty rows (i.e. left row and right row), then Bob calculates the value of each row which is the sum of the values of all the stones in this row. Bob throws away the row which has the maximum value, and Alice's score increases by the value of the remaining row. If the value of the two rows are equal, Bob lets Alice decide which row will be thrown away. The next round starts with the remaining row. The game ends when there is only one stone remaining. Alice's score is initially zero. Answer the maximum score that Alice can obtain.",
+    "answer": "307"
+  },
+  {
+    "id": "lc_037",
+    "question": "There are several stones arranged in a row, and each stone has an associated value which is an integer given in the array stoneValue = [22, 42, 6, 29, 24, 6, 35]. In each round of the game, Alice divides the row into two non-empty rows (i.e. left row and right row), then Bob calculates the value of each row which is the sum of the values of all the stones in this row. Bob throws away the row which has the maximum value, and Alice's score increases by the value of the remaining row. If the value of the two rows are equal, Bob lets Alice decide which row will be thrown away. The next round starts with the remaining row. The game ends when there is only one stone remaining. Alice's score is initially zero. Answer the maximum score that Alice can obtain.",
+    "answer": "101"
+  },
+  {
+    "id": "lc_038",
+    "question": "Given a binary string s = \"0110\", you can split s into 3 non-empty strings s1, s2, and s3 where s1 + s2 + s3 = s. Answer the number of ways s can be split such that the number of ones is the same in s1, s2, and s3. Since the answer may be too large, answer it modulo 10^9 + 7.",
+    "answer": "0"
+  },
+  {
+    "id": "lc_038",
+    "question": "Given a binary string s = \"001\", you can split s into 3 non-empty strings s1, s2, and s3 where s1 + s2 + s3 = s. Answer the number of ways s can be split such that the number of ones is the same in s1, s2, and s3. Since the answer may be too large, answer it modulo 10^9 + 7.",
+    "answer": "0"
+  },
+  {
+    "id": "lc_038",
+    "question": "Given a binary string s = \"1100\", you can split s into 3 non-empty strings s1, s2, and s3 where s1 + s2 + s3 = s. Answer the number of ways s can be split such that the number of ones is the same in s1, s2, and s3. Since the answer may be too large, answer it modulo 10^9 + 7.",
+    "answer": "0"
+  },
+  {
+    "id": "lc_038",
+    "question": "Given a binary string s = \"0100\", you can split s into 3 non-empty strings s1, s2, and s3 where s1 + s2 + s3 = s. Answer the number of ways s can be split such that the number of ones is the same in s1, s2, and s3. Since the answer may be too large, answer it modulo 10^9 + 7.",
+    "answer": "0"
+  },
+  {
+    "id": "lc_038",
+    "question": "Given a binary string s = \"011111\", you can split s into 3 non-empty strings s1, s2, and s3 where s1 + s2 + s3 = s. Answer the number of ways s can be split such that the number of ones is the same in s1, s2, and s3. Since the answer may be too large, answer it modulo 10^9 + 7.",
+    "answer": "0"
+  },
+  {
+    "id": "lc_039",
+    "question": "Given an array of positive integers arr = [9, 12, 17, 16, 15, 4, 16, 11, 7, 12], answer the sum of all possible odd-length subarrays of arr. A subarray is a contiguous subsequence of the array.",
+    "answer": "1345"
+  },
+  {
+    "id": "lc_039",
+    "question": "Given an array of positive integers arr = [14, 2, 19, 8, 5, 1, 9, 18, 19, 19, 14], answer the sum of all possible odd-length subarrays of arr. A subarray is a contiguous subsequence of the array.",
+    "answer": "1596"
+  },
+  {
+    "id": "lc_039",
+    "question": "Given an array of positive integers arr = [5, 7, 11, 8, 13, 19, 8, 16, 18, 11], answer the sum of all possible odd-length subarrays of arr. A subarray is a contiguous subsequence of the array.",
+    "answer": "1333"
+  },
+  {
+    "id": "lc_039",
+    "question": "Given an array of positive integers arr = [16, 16, 15, 6, 12, 6, 5, 18, 16], answer the sum of all possible odd-length subarrays of arr. A subarray is a contiguous subsequence of the array.",
+    "answer": "952"
+  },
+  {
+    "id": "lc_039",
+    "question": "Given an array of positive integers arr = [18, 2, 17, 2, 3, 2], answer the sum of all possible odd-length subarrays of arr. A subarray is a contiguous subsequence of the array.",
+    "answer": "199"
+  },
+  {
+    "id": "lc_040",
+    "question": "Given an integer n = 1, answer the number of strings of length n that consist only of vowels (a, e, i, o, u) and are lexicographically sorted. A string s is lexicographically sorted if for all valid i, s[i] is the same as or comes before s[i+1] in the alphabet.",
+    "answer": "5"
+  },
+  {
+    "id": "lc_040",
+    "question": "Given an integer n = 4, answer the number of strings of length n that consist only of vowels (a, e, i, o, u) and are lexicographically sorted. A string s is lexicographically sorted if for all valid i, s[i] is the same as or comes before s[i+1] in the alphabet.",
+    "answer": "70"
+  },
+  {
+    "id": "lc_040",
+    "question": "Given an integer n = 2, answer the number of strings of length n that consist only of vowels (a, e, i, o, u) and are lexicographically sorted. A string s is lexicographically sorted if for all valid i, s[i] is the same as or comes before s[i+1] in the alphabet.",
+    "answer": "15"
+  },
+  {
+    "id": "lc_040",
+    "question": "Given an integer n = 6, answer the number of strings of length n that consist only of vowels (a, e, i, o, u) and are lexicographically sorted. A string s is lexicographically sorted if for all valid i, s[i] is the same as or comes before s[i+1] in the alphabet.",
+    "answer": "210"
+  },
+  {
+    "id": "lc_040",
+    "question": "Given an integer n = 5, answer the number of strings of length n that consist only of vowels (a, e, i, o, u) and are lexicographically sorted. A string s is lexicographically sorted if for all valid i, s[i] is the same as or comes before s[i+1] in the alphabet.",
+    "answer": "126"
+  },
+  {
+    "id": "lc_041",
+    "question": "You have an inventory of colored balls, where the value of each ball is represented by the list [3, 1, 5, 6, 6]. You need to sell 20 balls. Each time you sell a ball, its value decreases by 1. What is the maximum profit you can achieve?",
+    "answer": "63"
+  },
+  {
+    "id": "lc_041",
+    "question": "You have an inventory of colored balls, where the value of each ball is represented by the list [6, 4, 1, 1, 5]. You need to sell 14 balls. Each time you sell a ball, its value decreases by 1. What is the maximum profit you can achieve?",
+    "answer": "45"
+  },
+  {
+    "id": "lc_041",
+    "question": "You have an inventory of colored balls, where the value of each ball is represented by the list [1, 5]. You need to sell 6 balls. Each time you sell a ball, its value decreases by 1. What is the maximum profit you can achieve?",
+    "answer": "16"
+  },
+  {
+    "id": "lc_041",
+    "question": "You have an inventory of colored balls, where the value of each ball is represented by the list [5, 3, 1, 5]. You need to sell 14 balls. Each time you sell a ball, its value decreases by 1. What is the maximum profit you can achieve?",
+    "answer": "37"
+  },
+  {
+    "id": "lc_041",
+    "question": "You have an inventory of colored balls, where the value of each ball is represented by the list [2, 1, 1, 5, 2]. You need to sell 4 balls. Each time you sell a ball, its value decreases by 1. What is the maximum profit you can achieve?",
+    "answer": "14"
+  },
+  {
+    "id": "lc_042",
+    "question": "In a single-elimination tournament with 11 teams, each match results in one team advancing and the other being eliminated. How many matches are played in total until a winner is determined?",
+    "answer": "10"
+  },
+  {
+    "id": "lc_042",
+    "question": "In a single-elimination tournament with 6 teams, each match results in one team advancing and the other being eliminated. How many matches are played in total until a winner is determined?",
+    "answer": "5"
+  },
+  {
+    "id": "lc_042",
+    "question": "In a single-elimination tournament with 7 teams, each match results in one team advancing and the other being eliminated. How many matches are played in total until a winner is determined?",
+    "answer": "6"
+  },
+  {
+    "id": "lc_042",
+    "question": "In a single-elimination tournament with 14 teams, each match results in one team advancing and the other being eliminated. How many matches are played in total until a winner is determined?",
+    "answer": "13"
+  },
+  {
+    "id": "lc_042",
+    "question": "In a single-elimination tournament with 3 teams, each match results in one team advancing and the other being eliminated. How many matches are played in total until a winner is determined?",
+    "answer": "2"
+  },
+  {
+    "id": "lc_043",
+    "question": "Hercy wants to save money in the Leetcode bank. He starts by putting in $1 on Monday, $2 on Tuesday, $3 on Wednesday, and so on, increasing by $1 each day. Every subsequent Monday, he increases the base amount by $1 (e.g., the next Monday, he starts with $2 instead of $1). Given that he saves money for 13 days, how much money will he have in total?",
+    "answer": "55"
+  },
+  {
+    "id": "lc_043",
+    "question": "Hercy wants to save money in the Leetcode bank. He starts by putting in $1 on Monday, $2 on Tuesday, $3 on Wednesday, and so on, increasing by $1 each day. Every subsequent Monday, he increases the base amount by $1 (e.g., the next Monday, he starts with $2 instead of $1). Given that he saves money for 19 days, how much money will he have in total?",
+    "answer": "88"
+  },
+  {
+    "id": "lc_043",
+    "question": "Hercy wants to save money in the Leetcode bank. He starts by putting in $1 on Monday, $2 on Tuesday, $3 on Wednesday, and so on, increasing by $1 each day. Every subsequent Monday, he increases the base amount by $1 (e.g., the next Monday, he starts with $2 instead of $1). Given that he saves money for 8 days, how much money will he have in total?",
+    "answer": "30"
+  },
+  {
+    "id": "lc_043",
+    "question": "Hercy wants to save money in the Leetcode bank. He starts by putting in $1 on Monday, $2 on Tuesday, $3 on Wednesday, and so on, increasing by $1 each day. Every subsequent Monday, he increases the base amount by $1 (e.g., the next Monday, he starts with $2 instead of $1). Given that he saves money for 3 days, how much money will he have in total?",
+    "answer": "6"
+  },
+  {
+    "id": "lc_043",
+    "question": "Hercy wants to save money in the Leetcode bank. He starts by putting in $1 on Monday, $2 on Tuesday, $3 on Wednesday, and so on, increasing by $1 each day. Every subsequent Monday, he increases the base amount by $1 (e.g., the next Monday, he starts with $2 instead of $1). Given that he saves money for 18 days, how much money will he have in total?",
+    "answer": "81"
+  },
+  {
+    "id": "lc_044",
+    "question": "In a 5x5 grid, the mouse 'M' starts at one position, the cat 'C' at another, and the food 'F' at a third position. The mouse can jump up to 1 cells per move, and the cat can jump up to 1 cells per move. The grid contains walls ('#') that block movement. The mouse wins if it reaches the food before the cat catches it. Can the mouse win? Here is the grid:\n\n.....\n..##.\n..F.C\n#....\n#..M.",
+    "answer": "False"
+  },
+  {
+    "id": "lc_044",
+    "question": "In a 3x3 grid, the mouse 'M' starts at one position, the cat 'C' at another, and the food 'F' at a third position. The mouse can jump up to 1 cells per move, and the cat can jump up to 2 cells per move. The grid contains walls ('#') that block movement. The mouse wins if it reaches the food before the cat catches it. Can the mouse win? Here is the grid:\n\nF.#\n#.M\nC##",
+    "answer": "True"
+  },
+  {
+    "id": "lc_044",
+    "question": "In a 3x3 grid, the mouse 'M' starts at one position, the cat 'C' at another, and the food 'F' at a third position. The mouse can jump up to 1 cells per move, and the cat can jump up to 2 cells per move. The grid contains walls ('#') that block movement. The mouse wins if it reaches the food before the cat catches it. Can the mouse win? Here is the grid:\n\n#.M\n#.C\n.#F",
+    "answer": "False"
+  },
+  {
+    "id": "lc_044",
+    "question": "In a 5x5 grid, the mouse 'M' starts at one position, the cat 'C' at another, and the food 'F' at a third position. The mouse can jump up to 1 cells per move, and the cat can jump up to 2 cells per move. The grid contains walls ('#') that block movement. The mouse wins if it reaches the food before the cat catches it. Can the mouse win? Here is the grid:\n\n.....\n#.#.#\n.....\n#F.M#\nC.#..",
+    "answer": "True"
+  },
+  {
+    "id": "lc_044",
+    "question": "In a 3x3 grid, the mouse 'M' starts at one position, the cat 'C' at another, and the food 'F' at a third position. The mouse can jump up to 1 cells per move, and the cat can jump up to 2 cells per move. The grid contains walls ('#') that block movement. The mouse wins if it reaches the food before the cat catches it. Can the mouse win? Here is the grid:\n\n..C\n#F.\n..M",
+    "answer": "True"
+  },
+  {
+    "id": "lc_045",
+    "question": "You are given a task to build a staircase-like structure using 8 boxes. The structure is built as follows: the first level has 1 box, the second level has 2 boxes, the third level has 3 boxes, and so on. Each level must be completely filled before moving to the next level. What is the minimum number of boxes you need to build the structure?",
+    "answer": "6"
+  },
+  {
+    "id": "lc_045",
+    "question": "You are given a task to build a staircase-like structure using 6 boxes. The structure is built as follows: the first level has 1 box, the second level has 2 boxes, the third level has 3 boxes, and so on. Each level must be completely filled before moving to the next level. What is the minimum number of boxes you need to build the structure?",
+    "answer": "5"
+  },
+  {
+    "id": "lc_045",
+    "question": "You are given a task to build a staircase-like structure using 5 boxes. The structure is built as follows: the first level has 1 box, the second level has 2 boxes, the third level has 3 boxes, and so on. Each level must be completely filled before moving to the next level. What is the minimum number of boxes you need to build the structure?",
+    "answer": "4"
+  },
+  {
+    "id": "lc_045",
+    "question": "You are given a task to build a staircase-like structure using 2 boxes. The structure is built as follows: the first level has 1 box, the second level has 2 boxes, the third level has 3 boxes, and so on. Each level must be completely filled before moving to the next level. What is the minimum number of boxes you need to build the structure?",
+    "answer": "2"
+  },
+  {
+    "id": "lc_045",
+    "question": "You are given a task to build a staircase-like structure using 3 boxes. The structure is built as follows: the first level has 1 box, the second level has 2 boxes, the third level has 3 boxes, and so on. Each level must be completely filled before moving to the next level. What is the minimum number of boxes you need to build the structure?",
+    "answer": "3"
+  },
+  {
+    "id": "lc_046",
+    "question": "You are given a range of ball numbers from 6 to 27. Each ball is placed in a box labeled with the sum of its digits. What is the maximum number of balls in any box?",
+    "answer": "3"
+  },
+  {
+    "id": "lc_046",
+    "question": "You are given a range of ball numbers from 18 to 23. Each ball is placed in a box labeled with the sum of its digits. What is the maximum number of balls in any box?",
+    "answer": "1"
+  },
+  {
+    "id": "lc_046",
+    "question": "You are given a range of ball numbers from 13 to 30. Each ball is placed in a box labeled with the sum of its digits. What is the maximum number of balls in any box?",
+    "answer": "2"
+  },
+  {
+    "id": "lc_046",
+    "question": "You are given a range of ball numbers from 14 to 22. Each ball is placed in a box labeled with the sum of its digits. What is the maximum number of balls in any box?",
+    "answer": "1"
+  },
+  {
+    "id": "lc_046",
+    "question": "You are given a range of ball numbers from 7 to 24. Each ball is placed in a box labeled with the sum of its digits. What is the maximum number of balls in any box?",
+    "answer": "2"
+  },
+  {
+    "id": "lc_047",
+    "question": "There are 4 cars traveling in the same direction along a one-lane road. The positions and speeds of the cars are given as follows: [(4, 5), (7, 8), (11, 9), (15, 6)]. Each car will catch up to the next car ahead of it, forming a car fleet. Answer an array of the time each car will collide with the next car ahead of it, or -1 if it will never collide.",
+    "answer": "[-1, 4.0, 1.3333333333333333, -1]"
+  },
+  {
+    "id": "lc_047",
+    "question": "There are 2 cars traveling in the same direction along a one-lane road. The positions and speeds of the cars are given as follows: [(5, 10), (20, 7)]. Each car will catch up to the next car ahead of it, forming a car fleet. Answer an array of the time each car will collide with the next car ahead of it, or -1 if it will never collide.",
+    "answer": "[5.0, -1]"
+  },
+  {
+    "id": "lc_047",
+    "question": "There are 4 cars traveling in the same direction along a one-lane road. The positions and speeds of the cars are given as follows: [(2, 1), (12, 8), (15, 3), (20, 4)]. Each car will catch up to the next car ahead of it, forming a car fleet. Answer an array of the time each car will collide with the next car ahead of it, or -1 if it will never collide.",
+    "answer": "[-1, 0.6, -1, -1]"
+  },
+  {
+    "id": "lc_047",
+    "question": "There are 2 cars traveling in the same direction along a one-lane road. The positions and speeds of the cars are given as follows: [(8, 5), (18, 3)]. Each car will catch up to the next car ahead of it, forming a car fleet. Answer an array of the time each car will collide with the next car ahead of it, or -1 if it will never collide.",
+    "answer": "[5.0, -1]"
+  },
+  {
+    "id": "lc_047",
+    "question": "There are 2 cars traveling in the same direction along a one-lane road. The positions and speeds of the cars are given as follows: [(4, 5), (8, 1)]. Each car will catch up to the next car ahead of it, forming a car fleet. Answer an array of the time each car will collide with the next car ahead of it, or -1 if it will never collide.",
+    "answer": "[1.0, -1]"
+  },
+  {
+    "id": "lc_048",
+    "question": "You are given an array of 2 positive integers: [4, 4]. In each operation, you select two numbers from the array, compute their greatest common divisor (GCD), and add the product of the GCD and the operation number to your score. After performing 1 operations, answer the maximum score you can achieve.",
+    "answer": "4"
+  },
+  {
+    "id": "lc_048",
+    "question": "You are given an array of 2 positive integers: [6, 5]. In each operation, you select two numbers from the array, compute their greatest common divisor (GCD), and add the product of the GCD and the operation number to your score. After performing 1 operations, answer the maximum score you can achieve.",
+    "answer": "4"
+  },
+  {
+    "id": "lc_048",
+    "question": "You are given an array of 2 positive integers: [7, 1]. In each operation, you select two numbers from the array, compute their greatest common divisor (GCD), and add the product of the GCD and the operation number to your score. After performing 1 operations, answer the maximum score you can achieve.",
+    "answer": "4"
+  },
+  {
+    "id": "lc_048",
+    "question": "You are given an array of 6 positive integers: [6, 4, 7, 8, 3, 5]. In each operation, you select two numbers from the array, compute their greatest common divisor (GCD), and add the product of the GCD and the operation number to your score. After performing 3 operations, answer the maximum score you can achieve.",
+    "answer": "4"
+  },
+  {
+    "id": "lc_048",
+    "question": "You are given an array of 6 positive integers: [5, 6, 8, 8, 6, 1]. In each operation, you select two numbers from the array, compute their greatest common divisor (GCD), and add the product of the GCD and the operation number to your score. After performing 3 operations, answer the maximum score you can achieve.",
+    "answer": "4"
+  },
+  {
+    "id": "lc_049",
+    "question": "You are given two integers, memory1 = 7 and memory2 = 3. Every second, a memory leak occurs, and the memory with more available memory loses 1, 2, 3, ... units of memory sequentially until both memories are less than the current second's required memory. Answer the number of seconds needed for the memory leak to stop and the remaining memory in each memory unit.",
+    "answer": "[4, 1, 3]"
+  },
+  {
+    "id": "lc_049",
+    "question": "You are given two integers, memory1 = 5 and memory2 = 8. Every second, a memory leak occurs, and the memory with more available memory loses 1, 2, 3, ... units of memory sequentially until both memories are less than the current second's required memory. Answer the number of seconds needed for the memory leak to stop and the remaining memory in each memory unit.",
+    "answer": "[5, 2, 1]"
+  },
+  {
+    "id": "lc_049",
+    "question": "You are given two integers, memory1 = 6 and memory2 = 7. Every second, a memory leak occurs, and the memory with more available memory loses 1, 2, 3, ... units of memory sequentially until both memories are less than the current second's required memory. Answer the number of seconds needed for the memory leak to stop and the remaining memory in each memory unit.",
+    "answer": "[5, 0, 3]"
+  },
+  {
+    "id": "lc_049",
+    "question": "You are given two integers, memory1 = 10 and memory2 = 4. Every second, a memory leak occurs, and the memory with more available memory loses 1, 2, 3, ... units of memory sequentially until both memories are less than the current second's required memory. Answer the number of seconds needed for the memory leak to stop and the remaining memory in each memory unit.",
+    "answer": "[5, 0, 4]"
+  },
+  {
+    "id": "lc_049",
+    "question": "You are given two integers, memory1 = 2 and memory2 = 2. Every second, a memory leak occurs, and the memory with more available memory loses 1, 2, 3, ... units of memory sequentially until both memories are less than the current second's required memory. Answer the number of seconds needed for the memory leak to stop and the remaining memory in each memory unit.",
+    "answer": "[3, 1, 0]"
+  },
+  {
+    "id": "lc_050",
+    "question": "Given a list of numbers [8, 1], calculate the sum of the floor division of all pairs of numbers. The floor division of two numbers x and y is defined as the greatest integer less than or equal to x / y. Answer the sum modulo 1,000,000,007.",
+    "answer": "10"
+  },
+  {
+    "id": "lc_050",
+    "question": "Given a list of numbers [3, 8], calculate the sum of the floor division of all pairs of numbers. The floor division of two numbers x and y is defined as the greatest integer less than or equal to x / y. Answer the sum modulo 1,000,000,007.",
+    "answer": "4"
+  },
+  {
+    "id": "lc_050",
+    "question": "Given a list of numbers [1, 7, 4, 3, 5], calculate the sum of the floor division of all pairs of numbers. The floor division of two numbers x and y is defined as the greatest integer less than or equal to x / y. Answer the sum modulo 1,000,000,007.",
+    "answer": "31"
+  },
+  {
+    "id": "lc_050",
+    "question": "Given a list of numbers [5, 2, 6], calculate the sum of the floor division of all pairs of numbers. The floor division of two numbers x and y is defined as the greatest integer less than or equal to x / y. Answer the sum modulo 1,000,000,007.",
+    "answer": "9"
+  },
+  {
+    "id": "lc_050",
+    "question": "Given a list of numbers [2, 6, 3, 1], calculate the sum of the floor division of all pairs of numbers. The floor division of two numbers x and y is defined as the greatest integer less than or equal to x / y. Answer the sum modulo 1,000,000,007.",
+    "answer": "21"
+  },
+  {
+    "id": "lc_051",
+    "question": "Given a list of stones with values [10, -1, -3, 3, 10], determine the maximum score difference that the first player can achieve over the second player in the stone game. The game rules are as follows: 1. Players take turns removing stones from the pile. 2. The first player removes one stone, and each subsequent move removes one more stone than the previous move. 3. The game ends when there are no more stones to remove. Answer the maximum score difference.",
+    "answer": "19"
+  },
+  {
+    "id": "lc_051",
+    "question": "Given a list of stones with values [-7, -10], determine the maximum score difference that the first player can achieve over the second player in the stone game. The game rules are as follows: 1. Players take turns removing stones from the pile. 2. The first player removes one stone, and each subsequent move removes one more stone than the previous move. 3. The game ends when there are no more stones to remove. Answer the maximum score difference.",
+    "answer": "-17"
+  },
+  {
+    "id": "lc_051",
+    "question": "Given a list of stones with values [5, -8, -6], determine the maximum score difference that the first player can achieve over the second player in the stone game. The game rules are as follows: 1. Players take turns removing stones from the pile. 2. The first player removes one stone, and each subsequent move removes one more stone than the previous move. 3. The game ends when there are no more stones to remove. Answer the maximum score difference.",
+    "answer": "6"
+  },
+  {
+    "id": "lc_051",
+    "question": "Given a list of stones with values [-3, 6, 4, -10, -10, 0], determine the maximum score difference that the first player can achieve over the second player in the stone game. The game rules are as follows: 1. Players take turns removing stones from the pile. 2. The first player removes one stone, and each subsequent move removes one more stone than the previous move. 3. The game ends when there are no more stones to remove. Answer the maximum score difference.",
+    "answer": "7"
+  },
+  {
+    "id": "lc_051",
+    "question": "Given a list of stones with values [3, -6], determine the maximum score difference that the first player can achieve over the second player in the stone game. The game rules are as follows: 1. Players take turns removing stones from the pile. 2. The first player removes one stone, and each subsequent move removes one more stone than the previous move. 3. The game ends when there are no more stones to remove. Answer the maximum score difference.",
+    "answer": "-3"
+  },
+  {
+    "id": "lc_052",
+    "question": "You are given a building with 62 floors and 2 eggs. Determine the minimum number of attempts needed to find the critical floor (the highest floor from which an egg can be dropped without breaking). Answer the minimum number of attempts.",
+    "answer": "11"
+  },
+  {
+    "id": "lc_052",
+    "question": "You are given a building with 10 floors and 2 eggs. Determine the minimum number of attempts needed to find the critical floor (the highest floor from which an egg can be dropped without breaking). Answer the minimum number of attempts.",
+    "answer": "4"
+  },
+  {
+    "id": "lc_052",
+    "question": "You are given a building with 30 floors and 2 eggs. Determine the minimum number of attempts needed to find the critical floor (the highest floor from which an egg can be dropped without breaking). Answer the minimum number of attempts.",
+    "answer": "8"
+  },
+  {
+    "id": "lc_052",
+    "question": "You are given a building with 50 floors and 2 eggs. Determine the minimum number of attempts needed to find the critical floor (the highest floor from which an egg can be dropped without breaking). Answer the minimum number of attempts.",
+    "answer": "10"
+  },
+  {
+    "id": "lc_052",
+    "question": "You are given a building with 12 floors and 2 eggs. Determine the minimum number of attempts needed to find the critical floor (the highest floor from which an egg can be dropped without breaking). Answer the minimum number of attempts.",
+    "answer": "5"
+  },
+  {
+    "id": "lc_053",
+    "question": "Given the boolean expression '0|0&', determine the minimum number of operations required to change its final value. An operation consists of flipping a bit (0 to 1 or 1 to 0) or changing an operator (AND to OR or OR to AND). Answer the minimum number of operations.",
+    "answer": "1"
+  },
+  {
+    "id": "lc_053",
+    "question": "Given the boolean expression '0&0&0', determine the minimum number of operations required to change its final value. An operation consists of flipping a bit (0 to 1 or 1 to 0) or changing an operator (AND to OR or OR to AND). Answer the minimum number of operations.",
+    "answer": "2"
+  },
+  {
+    "id": "lc_053",
+    "question": "Given the boolean expression '(0)&1|1&1&1&', determine the minimum number of operations required to change its final value. An operation consists of flipping a bit (0 to 1 or 1 to 0) or changing an operator (AND to OR or OR to AND). Answer the minimum number of operations.",
+    "answer": "1"
+  },
+  {
+    "id": "lc_053",
+    "question": "Given the boolean expression '0&(1)&1&1', determine the minimum number of operations required to change its final value. An operation consists of flipping a bit (0 to 1 or 1 to 0) or changing an operator (AND to OR or OR to AND). Answer the minimum number of operations.",
+    "answer": "1"
+  },
+  {
+    "id": "lc_053",
+    "question": "Given the boolean expression '0|0|', determine the minimum number of operations required to change its final value. An operation consists of flipping a bit (0 to 1 or 1 to 0) or changing an operator (AND to OR or OR to AND). Answer the minimum number of operations.",
+    "answer": "1"
+  },
+  {
+    "id": "lc_054",
+    "question": "You are given the start time 11:34 and the finish time 21:11. Calculate the number of full 15-minute rounds you have played. A full round starts at the beginning of a 15-minute interval (e.g., 00:00, 00:15, 00:30, 00:45). Answer the number of full rounds.",
+    "answer": "37"
+  },
+  {
+    "id": "lc_054",
+    "question": "You are given the start time 15:49 and the finish time 02:01. Calculate the number of full 15-minute rounds you have played. A full round starts at the beginning of a 15-minute interval (e.g., 00:00, 00:15, 00:30, 00:45). Answer the number of full rounds.",
+    "answer": "40"
+  },
+  {
+    "id": "lc_054",
+    "question": "You are given the start time 18:04 and the finish time 00:16. Calculate the number of full 15-minute rounds you have played. A full round starts at the beginning of a 15-minute interval (e.g., 00:00, 00:15, 00:30, 00:45). Answer the number of full rounds.",
+    "answer": "24"
+  },
+  {
+    "id": "lc_054",
+    "question": "You are given the start time 06:02 and the finish time 01:50. Calculate the number of full 15-minute rounds you have played. A full round starts at the beginning of a 15-minute interval (e.g., 00:00, 00:15, 00:30, 00:45). Answer the number of full rounds.",
+    "answer": "78"
+  },
+  {
+    "id": "lc_054",
+    "question": "You are given the start time 12:32 and the finish time 09:40. Calculate the number of full 15-minute rounds you have played. A full round starts at the beginning of a 15-minute interval (e.g., 00:00, 00:15, 00:30, 00:45). Answer the number of full rounds.",
+    "answer": "83"
+  },
+  {
+    "id": "lc_055",
+    "question": "Given an array [-1, 0, 1, 2, 3, 0] representing the parent-child relationship of rooms in an ant colony, count the number of ways to build all the rooms. The first room (room 0) has no parent, and each subsequent room's parent is a previous room. Answer the number of ways modulo 10^9 + 7.",
+    "answer": "5"
+  },
+  {
+    "id": "lc_055",
+    "question": "Given an array [-1, 0, 1, 0, 2, 0] representing the parent-child relationship of rooms in an ant colony, count the number of ways to build all the rooms. The first room (room 0) has no parent, and each subsequent room's parent is a previous room. Answer the number of ways modulo 10^9 + 7.",
+    "answer": "20"
+  },
+  {
+    "id": "lc_055",
+    "question": "Given an array [-1, 0, 0, 2, 2, 3] representing the parent-child relationship of rooms in an ant colony, count the number of ways to build all the rooms. The first room (room 0) has no parent, and each subsequent room's parent is a previous room. Answer the number of ways modulo 10^9 + 7.",
+    "answer": "15"
+  },
+  {
+    "id": "lc_055",
+    "question": "Given an array [-1, 0, 1, 2, 3, 1] representing the parent-child relationship of rooms in an ant colony, count the number of ways to build all the rooms. The first room (room 0) has no parent, and each subsequent room's parent is a previous room. Answer the number of ways modulo 10^9 + 7.",
+    "answer": "4"
+  },
+  {
+    "id": "lc_055",
+    "question": "Given an array [-1, 0] representing the parent-child relationship of rooms in an ant colony, count the number of ways to build all the rooms. The first room (room 0) has no parent, and each subsequent room's parent is a previous room. Answer the number of ways modulo 10^9 + 7.",
+    "answer": "1"
+  },
+  {
+    "id": "lc_056",
+    "question": "Given an integer n = 7, count the number of square sum triples (a, b, c) such that a² + b² = c², where a, b, and c are integers between 1 and 7. Answer the total number of such triples.",
+    "answer": "2"
+  },
+  {
+    "id": "lc_056",
+    "question": "Given an integer n = 18, count the number of square sum triples (a, b, c) such that a² + b² = c², where a, b, and c are integers between 1 and 18. Answer the total number of such triples.",
+    "answer": "10"
+  },
+  {
+    "id": "lc_056",
+    "question": "Given an integer n = 8, count the number of square sum triples (a, b, c) such that a² + b² = c², where a, b, and c are integers between 1 and 8. Answer the total number of such triples.",
+    "answer": "2"
+  },
+  {
+    "id": "lc_056",
+    "question": "Given an integer n = 19, count the number of square sum triples (a, b, c) such that a² + b² = c², where a, b, and c are integers between 1 and 19. Answer the total number of such triples.",
+    "answer": "10"
+  },
+  {
+    "id": "lc_056",
+    "question": "Given an integer n = 6, count the number of square sum triples (a, b, c) such that a² + b² = c², where a, b, and c are integers between 1 and 6. Answer the total number of such triples.",
+    "answer": "2"
+  },
+  {
+    "id": "lc_057",
+    "question": "Given a string ??21, determine if Alice can win the sum game. Alice and Bob take turns replacing question marks with digits (0-9). Alice starts first. The game ends when there are no more question marks. Alice wins if the sum of the first half of the string is not equal to the sum of the second half. Answer True if Alice can win, otherwise Answer False.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_057",
+    "question": "Given a string 20, determine if Alice can win the sum game. Alice and Bob take turns replacing question marks with digits (0-9). Alice starts first. The game ends when there are no more question marks. Alice wins if the sum of the first half of the string is not equal to the sum of the second half. Answer True if Alice can win, otherwise Answer False.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_057",
+    "question": "Given a string 758, determine if Alice can win the sum game. Alice and Bob take turns replacing question marks with digits (0-9). Alice starts first. The game ends when there are no more question marks. Alice wins if the sum of the first half of the string is not equal to the sum of the second half. Answer True if Alice can win, otherwise Answer False.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_057",
+    "question": "Given a string 425241, determine if Alice can win the sum game. Alice and Bob take turns replacing question marks with digits (0-9). Alice starts first. The game ends when there are no more question marks. Alice wins if the sum of the first half of the string is not equal to the sum of the second half. Answer True if Alice can win, otherwise Answer False.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_057",
+    "question": "Given a string 05648149, determine if Alice can win the sum game. Alice and Bob take turns replacing question marks with digits (0-9). Alice starts first. The game ends when there are no more question marks. Alice wins if the sum of the first half of the string is not equal to the sum of the second half. Answer True if Alice can win, otherwise Answer False.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_058",
+    "question": "Given an integer 81, determine if it has exactly three divisors. Answer True if it has exactly three divisors, otherwise answer False.",
+    "answer": "False"
+  },
+  {
+    "id": "lc_058",
+    "question": "Given an integer 10, determine if it has exactly three divisors. Answer True if it has exactly three divisors, otherwise answer False.",
+    "answer": "False"
+  },
+  {
+    "id": "lc_058",
+    "question": "Given an integer 64, determine if it has exactly three divisors. Answer True if it has exactly three divisors, otherwise answer False.",
+    "answer": "False"
+  },
+  {
+    "id": "lc_058",
+    "question": "Given an integer 59, determine if it has exactly three divisors. Answer True if it has exactly three divisors, otherwise answer False.",
+    "answer": "False"
+  },
+  {
+    "id": "lc_058",
+    "question": "Given an integer 66, determine if it has exactly three divisors. Answer True if it has exactly three divisors, otherwise answer False.",
+    "answer": "False"
+  },
+  {
+    "id": "lc_059",
+    "question": "Given that you need to collect at least 369 apples from a square garden, determine the minimum perimeter of the garden such that the total number of apples collected is at least 369. The garden is centered at the origin, and the number of apples at each point (i, j) is given by the formula |i| + |j|.",
+    "answer": "40"
+  },
+  {
+    "id": "lc_059",
+    "question": "Given that you need to collect at least 57 apples from a square garden, determine the minimum perimeter of the garden such that the total number of apples collected is at least 57. The garden is centered at the origin, and the number of apples at each point (i, j) is given by the formula |i| + |j|.",
+    "answer": "16"
+  },
+  {
+    "id": "lc_059",
+    "question": "Given that you need to collect at least 512 apples from a square garden, determine the minimum perimeter of the garden such that the total number of apples collected is at least 512. The garden is centered at the origin, and the number of apples at each point (i, j) is given by the formula |i| + |j|.",
+    "answer": "40"
+  },
+  {
+    "id": "lc_059",
+    "question": "Given that you need to collect at least 880 apples from a square garden, determine the minimum perimeter of the garden such that the total number of apples collected is at least 880. The garden is centered at the origin, and the number of apples at each point (i, j) is given by the formula |i| + |j|.",
+    "answer": "48"
+  },
+  {
+    "id": "lc_059",
+    "question": "Given that you need to collect at least 581 apples from a square garden, determine the minimum perimeter of the garden such that the total number of apples collected is at least 581. The garden is centered at the origin, and the number of apples at each point (i, j) is given by the formula |i| + |j|.",
+    "answer": "40"
+  },
+  {
+    "id": "lc_060",
+    "question": "Given a list of rectangles with dimensions [[6, 3], [6, 3], [5, 2], [10, 2]], count the number of pairs of interchangeable rectangles. Two rectangles are interchangeable if they have the same width-to-height ratio. answer the total number of such pairs.",
+    "answer": "1"
+  },
+  {
+    "id": "lc_060",
+    "question": "Given a list of rectangles with dimensions [[9, 1], [9, 1], [1, 1], [4, 1], [8, 6]], count the number of pairs of interchangeable rectangles. Two rectangles are interchangeable if they have the same width-to-height ratio. answer the total number of such pairs.",
+    "answer": "1"
+  },
+  {
+    "id": "lc_060",
+    "question": "Given a list of rectangles with dimensions [[3, 3], [3, 3], [1, 9], [7, 4], [6, 4], [7, 6], [5, 2], [10, 6]], count the number of pairs of interchangeable rectangles. Two rectangles are interchangeable if they have the same width-to-height ratio. answer the total number of such pairs.",
+    "answer": "1"
+  },
+  {
+    "id": "lc_060",
+    "question": "Given a list of rectangles with dimensions [[9, 1], [9, 1], [3, 4]], count the number of pairs of interchangeable rectangles. Two rectangles are interchangeable if they have the same width-to-height ratio. answer the total number of such pairs.",
+    "answer": "1"
+  },
+  {
+    "id": "lc_060",
+    "question": "Given a list of rectangles with dimensions [[1, 7], [1, 7], [2, 8], [5, 5], [6, 2], [9, 8], [1, 6], [4, 5], [10, 5], [10, 4]], count the number of pairs of interchangeable rectangles. Two rectangles are interchangeable if they have the same width-to-height ratio. answer the total number of such pairs.",
+    "answer": "1"
+  },
+  {
+    "id": "lc_061",
+    "question": "Given the math expression '6+8+4*9+4' and a list of student answers [70, 45, 82, 89], calculate the total score of the students. Each correct answer scores 5 points, and each incorrect but valid answer scores 2 points. Return the total score.",
+    "answer": "0"
+  },
+  {
+    "id": "lc_061",
+    "question": "Given the math expression '6*1' and a list of student answers [14, 27, 68, 31, 54], calculate the total score of the students. Each correct answer scores 5 points, and each incorrect but valid answer scores 2 points. Return the total score.",
+    "answer": "0"
+  },
+  {
+    "id": "lc_061",
+    "question": "Given the math expression '1+3*5*2*1' and a list of student answers [75, 13], calculate the total score of the students. Each correct answer scores 5 points, and each incorrect but valid answer scores 2 points. Return the total score.",
+    "answer": "0"
+  },
+  {
+    "id": "lc_061",
+    "question": "Given the math expression '7*2+1' and a list of student answers [38, 34, 41, 51], calculate the total score of the students. Each correct answer scores 5 points, and each incorrect but valid answer scores 2 points. Return the total score.",
+    "answer": "0"
+  },
+  {
+    "id": "lc_061",
+    "question": "Given the math expression '6+8+5+4' and a list of student answers [14, 20, 14, 22, 58, 60, 41, 53, 16, 69], calculate the total score of the students. Each correct answer scores 5 points, and each incorrect but valid answer scores 2 points. Return the total score.",
+    "answer": "0"
+  },
+  {
+    "id": "lc_062",
+    "question": "Given a list of stones with values [4, 8, 5, 8, 5, 2], determine if Alice can win the game. Alice and Bob take turns removing stones from the list, and the sum of the removed stones must be divisible by 3. Alice starts first. Return True if Alice can win, otherwise return False.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_062",
+    "question": "Given a list of stones with values [3, 5], determine if Alice can win the game. Alice and Bob take turns removing stones from the list, and the sum of the removed stones must be divisible by 3. Alice starts first. Return True if Alice can win, otherwise return False.",
+    "answer": "False"
+  },
+  {
+    "id": "lc_062",
+    "question": "Given a list of stones with values [4], determine if Alice can win the game. Alice and Bob take turns removing stones from the list, and the sum of the removed stones must be divisible by 3. Alice starts first. Return True if Alice can win, otherwise return False.",
+    "answer": "False"
+  },
+  {
+    "id": "lc_062",
+    "question": "Given a list of stones with values [3, 2, 4, 6, 7, 1], determine if Alice can win the game. Alice and Bob take turns removing stones from the list, and the sum of the removed stones must be divisible by 3. Alice starts first. Return True if Alice can win, otherwise return False.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_062",
+    "question": "Given a list of stones with values [5, 3, 1, 7, 8], determine if Alice can win the game. Alice and Bob take turns removing stones from the list, and the sum of the removed stones must be divisible by 3. Alice starts first. Return True if Alice can win, otherwise return False.",
+    "answer": "False"
+  },
+  {
+    "id": "lc_063",
+    "question": "Given a string of colors ABAAAA, determine the winner of the game. Alice and Bob take turns removing pieces from the string. A player can only remove a piece if both of its neighbors are the same color as the piece being removed. Alice starts first. Return True if Alice wins, otherwise return False.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_063",
+    "question": "Given a string of colors AAA, determine the winner of the game. Alice and Bob take turns removing pieces from the string. A player can only remove a piece if both of its neighbors are the same color as the piece being removed. Alice starts first. Return True if Alice wins, otherwise return False.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_063",
+    "question": "Given a string of colors BABAAAABA, determine the winner of the game. Alice and Bob take turns removing pieces from the string. A player can only remove a piece if both of its neighbors are the same color as the piece being removed. Alice starts first. Return True if Alice wins, otherwise return False.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_063",
+    "question": "Given a string of colors BAAB, determine the winner of the game. Alice and Bob take turns removing pieces from the string. A player can only remove a piece if both of its neighbors are the same color as the piece being removed. Alice starts first. Return True if Alice wins, otherwise return False.",
+    "answer": "False"
+  },
+  {
+    "id": "lc_063",
+    "question": "Given a string of colors ABB, determine the winner of the game. Alice and Bob take turns removing pieces from the string. A player can only remove a piece if both of its neighbors are the same color as the piece being removed. Alice starts first. Return True if Alice wins, otherwise return False.",
+    "answer": "False"
+  },
+  {
+    "id": "lc_064",
+    "question": "Find the sum of the smallest 1 numbers that are palindromic in both base 10 and base 5. A number is palindromic if it reads the same forwards and backwards.",
+    "answer": "1"
+  },
+  {
+    "id": "lc_064",
+    "question": "Find the sum of the smallest 4 numbers that are palindromic in both base 10 and base 5. A number is palindromic if it reads the same forwards and backwards.",
+    "answer": "10"
+  },
+  {
+    "id": "lc_064",
+    "question": "Find the sum of the smallest 3 numbers that are palindromic in both base 10 and base 3. A number is palindromic if it reads the same forwards and backwards.",
+    "answer": "7"
+  },
+  {
+    "id": "lc_064",
+    "question": "Find the sum of the smallest 2 numbers that are palindromic in both base 10 and base 3. A number is palindromic if it reads the same forwards and backwards.",
+    "answer": "3"
+  },
+  {
+    "id": "lc_064",
+    "question": "Find the sum of the smallest 3 numbers that are palindromic in both base 10 and base 4. A number is palindromic if it reads the same forwards and backwards.",
+    "answer": "6"
+  },
+  {
+    "id": "lc_065",
+    "question": "Given an array of stock prices [20, 5, 79, 80, 79, 32, 83, 38, 64], count the number of smooth descent periods. A smooth descent period is a sequence of consecutive days where the price decreases by exactly 1 each day. Return the total number of such periods.",
+    "answer": "10"
+  },
+  {
+    "id": "lc_065",
+    "question": "Given an array of stock prices [71, 62, 8, 12, 36, 50, 18, 54], count the number of smooth descent periods. A smooth descent period is a sequence of consecutive days where the price decreases by exactly 1 each day. Return the total number of such periods.",
+    "answer": "8"
+  },
+  {
+    "id": "lc_065",
+    "question": "Given an array of stock prices [83, 68, 32, 81, 70], count the number of smooth descent periods. A smooth descent period is a sequence of consecutive days where the price decreases by exactly 1 each day. Return the total number of such periods.",
+    "answer": "5"
+  },
+  {
+    "id": "lc_065",
+    "question": "Given an array of stock prices [49, 92], count the number of smooth descent periods. A smooth descent period is a sequence of consecutive days where the price decreases by exactly 1 each day. Return the total number of such periods.",
+    "answer": "2"
+  },
+  {
+    "id": "lc_065",
+    "question": "Given an array of stock prices [62, 70, 63, 45, 73, 65, 42], count the number of smooth descent periods. A smooth descent period is a sequence of consecutive days where the price decreases by exactly 1 each day. Return the total number of such periods.",
+    "answer": "7"
+  },
+  {
+    "id": "lc_066",
+    "question": "Given an integer 6363, determine if it is the same after being reversed twice. Return True if the number remains the same after double reversal, otherwise return False.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_066",
+    "question": "Given an integer 4430, determine if it is the same after being reversed twice. Return True if the number remains the same after double reversal, otherwise return False.",
+    "answer": "False"
+  },
+  {
+    "id": "lc_066",
+    "question": "Given an integer 2946, determine if it is the same after being reversed twice. Return True if the number remains the same after double reversal, otherwise return False.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_066",
+    "question": "Given an integer 427, determine if it is the same after being reversed twice. Return True if the number remains the same after double reversal, otherwise return False.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_066",
+    "question": "Given an integer 5224, determine if it is the same after being reversed twice. Return True if the number remains the same after double reversal, otherwise return False.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_067",
+    "question": "Given a bank represented as a list of binary strings, calculate the total number of laser beams between rows. Each '1' in a row represents a security device, and a laser beam exists between two devices in different rows if there are no devices in the rows between them. The bank is as follows:\n- 010\n- 110\n- 000\n- 010\n- 011\n- 000\nReturn the total number of laser beams.",
+    "answer": "6"
+  },
+  {
+    "id": "lc_067",
+    "question": "Given a bank represented as a list of binary strings, calculate the total number of laser beams between rows. Each '1' in a row represents a security device, and a laser beam exists between two devices in different rows if there are no devices in the rows between them. The bank is as follows:\n- 1010\n- 0110\n- 1000\n- 0001\n- 0100\n- 1010\nReturn the total number of laser beams.",
+    "answer": "10"
+  },
+  {
+    "id": "lc_067",
+    "question": "Given a bank represented as a list of binary strings, calculate the total number of laser beams between rows. Each '1' in a row represents a security device, and a laser beam exists between two devices in different rows if there are no devices in the rows between them. The bank is as follows:\n- 001\n- 011\nReturn the total number of laser beams.",
+    "answer": "2"
+  },
+  {
+    "id": "lc_067",
+    "question": "Given a bank represented as a list of binary strings, calculate the total number of laser beams between rows. Each '1' in a row represents a security device, and a laser beam exists between two devices in different rows if there are no devices in the rows between them. The bank is as follows:\n- 11\n- 10\n- 01\n- 11\n- 01\n- 00\nReturn the total number of laser beams.",
+    "answer": "7"
+  },
+  {
+    "id": "lc_067",
+    "question": "Given a bank represented as a list of binary strings, calculate the total number of laser beams between rows. Each '1' in a row represents a security device, and a laser beam exists between two devices in different rows if there are no devices in the rows between them. The bank is as follows:\n- 1000\n- 1001\n- 0010\n- 1001\n- 1001\nReturn the total number of laser beams.",
+    "answer": "10"
+  },
+  {
+    "id": "lc_068",
+    "question": "Given a target score of 458 and a maximum of 1 doubling operations, calculate the minimum number of moves required to reach the target score. In each move, you can either increment the current score by 1 or double it (if you have remaining doubling operations).",
+    "answer": "229"
+  },
+  {
+    "id": "lc_068",
+    "question": "Given a target score of 272 and a maximum of 7 doubling operations, calculate the minimum number of moves required to reach the target score. In each move, you can either increment the current score by 1 or double it (if you have remaining doubling operations).",
+    "answer": "9"
+  },
+  {
+    "id": "lc_068",
+    "question": "Given a target score of 256 and a maximum of 3 doubling operations, calculate the minimum number of moves required to reach the target score. In each move, you can either increment the current score by 1 or double it (if you have remaining doubling operations).",
+    "answer": "34"
+  },
+  {
+    "id": "lc_068",
+    "question": "Given a target score of 359 and a maximum of 9 doubling operations, calculate the minimum number of moves required to reach the target score. In each move, you can either increment the current score by 1 or double it (if you have remaining doubling operations).",
+    "answer": "13"
+  },
+  {
+    "id": "lc_068",
+    "question": "Given a target score of 806 and a maximum of 4 doubling operations, calculate the minimum number of moves required to reach the target score. In each move, you can either increment the current score by 1 or double it (if you have remaining doubling operations).",
+    "answer": "55"
+  },
+  {
+    "id": "lc_069",
+    "question": "A microwave has a numeric keypad, and you start at digit 0. It costs 7 to move your finger to another digit and 50 to press a digit. Given a target cooking time of 3590 seconds, calculate the minimum cost to set the microwave to the target time. The cooking time can be set in the format MMSS (minutes and seconds), where MM and SS are two-digit numbers.",
+    "answer": "228"
+  },
+  {
+    "id": "lc_069",
+    "question": "A microwave has a numeric keypad, and you start at digit 6. It costs 22 to move your finger to another digit and 53 to press a digit. Given a target cooking time of 4040 seconds, calculate the minimum cost to set the microwave to the target time. The cooking time can be set in the format MMSS (minutes and seconds), where MM and SS are two-digit numbers.",
+    "answer": "256"
+  },
+  {
+    "id": "lc_069",
+    "question": "A microwave has a numeric keypad, and you start at digit 6. It costs 45 to move your finger to another digit and 70 to press a digit. Given a target cooking time of 3075 seconds, calculate the minimum cost to set the microwave to the target time. The cooking time can be set in the format MMSS (minutes and seconds), where MM and SS are two-digit numbers.",
+    "answer": "415"
+  },
+  {
+    "id": "lc_069",
+    "question": "A microwave has a numeric keypad, and you start at digit 1. It costs 62 to move your finger to another digit and 74 to press a digit. Given a target cooking time of 5333 seconds, calculate the minimum cost to set the microwave to the target time. The cooking time can be set in the format MMSS (minutes and seconds), where MM and SS are two-digit numbers.",
+    "answer": "482"
+  },
+  {
+    "id": "lc_069",
+    "question": "A microwave has a numeric keypad, and you start at digit 3. It costs 21 to move your finger to another digit and 58 to press a digit. Given a target cooking time of 604 seconds, calculate the minimum cost to set the microwave to the target time. The cooking time can be set in the format MMSS (minutes and seconds), where MM and SS are two-digit numbers.",
+    "answer": "237"
+  },
+  {
+    "id": "lc_070",
+    "question": "Given two positive integers 819 and 867, count the number of operations required to reduce one of them to zero. In each operation, subtract the smaller number from the larger one. Return the total number of operations.",
+    "answer": "34"
+  },
+  {
+    "id": "lc_070",
+    "question": "Given two positive integers 35 and 302, count the number of operations required to reduce one of them to zero. In each operation, subtract the smaller number from the larger one. Return the total number of operations.",
+    "answer": "17"
+  },
+  {
+    "id": "lc_070",
+    "question": "Given two positive integers 21 and 327, count the number of operations required to reduce one of them to zero. In each operation, subtract the smaller number from the larger one. Return the total number of operations.",
+    "answer": "20"
+  },
+  {
+    "id": "lc_070",
+    "question": "Given two positive integers 268 and 975, count the number of operations required to reduce one of them to zero. In each operation, subtract the smaller number from the larger one. Return the total number of operations.",
+    "answer": "17"
+  },
+  {
+    "id": "lc_070",
+    "question": "Given two positive integers 108 and 76, count the number of operations required to reduce one of them to zero. In each operation, subtract the smaller number from the larger one. Return the total number of operations.",
+    "answer": "8"
+  },
+  {
+    "id": "lc_071",
+    "question": "Given an integer -300, find three consecutive integers that sum to -300. If such integers exist, return them as a list in ascending order. Otherwise, return an empty list.",
+    "answer": "[-101, -100, -99]"
+  },
+  {
+    "id": "lc_071",
+    "question": "Given an integer -652, find three consecutive integers that sum to -652. If such integers exist, return them as a list in ascending order. Otherwise, return an empty list.",
+    "answer": "[]"
+  },
+  {
+    "id": "lc_071",
+    "question": "Given an integer 818, find three consecutive integers that sum to 818. If such integers exist, return them as a list in ascending order. Otherwise, return an empty list.",
+    "answer": "[]"
+  },
+  {
+    "id": "lc_071",
+    "question": "Given an integer -232, find three consecutive integers that sum to -232. If such integers exist, return them as a list in ascending order. Otherwise, return an empty list.",
+    "answer": "[]"
+  },
+  {
+    "id": "lc_071",
+    "question": "Given an integer -671, find three consecutive integers that sum to -671. If such integers exist, return them as a list in ascending order. Otherwise, return an empty list.",
+    "answer": "[]"
+  },
+  {
+    "id": "lc_072",
+    "question": "Given two integers 499 and -847, return their sum.",
+    "answer": "-348"
+  },
+  {
+    "id": "lc_072",
+    "question": "Given two integers 120 and 928, return their sum.",
+    "answer": "1048"
+  },
+  {
+    "id": "lc_072",
+    "question": "Given two integers 839 and -810, return their sum.",
+    "answer": "29"
+  },
+  {
+    "id": "lc_072",
+    "question": "Given two integers -308 and 216, return their sum.",
+    "answer": "-92"
+  },
+  {
+    "id": "lc_072",
+    "question": "Given two integers 256 and 829, return their sum.",
+    "answer": "1085"
+  },
+  {
+    "id": "lc_073",
+    "question": "Given 2 circle(s) with the following properties:\n- Circle 1: Center at (-10, 3), Radius = 3\n- Circle 2: Center at (9, 3), Radius = 3\nCount the number of lattice points (points with integer coordinates) that lie inside or on the boundary of the circle(s).",
+    "answer": "58"
+  },
+  {
+    "id": "lc_073",
+    "question": "Given 1 circle(s) with the following properties:\n- Circle 1: Center at (-7, 0), Radius = 4\nCount the number of lattice points (points with integer coordinates) that lie inside or on the boundary of the circle(s).",
+    "answer": "49"
+  },
+  {
+    "id": "lc_073",
+    "question": "Given 1 circle(s) with the following properties:\n- Circle 1: Center at (3, 7), Radius = 9\nCount the number of lattice points (points with integer coordinates) that lie inside or on the boundary of the circle(s).",
+    "answer": "253"
+  },
+  {
+    "id": "lc_073",
+    "question": "Given 2 circle(s) with the following properties:\n- Circle 1: Center at (-1, -1), Radius = 4\n- Circle 2: Center at (-7, -9), Radius = 7\nCount the number of lattice points (points with integer coordinates) that lie inside or on the boundary of the circle(s).",
+    "answer": "196"
+  },
+  {
+    "id": "lc_073",
+    "question": "Given 3 circle(s) with the following properties:\n- Circle 1: Center at (7, 5), Radius = 3\n- Circle 2: Center at (-9, 1), Radius = 1\n- Circle 3: Center at (3, -8), Radius = 5\nCount the number of lattice points (points with integer coordinates) that lie inside or on the boundary of the circle(s).",
+    "answer": "115"
+  },
+  {
+    "id": "lc_074",
+    "question": "Given a positive integer 844, count the number of special integers between 1 and 844 (inclusive). A special integer is a number that has all unique digits.",
+    "answer": "630"
+  },
+  {
+    "id": "lc_074",
+    "question": "Given a positive integer 678, count the number of special integers between 1 and 678 (inclusive). A special integer is a number that has all unique digits.",
+    "answer": "505"
+  },
+  {
+    "id": "lc_074",
+    "question": "Given a positive integer 641, count the number of special integers between 1 and 641 (inclusive). A special integer is a number that has all unique digits.",
+    "answer": "484"
+  },
+  {
+    "id": "lc_074",
+    "question": "Given a positive integer 615, count the number of special integers between 1 and 615 (inclusive). A special integer is a number that has all unique digits.",
+    "answer": "463"
+  },
+  {
+    "id": "lc_074",
+    "question": "Given a positive integer 492, count the number of special integers between 1 and 492 (inclusive). A special integer is a number that has all unique digits.",
+    "answer": "373"
+  },
+  {
+    "id": "lc_075",
+    "question": "Is the number 29 strictly palindromic? A strictly palindromic number is a number that is palindromic in every base from 2 to 27. Return True if it is strictly palindromic, otherwise return False.",
+    "answer": "False"
+  },
+  {
+    "id": "lc_075",
+    "question": "Is the number 16 strictly palindromic? A strictly palindromic number is a number that is palindromic in every base from 2 to 14. Return True if it is strictly palindromic, otherwise return False.",
+    "answer": "False"
+  },
+  {
+    "id": "lc_075",
+    "question": "Is the number 7 strictly palindromic? A strictly palindromic number is a number that is palindromic in every base from 2 to 5. Return True if it is strictly palindromic, otherwise return False.",
+    "answer": "False"
+  },
+  {
+    "id": "lc_075",
+    "question": "Is the number 30 strictly palindromic? A strictly palindromic number is a number that is palindromic in every base from 2 to 28. Return True if it is strictly palindromic, otherwise return False.",
+    "answer": "False"
+  },
+  {
+    "id": "lc_075",
+    "question": "Is the number 25 strictly palindromic? A strictly palindromic number is a number that is palindromic in every base from 2 to 23. Return True if it is strictly palindromic, otherwise return False.",
+    "answer": "False"
+  },
+  {
+    "id": "lc_076",
+    "question": "Alice and Bob are traveling to a city. Alice arrives on 02-16 and leaves on 11-10. Bob arrives on 02-10 and leaves on 07-16. How many days do Alice and Bob spend together in the city?",
+    "answer": "151"
+  },
+  {
+    "id": "lc_076",
+    "question": "Alice and Bob are traveling to a city. Alice arrives on 08-29 and leaves on 11-09. Bob arrives on 02-21 and leaves on 09-13. How many days do Alice and Bob spend together in the city?",
+    "answer": "16"
+  },
+  {
+    "id": "lc_076",
+    "question": "Alice and Bob are traveling to a city. Alice arrives on 03-12 and leaves on 07-12. Bob arrives on 01-09 and leaves on 03-15. How many days do Alice and Bob spend together in the city?",
+    "answer": "4"
+  },
+  {
+    "id": "lc_076",
+    "question": "Alice and Bob are traveling to a city. Alice arrives on 05-08 and leaves on 08-15. Bob arrives on 01-05 and leaves on 05-19. How many days do Alice and Bob spend together in the city?",
+    "answer": "12"
+  },
+  {
+    "id": "lc_076",
+    "question": "Alice and Bob are traveling to a city. Alice arrives on 02-03 and leaves on 12-22. Bob arrives on 09-14 and leaves on 11-12. How many days do Alice and Bob spend together in the city?",
+    "answer": "60"
+  },
+  {
+    "id": "lc_077",
+    "question": "Given two integers 97 and 76, find the number of common factors of both numbers. A common factor is an integer that divides both 97 and 76 without leaving a remainder.",
+    "answer": "1"
+  },
+  {
+    "id": "lc_077",
+    "question": "Given two integers 30 and 71, find the number of common factors of both numbers. A common factor is an integer that divides both 30 and 71 without leaving a remainder.",
+    "answer": "1"
+  },
+  {
+    "id": "lc_077",
+    "question": "Given two integers 8 and 50, find the number of common factors of both numbers. A common factor is an integer that divides both 8 and 50 without leaving a remainder.",
+    "answer": "2"
+  },
+  {
+    "id": "lc_077",
+    "question": "Given two integers 67 and 54, find the number of common factors of both numbers. A common factor is an integer that divides both 67 and 54 without leaving a remainder.",
+    "answer": "1"
+  },
+  {
+    "id": "lc_077",
+    "question": "Given two integers 69 and 88, find the number of common factors of both numbers. A common factor is an integer that divides both 69 and 88 without leaving a remainder.",
+    "answer": "1"
+  },
+  {
+    "id": "lc_078",
+    "question": "Given a temperature of 73.38°C, convert it to Kelvin and Fahrenheit. Provide the results as a list [Kelvin, Fahrenheit], rounded to two decimal places.",
+    "answer": "[346.53, 164.08]"
+  },
+  {
+    "id": "lc_078",
+    "question": "Given a temperature of -5.04°C, convert it to Kelvin and Fahrenheit. Provide the results as a list [Kelvin, Fahrenheit], rounded to two decimal places.",
+    "answer": "[268.11, 22.93]"
+  },
+  {
+    "id": "lc_078",
+    "question": "Given a temperature of 76.33°C, convert it to Kelvin and Fahrenheit. Provide the results as a list [Kelvin, Fahrenheit], rounded to two decimal places.",
+    "answer": "[349.48, 169.39]"
+  },
+  {
+    "id": "lc_078",
+    "question": "Given a temperature of -4.75°C, convert it to Kelvin and Fahrenheit. Provide the results as a list [Kelvin, Fahrenheit], rounded to two decimal places.",
+    "answer": "[268.4, 23.45]"
+  },
+  {
+    "id": "lc_078",
+    "question": "Given a temperature of -84.21°C, convert it to Kelvin and Fahrenheit. Provide the results as a list [Kelvin, Fahrenheit], rounded to two decimal places.",
+    "answer": "[188.94, -119.58]"
+  },
+  {
+    "id": "lc_079",
+    "question": "A circle is to be divided into 6 equal slices. What is the minimum number of straight cuts required to achieve this?",
+    "answer": "3"
+  },
+  {
+    "id": "lc_079",
+    "question": "A circle is to be divided into 1 equal slices. What is the minimum number of straight cuts required to achieve this?",
+    "answer": "0"
+  },
+  {
+    "id": "lc_079",
+    "question": "A circle is to be divided into 5 equal slices. What is the minimum number of straight cuts required to achieve this?",
+    "answer": "5"
+  },
+  {
+    "id": "lc_079",
+    "question": "A circle is to be divided into 2 equal slices. What is the minimum number of straight cuts required to achieve this?",
+    "answer": "1"
+  },
+  {
+    "id": "lc_079",
+    "question": "A circle is to be divided into 4 equal slices. What is the minimum number of straight cuts required to achieve this?",
+    "answer": "2"
+  },
+  {
+    "id": "lc_080",
+    "question": "Given the sentence: 'vat dog bat', count the number of distinct anagrams of the sentence. An anagram is a rearrangement of letters to form a new word or phrase. Return the result modulo 10^9 + 7.",
+    "answer": "216"
+  },
+  {
+    "id": "lc_080",
+    "question": "Given the sentence: 'dog hat vat', count the number of distinct anagrams of the sentence. An anagram is a rearrangement of letters to form a new word or phrase. Return the result modulo 10^9 + 7.",
+    "answer": "216"
+  },
+  {
+    "id": "lc_080",
+    "question": "Given the sentence: 'bat fat dog mat rat', count the number of distinct anagrams of the sentence. An anagram is a rearrangement of letters to form a new word or phrase. Return the result modulo 10^9 + 7.",
+    "answer": "7776"
+  },
+  {
+    "id": "lc_080",
+    "question": "Given the sentence: 'cat mat', count the number of distinct anagrams of the sentence. An anagram is a rearrangement of letters to form a new word or phrase. Return the result modulo 10^9 + 7.",
+    "answer": "36"
+  },
+  {
+    "id": "lc_080",
+    "question": "Given the sentence: 'fat mat vat cat', count the number of distinct anagrams of the sentence. An anagram is a rearrangement of letters to form a new word or phrase. Return the result modulo 10^9 + 7.",
+    "answer": "1296"
+  },
+  {
+    "id": "lc_081",
+    "question": "A box has a length of 9627 units, a width of 8562 units, a height of 6875 units, and a mass of 29 kilograms. Categorize the box based on the following criteria:\n- If the box's volume is greater than or equal to 10^9 cubic units or any of its dimensions are greater than or equal to 10,000 units, it is 'Bulky'.\n- If the mass of the box is greater than or equal to 100 kilograms, it is 'Heavy'.\n- If the box is both 'Bulky' and 'Heavy', it is categorized as 'Both'.\n- If the box is neither 'Bulky' nor 'Heavy', it is categorized as 'Neither'.\nWhat is the category of the box?",
+    "answer": "Bulky"
+  },
+  {
+    "id": "lc_081",
+    "question": "A box has a length of 6791 units, a width of 2452 units, a height of 2429 units, and a mass of 146 kilograms. Categorize the box based on the following criteria:\n- If the box's volume is greater than or equal to 10^9 cubic units or any of its dimensions are greater than or equal to 10,000 units, it is 'Bulky'.\n- If the mass of the box is greater than or equal to 100 kilograms, it is 'Heavy'.\n- If the box is both 'Bulky' and 'Heavy', it is categorized as 'Both'.\n- If the box is neither 'Bulky' nor 'Heavy', it is categorized as 'Neither'.\nWhat is the category of the box?",
+    "answer": "Both"
+  },
+  {
+    "id": "lc_081",
+    "question": "A box has a length of 9633 units, a width of 9547 units, a height of 1642 units, and a mass of 28 kilograms. Categorize the box based on the following criteria:\n- If the box's volume is greater than or equal to 10^9 cubic units or any of its dimensions are greater than or equal to 10,000 units, it is 'Bulky'.\n- If the mass of the box is greater than or equal to 100 kilograms, it is 'Heavy'.\n- If the box is both 'Bulky' and 'Heavy', it is categorized as 'Both'.\n- If the box is neither 'Bulky' nor 'Heavy', it is categorized as 'Neither'.\nWhat is the category of the box?",
+    "answer": "Bulky"
+  },
+  {
+    "id": "lc_081",
+    "question": "A box has a length of 9220 units, a width of 1655 units, a height of 4688 units, and a mass of 138 kilograms. Categorize the box based on the following criteria:\n- If the box's volume is greater than or equal to 10^9 cubic units or any of its dimensions are greater than or equal to 10,000 units, it is 'Bulky'.\n- If the mass of the box is greater than or equal to 100 kilograms, it is 'Heavy'.\n- If the box is both 'Bulky' and 'Heavy', it is categorized as 'Both'.\n- If the box is neither 'Bulky' nor 'Heavy', it is categorized as 'Neither'.\nWhat is the category of the box?",
+    "answer": "Both"
+  },
+  {
+    "id": "lc_081",
+    "question": "A box has a length of 5634 units, a width of 6733 units, a height of 4328 units, and a mass of 99 kilograms. Categorize the box based on the following criteria:\n- If the box's volume is greater than or equal to 10^9 cubic units or any of its dimensions are greater than or equal to 10,000 units, it is 'Bulky'.\n- If the mass of the box is greater than or equal to 100 kilograms, it is 'Heavy'.\n- If the box is both 'Bulky' and 'Heavy', it is categorized as 'Both'.\n- If the box is neither 'Bulky' nor 'Heavy', it is categorized as 'Neither'.\nWhat is the category of the box?",
+    "answer": "Bulky"
+  },
+  {
+    "id": "lc_082",
+    "question": "There are 6 monkeys sitting on the vertices of a regular polygon with 6 sides. Each monkey randomly chooses a direction (clockwise or counterclockwise) to jump to an adjacent vertex. If two monkeys collide on the same vertex, it counts as a collision. Calculate the total number of possible collisions, modulo $10^9 + 7$.",
+    "answer": "62"
+  },
+  {
+    "id": "lc_082",
+    "question": "There are 7 monkeys sitting on the vertices of a regular polygon with 7 sides. Each monkey randomly chooses a direction (clockwise or counterclockwise) to jump to an adjacent vertex. If two monkeys collide on the same vertex, it counts as a collision. Calculate the total number of possible collisions, modulo $10^9 + 7$.",
+    "answer": "126"
+  },
+  {
+    "id": "lc_082",
+    "question": "There are 3 monkeys sitting on the vertices of a regular polygon with 3 sides. Each monkey randomly chooses a direction (clockwise or counterclockwise) to jump to an adjacent vertex. If two monkeys collide on the same vertex, it counts as a collision. Calculate the total number of possible collisions, modulo $10^9 + 7$.",
+    "answer": "6"
+  },
+  {
+    "id": "lc_082",
+    "question": "There are 4 monkeys sitting on the vertices of a regular polygon with 4 sides. Each monkey randomly chooses a direction (clockwise or counterclockwise) to jump to an adjacent vertex. If two monkeys collide on the same vertex, it counts as a collision. Calculate the total number of possible collisions, modulo $10^9 + 7$.",
+    "answer": "14"
+  },
+  {
+    "id": "lc_082",
+    "question": "There are 5 monkeys sitting on the vertices of a regular polygon with 5 sides. Each monkey randomly chooses a direction (clockwise or counterclockwise) to jump to an adjacent vertex. If two monkeys collide on the same vertex, it counts as a collision. Calculate the total number of possible collisions, modulo $10^9 + 7$.",
+    "answer": "30"
+  },
+  {
+    "id": "lc_083",
+    "question": "A pattern starts with a single colored cell at the center.\nAt each step, the pattern expands such that each cell from the previous step is surrounded by new cells.\nAfter 4 steps, how many cells are colored in total?",
+    "answer": "25"
+  },
+  {
+    "id": "lc_083",
+    "question": "A pattern starts with a single colored cell at the center.\nAt each step, the pattern expands such that each cell from the previous step is surrounded by new cells.\nAfter 2 steps, how many cells are colored in total?",
+    "answer": "5"
+  },
+  {
+    "id": "lc_083",
+    "question": "A pattern starts with a single colored cell at the center.\nAt each step, the pattern expands such that each cell from the previous step is surrounded by new cells.\nAfter 5 steps, how many cells are colored in total?",
+    "answer": "41"
+  },
+  {
+    "id": "lc_083",
+    "question": "A pattern starts with a single colored cell at the center.\nAt each step, the pattern expands such that each cell from the previous step is surrounded by new cells.\nAfter 1 steps, how many cells are colored in total?",
+    "answer": "1"
+  },
+  {
+    "id": "lc_083",
+    "question": "A pattern starts with a single colored cell at the center.\nAt each step, the pattern expands such that each cell from the previous step is surrounded by new cells.\nAfter 3 steps, how many cells are colored in total?",
+    "answer": "13"
+  },
+  {
+    "id": "lc_084",
+    "question": "There are 4 players standing in a circle, and they start passing a pillow clockwise.\nInitially, player 1 has the pillow, and the pillow is passed to the next player every second.\nThe direction alternates every 3 seconds (after a full cycle).\nWho will have the pillow after 2 seconds?",
+    "answer": "3"
+  },
+  {
+    "id": "lc_084",
+    "question": "There are 6 players standing in a circle, and they start passing a pillow clockwise.\nInitially, player 1 has the pillow, and the pillow is passed to the next player every second.\nThe direction alternates every 5 seconds (after a full cycle).\nWho will have the pillow after 4 seconds?",
+    "answer": "5"
+  },
+  {
+    "id": "lc_084",
+    "question": "There are 5 players standing in a circle, and they start passing a pillow clockwise.\nInitially, player 1 has the pillow, and the pillow is passed to the next player every second.\nThe direction alternates every 4 seconds (after a full cycle).\nWho will have the pillow after 2 seconds?",
+    "answer": "3"
+  },
+  {
+    "id": "lc_084",
+    "question": "There are 5 players standing in a circle, and they start passing a pillow clockwise.\nInitially, player 1 has the pillow, and the pillow is passed to the next player every second.\nThe direction alternates every 4 seconds (after a full cycle).\nWho will have the pillow after 4 seconds?",
+    "answer": "5"
+  },
+  {
+    "id": "lc_084",
+    "question": "There are 6 players standing in a circle, and they start passing a pillow clockwise.\nInitially, player 1 has the pillow, and the pillow is passed to the next player every second.\nThe direction alternates every 5 seconds (after a full cycle).\nWho will have the pillow after 2 seconds?",
+    "answer": "3"
+  },
+  {
+    "id": "lc_085",
+    "question": "You have 13 dollars to distribute among 5 children. The distribution must satisfy the following rules:\n1. All money must be distributed.\n2. Each child receives at least 1 dollar.\n3. No child receives 4 dollars.\nDetermine the maximum number of children who can receive exactly 8 dollars.",
+    "answer": "1"
+  },
+  {
+    "id": "lc_085",
+    "question": "You have 34 dollars to distribute among 6 children. The distribution must satisfy the following rules:\n1. All money must be distributed.\n2. Each child receives at least 1 dollar.\n3. No child receives 4 dollars.\nDetermine the maximum number of children who can receive exactly 8 dollars.",
+    "answer": "4"
+  },
+  {
+    "id": "lc_085",
+    "question": "You have 24 dollars to distribute among 7 children. The distribution must satisfy the following rules:\n1. All money must be distributed.\n2. Each child receives at least 1 dollar.\n3. No child receives 4 dollars.\nDetermine the maximum number of children who can receive exactly 8 dollars.",
+    "answer": "2"
+  },
+  {
+    "id": "lc_085",
+    "question": "You have 46 dollars to distribute among 8 children. The distribution must satisfy the following rules:\n1. All money must be distributed.\n2. Each child receives at least 1 dollar.\n3. No child receives 4 dollars.\nDetermine the maximum number of children who can receive exactly 8 dollars.",
+    "answer": "5"
+  },
+  {
+    "id": "lc_085",
+    "question": "You have 9 dollars to distribute among 3 children. The distribution must satisfy the following rules:\n1. All money must be distributed.\n2. Each child receives at least 1 dollar.\n3. No child receives 4 dollars.\nDetermine the maximum number of children who can receive exactly 8 dollars.",
+    "answer": "0"
+  },
+  {
+    "id": "lc_086",
+    "question": "Given an array of integers [6, 9, 10, 11], perform the following operation on each element: subtract the largest prime number less than the difference between the current element and the previous element (or the element itself if it is the first element). Determine if it is possible to make the array strictly increasing after these operations.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_086",
+    "question": "Given an array of integers [3, 11, 5, 4], perform the following operation on each element: subtract the largest prime number less than the difference between the current element and the previous element (or the element itself if it is the first element). Determine if it is possible to make the array strictly increasing after these operations.",
+    "answer": "False"
+  },
+  {
+    "id": "lc_086",
+    "question": "Given an array of integers [11, 9, 5, 11], perform the following operation on each element: subtract the largest prime number less than the difference between the current element and the previous element (or the element itself if it is the first element). Determine if it is possible to make the array strictly increasing after these operations.",
+    "answer": "False"
+  },
+  {
+    "id": "lc_086",
+    "question": "Given an array of integers [5, 6, 6], perform the following operation on each element: subtract the largest prime number less than the difference between the current element and the previous element (or the element itself if it is the first element). Determine if it is possible to make the array strictly increasing after these operations.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_086",
+    "question": "Given an array of integers [6, 3, 10], perform the following operation on each element: subtract the largest prime number less than the difference between the current element and the previous element (or the element itself if it is the first element). Determine if it is possible to make the array strictly increasing after these operations.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_087",
+    "question": "A train is scheduled to arrive at 1:00 hours. However, due to a delay of 6 hours, calculate the updated arrival time (in 24-hour format).",
+    "answer": "7:00"
+  },
+  {
+    "id": "lc_087",
+    "question": "A train is scheduled to arrive at 22:00 hours. However, due to a delay of 4 hours, calculate the updated arrival time (in 24-hour format).",
+    "answer": "2:00"
+  },
+  {
+    "id": "lc_087",
+    "question": "A train is scheduled to arrive at 8:00 hours. However, due to a delay of 6 hours, calculate the updated arrival time (in 24-hour format).",
+    "answer": "14:00"
+  },
+  {
+    "id": "lc_087",
+    "question": "A train is scheduled to arrive at 14:00 hours. However, due to a delay of 9 hours, calculate the updated arrival time (in 24-hour format).",
+    "answer": "23:00"
+  },
+  {
+    "id": "lc_087",
+    "question": "A train is scheduled to arrive at 12:00 hours. However, due to a delay of 11 hours, calculate the updated arrival time (in 24-hour format).",
+    "answer": "23:00"
+  },
+  {
+    "id": "lc_088",
+    "question": "Given a positive integer n = 8, calculate the sum of all integers between 1 and n (inclusive) that are divisible by 3, 5, or 7.",
+    "answer": "21"
+  },
+  {
+    "id": "lc_088",
+    "question": "Given a positive integer n = 7, calculate the sum of all integers between 1 and n (inclusive) that are divisible by 3, 5, or 7.",
+    "answer": "21"
+  },
+  {
+    "id": "lc_088",
+    "question": "Given a positive integer n = 10, calculate the sum of all integers between 1 and n (inclusive) that are divisible by 3, 5, or 7.",
+    "answer": "40"
+  },
+  {
+    "id": "lc_088",
+    "question": "Given a positive integer n = 12, calculate the sum of all integers between 1 and n (inclusive) that are divisible by 3, 5, or 7.",
+    "answer": "52"
+  },
+  {
+    "id": "lc_088",
+    "question": "Given a positive integer n = 14, calculate the sum of all integers between 1 and n (inclusive) that are divisible by 3, 5, or 7.",
+    "answer": "66"
+  },
+  {
+    "id": "lc_089",
+    "question": "Given the array [4, 9, 11, 10, 7], determine if it is possible to traverse all elements starting from any number such that each step is between two numbers with a GCD greater than 1. Is it possible to traverse all pairs?",
+    "answer": "False"
+  },
+  {
+    "id": "lc_089",
+    "question": "Given the array [4, 6, 3, 6], determine if it is possible to traverse all elements starting from any number such that each step is between two numbers with a GCD greater than 1. Is it possible to traverse all pairs?",
+    "answer": "True"
+  },
+  {
+    "id": "lc_089",
+    "question": "Given the array [8, 2], determine if it is possible to traverse all elements starting from any number such that each step is between two numbers with a GCD greater than 1. Is it possible to traverse all pairs?",
+    "answer": "True"
+  },
+  {
+    "id": "lc_089",
+    "question": "Given the array [11, 5, 5], determine if it is possible to traverse all elements starting from any number such that each step is between two numbers with a GCD greater than 1. Is it possible to traverse all pairs?",
+    "answer": "False"
+  },
+  {
+    "id": "lc_089",
+    "question": "Given the array [12, 5, 6], determine if it is possible to traverse all elements starting from any number such that each step is between two numbers with a GCD greater than 1. Is it possible to traverse all pairs?",
+    "answer": "False"
+  },
+  {
+    "id": "lc_090",
+    "question": "A vehicle starts with 11 units of fuel and has access to 13 additional fuel tanks. Each additional tank can be used to extend the range by 10 units. The vehicle consumes 1 unit of fuel every 10 units of distance traveled, and for every 4 units of initial fuel, it can use one additional tank. What is the total distance the vehicle can travel?",
+    "answer": "130"
+  },
+  {
+    "id": "lc_090",
+    "question": "A vehicle starts with 9 units of fuel and has access to 0 additional fuel tanks. Each additional tank can be used to extend the range by 10 units. The vehicle consumes 1 unit of fuel every 10 units of distance traveled, and for every 4 units of initial fuel, it can use one additional tank. What is the total distance the vehicle can travel?",
+    "answer": "90"
+  },
+  {
+    "id": "lc_090",
+    "question": "A vehicle starts with 14 units of fuel and has access to 0 additional fuel tanks. Each additional tank can be used to extend the range by 10 units. The vehicle consumes 1 unit of fuel every 10 units of distance traveled, and for every 4 units of initial fuel, it can use one additional tank. What is the total distance the vehicle can travel?",
+    "answer": "140"
+  },
+  {
+    "id": "lc_090",
+    "question": "A vehicle starts with 8 units of fuel and has access to 4 additional fuel tanks. Each additional tank can be used to extend the range by 10 units. The vehicle consumes 1 unit of fuel every 10 units of distance traveled, and for every 4 units of initial fuel, it can use one additional tank. What is the total distance the vehicle can travel?",
+    "answer": "90"
+  },
+  {
+    "id": "lc_090",
+    "question": "A vehicle starts with 11 units of fuel and has access to 5 additional fuel tanks. Each additional tank can be used to extend the range by 10 units. The vehicle consumes 1 unit of fuel every 10 units of distance traveled, and for every 4 units of initial fuel, it can use one additional tank. What is the total distance the vehicle can travel?",
+    "answer": "130"
+  },
+  {
+    "id": "lc_091",
+    "question": "Given a target sum 4, find all pairs of prime numbers (p1, p2) such that p1 + p2 = target_sum and p1 <= p2.",
+    "answer": "[[2, 2]]"
+  },
+  {
+    "id": "lc_091",
+    "question": "Given a target sum 11, find all pairs of prime numbers (p1, p2) such that p1 + p2 = target_sum and p1 <= p2.",
+    "answer": "[]"
+  },
+  {
+    "id": "lc_091",
+    "question": "Given a target sum 12, find all pairs of prime numbers (p1, p2) such that p1 + p2 = target_sum and p1 <= p2.",
+    "answer": "[[5, 7]]"
+  },
+  {
+    "id": "lc_091",
+    "question": "Given a target sum 13, find all pairs of prime numbers (p1, p2) such that p1 + p2 = target_sum and p1 <= p2.",
+    "answer": "[[2, 11]]"
+  },
+  {
+    "id": "lc_091",
+    "question": "Given a target sum 17, find all pairs of prime numbers (p1, p2) such that p1 + p2 = target_sum and p1 <= p2.",
+    "answer": "[]"
+  },
+  {
+    "id": "lc_092",
+    "question": "Given a number 13 and an integer 12, you can perform at most 12 operations. Each operation allows you to increment or decrement the number by 1. What is the maximum achievable number after performing at most these operations?",
+    "answer": "37"
+  },
+  {
+    "id": "lc_092",
+    "question": "Given a number 15 and an integer 9, you can perform at most 9 operations. Each operation allows you to increment or decrement the number by 1. What is the maximum achievable number after performing at most these operations?",
+    "answer": "33"
+  },
+  {
+    "id": "lc_092",
+    "question": "Given a number 7 and an integer 15, you can perform at most 15 operations. Each operation allows you to increment or decrement the number by 1. What is the maximum achievable number after performing at most these operations?",
+    "answer": "37"
+  },
+  {
+    "id": "lc_092",
+    "question": "Given a number 10 and an integer 17, you can perform at most 17 operations. Each operation allows you to increment or decrement the number by 1. What is the maximum achievable number after performing at most these operations?",
+    "answer": "44"
+  },
+  {
+    "id": "lc_092",
+    "question": "Given a number 20 and an integer 13, you can perform at most 13 operations. Each operation allows you to increment or decrement the number by 1. What is the maximum achievable number after performing at most these operations?",
+    "answer": "46"
+  },
+  {
+    "id": "lc_093",
+    "question": "Suppose you have an initial balance of 100 dollars. If you make a purchase of 75 dollars, the amount will be rounded to the nearest multiple of 10 dollars. What will your remaining balance be after the purchase?",
+    "answer": "20"
+  },
+  {
+    "id": "lc_093",
+    "question": "Suppose you have an initial balance of 100 dollars. If you make a purchase of 14 dollars, the amount will be rounded to the nearest multiple of 10 dollars. What will your remaining balance be after the purchase?",
+    "answer": "90"
+  },
+  {
+    "id": "lc_093",
+    "question": "Suppose you have an initial balance of 100 dollars. If you make a purchase of 1 dollars, the amount will be rounded to the nearest multiple of 10 dollars. What will your remaining balance be after the purchase?",
+    "answer": "100"
+  },
+  {
+    "id": "lc_093",
+    "question": "Suppose you have an initial balance of 100 dollars. If you make a purchase of 66 dollars, the amount will be rounded to the nearest multiple of 10 dollars. What will your remaining balance be after the purchase?",
+    "answer": "30"
+  },
+  {
+    "id": "lc_093",
+    "question": "Suppose you have an initial balance of 100 dollars. If you make a purchase of 85 dollars, the amount will be rounded to the nearest multiple of 10 dollars. What will your remaining balance be after the purchase?",
+    "answer": "10"
+  },
+  {
+    "id": "lc_094",
+    "question": "Given two integers, low = 11 and high = 182, count how many symmetric integers exist in the range [low, high] (inclusive). An integer is symmetric if it has an even number of digits and the sum of the first half of the digits equals the sum of the second half.",
+    "answer": "9"
+  },
+  {
+    "id": "lc_094",
+    "question": "Given two integers, low = 11 and high = 149, count how many symmetric integers exist in the range [low, high] (inclusive). An integer is symmetric if it has an even number of digits and the sum of the first half of the digits equals the sum of the second half.",
+    "answer": "9"
+  },
+  {
+    "id": "lc_094",
+    "question": "Given two integers, low = 11 and high = 172, count how many symmetric integers exist in the range [low, high] (inclusive). An integer is symmetric if it has an even number of digits and the sum of the first half of the digits equals the sum of the second half.",
+    "answer": "9"
+  },
+  {
+    "id": "lc_094",
+    "question": "Given two integers, low = 11 and high = 154, count how many symmetric integers exist in the range [low, high] (inclusive). An integer is symmetric if it has an even number of digits and the sum of the first half of the digits equals the sum of the second half.",
+    "answer": "9"
+  },
+  {
+    "id": "lc_094",
+    "question": "Given two integers, low = 11 and high = 192, count how many symmetric integers exist in the range [low, high] (inclusive). An integer is symmetric if it has an even number of digits and the sum of the first half of the digits equals the sum of the second half.",
+    "answer": "9"
+  },
+  {
+    "id": "lc_095",
+    "question": "Starting at cell (6, 5), determine if it is possible to reach cell (5, 5) in exactly 2 time steps. You can move one step horizontally, vertically, or diagonally in one unit of time.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_095",
+    "question": "Starting at cell (3, 9), determine if it is possible to reach cell (4, 1) in exactly 12 time steps. You can move one step horizontally, vertically, or diagonally in one unit of time.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_095",
+    "question": "Starting at cell (7, 6), determine if it is possible to reach cell (3, 1) in exactly 10 time steps. You can move one step horizontally, vertically, or diagonally in one unit of time.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_095",
+    "question": "Starting at cell (8, 5), determine if it is possible to reach cell (5, 7) in exactly 6 time steps. You can move one step horizontally, vertically, or diagonally in one unit of time.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_095",
+    "question": "Starting at cell (7, 1), determine if it is possible to reach cell (10, 10) in exactly 10 time steps. You can move one step horizontally, vertically, or diagonally in one unit of time.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_096",
+    "question": "Given a tree with 7 nodes and the following edges:\n[[2, 1], [3, 2], [4, 3], [5, 3], [6, 5], [7, 3]]\nCount the number of valid paths such that:\n1. Each path starts and ends at a non-prime node.\n2. The path contains at least one prime node.",
+    "answer": "3"
+  },
+  {
+    "id": "lc_096",
+    "question": "Given a tree with 6 nodes and the following edges:\n[[2, 1], [3, 2], [4, 1], [5, 4], [6, 2]]\nCount the number of valid paths such that:\n1. Each path starts and ends at a non-prime node.\n2. The path contains at least one prime node.",
+    "answer": "7"
+  },
+  {
+    "id": "lc_096",
+    "question": "Given a tree with 10 nodes and the following edges:\n[[2, 1], [3, 1], [4, 3], [5, 3], [6, 1], [7, 2], [8, 3], [9, 4], [10, 5]]\nCount the number of valid paths such that:\n1. Each path starts and ends at a non-prime node.\n2. The path contains at least one prime node.",
+    "answer": "16"
+  },
+  {
+    "id": "lc_096",
+    "question": "Given a tree with 8 nodes and the following edges:\n[[2, 1], [3, 2], [4, 2], [5, 3], [6, 4], [7, 1], [8, 4]]\nCount the number of valid paths such that:\n1. Each path starts and ends at a non-prime node.\n2. The path contains at least one prime node.",
+    "answer": "8"
+  },
+  {
+    "id": "lc_096",
+    "question": "Given a tree with 5 nodes and the following edges:\n[[2, 1], [3, 2], [4, 1], [5, 1]]\nCount the number of valid paths such that:\n1. Each path starts and ends at a non-prime node.\n2. The path contains at least one prime node.",
+    "answer": "4"
+  },
+  {
+    "id": "lc_097",
+    "question": "Given a range of integers from 1 to 34, calculate the difference between the sum of numbers not divisible by 10 and the sum of numbers divisible by 10.",
+    "answer": "475"
+  },
+  {
+    "id": "lc_097",
+    "question": "Given a range of integers from 1 to 29, calculate the difference between the sum of numbers not divisible by 8 and the sum of numbers divisible by 8.",
+    "answer": "339"
+  },
+  {
+    "id": "lc_097",
+    "question": "Given a range of integers from 1 to 13, calculate the difference between the sum of numbers not divisible by 3 and the sum of numbers divisible by 3.",
+    "answer": "31"
+  },
+  {
+    "id": "lc_097",
+    "question": "Given a range of integers from 1 to 18, calculate the difference between the sum of numbers not divisible by 5 and the sum of numbers divisible by 5.",
+    "answer": "111"
+  },
+  {
+    "id": "lc_097",
+    "question": "Given a range of integers from 1 to 31, calculate the difference between the sum of numbers not divisible by 8 and the sum of numbers divisible by 8.",
+    "answer": "400"
+  },
+  {
+    "id": "lc_098",
+    "question": "Suppose there are 15 candies and 3 children. Each child can receive up to 5 candies. How many ways can you distribute the candies among the children?",
+    "answer": "1"
+  },
+  {
+    "id": "lc_098",
+    "question": "Suppose there are 3 candies and 3 children. Each child can receive up to 4 candies. How many ways can you distribute the candies among the children?",
+    "answer": "10"
+  },
+  {
+    "id": "lc_098",
+    "question": "Suppose there are 3 candies and 3 children. Each child can receive up to 3 candies. How many ways can you distribute the candies among the children?",
+    "answer": "10"
+  },
+  {
+    "id": "lc_098",
+    "question": "Suppose there are 2 candies and 3 children. Each child can receive up to 1 candies. How many ways can you distribute the candies among the children?",
+    "answer": "3"
+  },
+  {
+    "id": "lc_098",
+    "question": "Suppose there are 1 candies and 3 children. Each child can receive up to 3 candies. How many ways can you distribute the candies among the children?",
+    "answer": "3"
+  },
+  {
+    "id": "lc_099",
+    "question": "Given integers a = 1, b = 29, and n = 5, determine the maximum product of a and b after at most n XOR operations, where each XOR operation can toggle a bit in both a and b.",
+    "answer": "285"
+  },
+  {
+    "id": "lc_099",
+    "question": "Given integers a = 14, b = 49, and n = 3, determine the maximum product of a and b after at most n XOR operations, where each XOR operation can toggle a bit in both a and b.",
+    "answer": "720"
+  },
+  {
+    "id": "lc_099",
+    "question": "Given integers a = 37, b = 49, and n = 3, determine the maximum product of a and b after at most n XOR operations, where each XOR operation can toggle a bit in both a and b.",
+    "answer": "1989"
+  },
+  {
+    "id": "lc_099",
+    "question": "Given integers a = 32, b = 49, and n = 2, determine the maximum product of a and b after at most n XOR operations, where each XOR operation can toggle a bit in both a and b.",
+    "answer": "1750"
+  },
+  {
+    "id": "lc_099",
+    "question": "Given integers a = 9, b = 40, and n = 7, determine the maximum product of a and b after at most n XOR operations, where each XOR operation can toggle a bit in both a and b.",
+    "answer": "11970"
+  },
+  {
+    "id": "lc_100",
+    "question": "On an 8x8 chessboard, a king is at position (7, 7), a queen is at position (7, 8), and the target position to capture the queen is (7, 1). Find the minimum number of moves the king needs to capture the queen.",
+    "answer": "1"
+  },
+  {
+    "id": "lc_100",
+    "question": "On an 8x8 chessboard, a king is at position (1, 4), a queen is at position (6, 1), and the target position to capture the queen is (6, 4). Find the minimum number of moves the king needs to capture the queen.",
+    "answer": "1"
+  },
+  {
+    "id": "lc_100",
+    "question": "On an 8x8 chessboard, a king is at position (1, 1), a queen is at position (4, 4), and the target position to capture the queen is (6, 5). Find the minimum number of moves the king needs to capture the queen.",
+    "answer": "2"
+  },
+  {
+    "id": "lc_100",
+    "question": "On an 8x8 chessboard, a king is at position (3, 2), a queen is at position (7, 5), and the target position to capture the queen is (3, 2). Find the minimum number of moves the king needs to capture the queen.",
+    "answer": "1"
+  },
+  {
+    "id": "lc_100",
+    "question": "On an 8x8 chessboard, a king is at position (1, 5), a queen is at position (5, 8), and the target position to capture the queen is (6, 7). Find the minimum number of moves the king needs to capture the queen.",
+    "answer": "1"
+  },
+  {
+    "id": "lc_101",
+    "question": "Find the smallest number greater than or equal to 138 such that the product of its digits is divisible by 44.",
+    "answer": "140"
+  },
+  {
+    "id": "lc_101",
+    "question": "Find the smallest number greater than or equal to 924 such that the product of its digits is divisible by 63.",
+    "answer": "927"
+  },
+  {
+    "id": "lc_101",
+    "question": "Find the smallest number greater than or equal to 368 such that the product of its digits is divisible by 97.",
+    "answer": "370"
+  },
+  {
+    "id": "lc_101",
+    "question": "Find the smallest number greater than or equal to 193 such that the product of its digits is divisible by 22.",
+    "answer": "200"
+  },
+  {
+    "id": "lc_101",
+    "question": "Find the smallest number greater than or equal to 971 such that the product of its digits is divisible by 52.",
+    "answer": "980"
+  },
+  {
+    "id": "lc_102",
+    "question": "Given an integer n = 20, find the smallest number that has all set bits such that the binary representation of the result is a superset of the binary representation of n.",
+    "answer": "31"
+  },
+  {
+    "id": "lc_102",
+    "question": "Given an integer n = 234, find the smallest number that has all set bits such that the binary representation of the result is a superset of the binary representation of n.",
+    "answer": "255"
+  },
+  {
+    "id": "lc_102",
+    "question": "Given an integer n = 230, find the smallest number that has all set bits such that the binary representation of the result is a superset of the binary representation of n.",
+    "answer": "255"
+  },
+  {
+    "id": "lc_102",
+    "question": "Given an integer n = 745, find the smallest number that has all set bits such that the binary representation of the result is a superset of the binary representation of n.",
+    "answer": "1023"
+  },
+  {
+    "id": "lc_102",
+    "question": "Given an integer n = 135, find the smallest number that has all set bits such that the binary representation of the result is a superset of the binary representation of n.",
+    "answer": "255"
+  },
+  {
+    "id": "lc_103",
+    "question": "Given an array of positive integers A = [5, 6, 10] and a threshold t = 10, find the number of connected components in the graph where there is an edge between two nodes a and b if and only if the least common multiple (LCM) of a and b is less than or equal to t.",
+    "answer": "2"
+  },
+  {
+    "id": "lc_103",
+    "question": "Given an array of positive integers A = [5, 7, 8, 10] and a threshold t = 10, find the number of connected components in the graph where there is an edge between two nodes a and b if and only if the least common multiple (LCM) of a and b is less than or equal to t.",
+    "answer": "3"
+  },
+  {
+    "id": "lc_103",
+    "question": "Given an array of positive integers A = [5, 9] and a threshold t = 9, find the number of connected components in the graph where there is an edge between two nodes a and b if and only if the least common multiple (LCM) of a and b is less than or equal to t.",
+    "answer": "2"
+  },
+  {
+    "id": "lc_103",
+    "question": "Given an array of positive integers A = [5, 10] and a threshold t = 10, find the number of connected components in the graph where there is an edge between two nodes a and b if and only if the least common multiple (LCM) of a and b is less than or equal to t.",
+    "answer": "1"
+  },
+  {
+    "id": "lc_103",
+    "question": "Given an array of positive integers A = [5, 6, 7, 8, 9] and a threshold t = 9, find the number of connected components in the graph where there is an edge between two nodes a and b if and only if the least common multiple (LCM) of a and b is less than or equal to t.",
+    "answer": "5"
+  },
+  {
+    "id": "lc_104",
+    "question": "Given the points: [(16, 8), (16, 15), (18, 8), (18, 15)], find the maximum area of a rectangle that can be formed such that no points lie strictly inside the rectangle.",
+    "answer": "14"
+  },
+  {
+    "id": "lc_104",
+    "question": "Given the points: [(13, 8), (13, 11), (14, 8), (14, 11), (6, 4), (2, 0)], find the maximum area of a rectangle that can be formed such that no points lie strictly inside the rectangle.",
+    "answer": "3"
+  },
+  {
+    "id": "lc_104",
+    "question": "Given the points: [(1, 1), (1, 4), (9, 1), (9, 4)], find the maximum area of a rectangle that can be formed such that no points lie strictly inside the rectangle.",
+    "answer": "24"
+  },
+  {
+    "id": "lc_104",
+    "question": "Given the points: [(9, 8), (9, 9), (17, 8), (17, 9)], find the maximum area of a rectangle that can be formed such that no points lie strictly inside the rectangle.",
+    "answer": "8"
+  },
+  {
+    "id": "lc_104",
+    "question": "Given the points: [(0, 0), (0, 11), (3, 0), (3, 11), (2, 5), (5, 7)], find the maximum area of a rectangle that can be formed such that no points lie strictly inside the rectangle.",
+    "answer": "-1"
+  },
+  {
+    "id": "lc_105",
+    "question": "Given piles of stones [5, 2, 6, 6, 3, 2], two players (Alice and Lee) take turns picking stones from either the start or end of the row. Alice starts first. Determine if Alice can always win assuming both players play optimally. Answer True if Alice wins the game, or False if Bob wins.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_105",
+    "question": "Given piles of stones [7, 8, 5, 7, 8], two players (Alice and Lee) take turns picking stones from either the start or end of the row. Alice starts first. Determine if Alice can always win assuming both players play optimally. Answer True if Alice wins the game, or False if Bob wins.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_105",
+    "question": "Given piles of stones [7, 3, 2, 3, 1, 3, 2, 7], two players (Alice and Lee) take turns picking stones from either the start or end of the row. Alice starts first. Determine if Alice can always win assuming both players play optimally. Answer True if Alice wins the game, or False if Bob wins.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_105",
+    "question": "Given piles of stones [8, 10, 8, 3, 10, 7], two players (Alice and Lee) take turns picking stones from either the start or end of the row. Alice starts first. Determine if Alice can always win assuming both players play optimally. Answer True if Alice wins the game, or False if Bob wins.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_105",
+    "question": "Given piles of stones [6, 10, 1, 3, 8, 8, 2, 7], two players (Alice and Lee) take turns picking stones from either the start or end of the row. Alice starts first. Determine if Alice can always win assuming both players play optimally. Answer True if Alice wins the game, or False if Bob wins.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_106",
+    "question": "Given an undirected graph representing a game between a mouse and a cat, where the graph is represented as {0: [1, 4], 1: [0, 3, 5, 6], 2: [4, 6], 3: [1, 5, 6], 4: [0, 2, 5], 5: [1, 3, 4, 6], 6: [1, 2, 3, 5]}, the mouse starts at node 2, and the cat starts at node 5, determine the result of the game. The mouse wins if it can reach node 0 without being caught by the cat, the cat wins if it catches the mouse, and the game is a draw otherwise. Answer \"Mouse wins\", \"Cat wins\" or \"Draw\"",
+    "answer": "Cat wins"
+  },
+  {
+    "id": "lc_106",
+    "question": "Given an undirected graph representing a game between a mouse and a cat, where the graph is represented as {0: [2, 3], 1: [2, 3], 2: [0, 1], 3: [0, 1]}, the mouse starts at node 2, and the cat starts at node 1, determine the result of the game. The mouse wins if it can reach node 0 without being caught by the cat, the cat wins if it catches the mouse, and the game is a draw otherwise. Answer \"Mouse wins\", \"Cat wins\" or \"Draw\"",
+    "answer": "Mouse wins"
+  },
+  {
+    "id": "lc_106",
+    "question": "Given an undirected graph representing a game between a mouse and a cat, where the graph is represented as {0: [1, 2, 5], 1: [0, 4, 5], 2: [0, 4, 5], 3: [4, 5], 4: [1, 2, 3], 5: [0, 1, 2, 3]}, the mouse starts at node 4, and the cat starts at node 1, determine the result of the game. The mouse wins if it can reach node 0 without being caught by the cat, the cat wins if it catches the mouse, and the game is a draw otherwise. Answer \"Mouse wins\", \"Cat wins\" or \"Draw\"",
+    "answer": "Mouse wins"
+  },
+  {
+    "id": "lc_106",
+    "question": "Given an undirected graph representing a game between a mouse and a cat, where the graph is represented as {0: [1, 2, 3], 1: [0, 2, 3], 2: [0, 1, 3], 3: [0, 1, 2]}, the mouse starts at node 2, and the cat starts at node 1, determine the result of the game. The mouse wins if it can reach node 0 without being caught by the cat, the cat wins if it catches the mouse, and the game is a draw otherwise. Answer \"Mouse wins\", \"Cat wins\" or \"Draw\"",
+    "answer": "Mouse wins"
+  },
+  {
+    "id": "lc_106",
+    "question": "Given an undirected graph representing a game between a mouse and a cat, where the graph is represented as {0: [2, 3, 4], 1: [2, 3, 4], 2: [0, 1, 3, 4], 3: [0, 1, 2, 4], 4: [0, 1, 2, 3]}, the mouse starts at node 3, and the cat starts at node 1, determine the result of the game. The mouse wins if it can reach node 0 without being caught by the cat, the cat wins if it catches the mouse, and the game is a draw otherwise. Answer \"Mouse wins\", \"Cat wins\" or \"Draw\"",
+    "answer": "Mouse wins"
+  },
+  {
+    "id": "lc_107",
+    "question": "You are given a deck of cards represented as [2, 4, 2, 4]. Can the deck be evenly divided into groups of size X (X ≥ 2) where each group contains exactly the same card values? Answer True if possible; otherwise, answer False.",
+    "answer": "True"
+  },
+  {
+    "id": "lc_107",
+    "question": "You are given a deck of cards represented as [3, 5, 2, 2, 1]. Can the deck be evenly divided into groups of size X (X ≥ 2) where each group contains exactly the same card values? Answer True if possible; otherwise, answer False.",
+    "answer": "False"
+  },
+  {
+    "id": "lc_107",
+    "question": "You are given a deck of cards represented as [2, 4, 2, 3, 1, 4, 1, 5, 1, 4]. Can the deck be evenly divided into groups of size X (X ≥ 2) where each group contains exactly the same card values? Answer True if possible; otherwise, answer False.",
+    "answer": "False"
+  },
+  {
+    "id": "lc_107",
+    "question": "You are given a deck of cards represented as [5, 5, 2, 4, 1, 5, 1, 5, 4, 5, 4]. Can the deck be evenly divided into groups of size X (X ≥ 2) where each group contains exactly the same card values? Answer True if possible; otherwise, answer False.",
+    "answer": "False"
+  },
+  {
+    "id": "lc_107",
+    "question": "You are given a deck of cards represented as [2, 5, 2, 2, 1, 4, 5, 5, 3, 5, 4, 4]. Can the deck be evenly divided into groups of size X (X ≥ 2) where each group contains exactly the same card values? Answer True if possible; otherwise, answer False.",
+    "answer": "False"
+  },
+  {
+    "id": "lc_108",
+    "question": "Given 5 different songs, you need to create a playlist of length 5. Each song must appear at least once, and a song can only be replayed after at least 2 other songs have been played. How many different playlists can be created?",
+    "answer": "120"
+  },
+  {
+    "id": "lc_108",
+    "question": "Given 4 different songs, you need to create a playlist of length 5. Each song must appear at least once, and a song can only be replayed after at least 2 other songs have been played. How many different playlists can be created?",
+    "answer": "72"
+  },
+  {
+    "id": "lc_108",
+    "question": "Given 4 different songs, you need to create a playlist of length 4. Each song must appear at least once, and a song can only be replayed after at least 1 other songs have been played. How many different playlists can be created?",
+    "answer": "24"
+  },
+  {
+    "id": "lc_108",
+    "question": "Given 4 different songs, you need to create a playlist of length 6. Each song must appear at least once, and a song can only be replayed after at least 2 other songs have been played. How many different playlists can be created?",
+    "answer": "168"
+  },
+  {
+    "id": "lc_108",
+    "question": "Given 5 different songs, you need to create a playlist of length 6. Each song must appear at least once, and a song can only be replayed after at least 4 other songs have been played. How many different playlists can be created?",
+    "answer": "120"
+  },
+  {
+    "id": "lc_109",
+    "question": "Given a set of points: (3, 3), (9, 4), (10, 5), (10, 2), (10, 2), what is the minimum area of a rectangle that can be formed by these points?",
+    "answer": "0"
+  },
+  {
+    "id": "lc_109",
+    "question": "Given a set of points: (8, 10), (5, 1), (5, 8), (7, 9), (9, 10), (6, 10), (8, 4), (6, 0), what is the minimum area of a rectangle that can be formed by these points?",
+    "answer": "0"
+  },
+  {
+    "id": "lc_109",
+    "question": "Given a set of points: (1, 0), (6, 2), (0, 10), (0, 3), (4, 2), (4, 10), (4, 2), (0, 4), what is the minimum area of a rectangle that can be formed by these points?",
+    "answer": "0"
+  },
+  {
+    "id": "lc_109",
+    "question": "Given a set of points: (8, 0), (5, 7), (1, 9), (10, 8), (3, 10), what is the minimum area of a rectangle that can be formed by these points?",
+    "answer": "0"
+  },
+  {
+    "id": "lc_109",
+    "question": "Given a set of points: (6, 3), (8, 4), (10, 0), (6, 6), (6, 10), (5, 8), (0, 0), (4, 3), what is the minimum area of a rectangle that can be formed by these points?",
+    "answer": "0"
+  },
+  {
+    "id": "lc_110",
+    "question": "Given the initial configuration of prison cells: [1, 0, 1, 0, 0, 1, 1, 0], after 88 days, what will the final configuration of the cells be?",
+    "answer": "[0, 0, 0, 0, 0, 1, 0, 0]"
+  },
+  {
+    "id": "lc_110",
+    "question": "Given the initial configuration of prison cells: [0, 0, 0, 0, 1, 0, 1, 1], after 72 days, what will the final configuration of the cells be?",
+    "answer": "[0, 0, 0, 1, 0, 0, 0, 0]"
+  },
+  {
+    "id": "lc_110",
+    "question": "Given the initial configuration of prison cells: [1, 0, 0, 1, 0, 1, 1, 0], after 6 days, what will the final configuration of the cells be?",
+    "answer": "[0, 1, 1, 1, 1, 1, 1, 0]"
+  },
+  {
+    "id": "lc_110",
+    "question": "Given the initial configuration of prison cells: [0, 1, 0, 1, 1, 1, 0, 1], after 68 days, what will the final configuration of the cells be?",
+    "answer": "[0, 1, 1, 1, 1, 0, 1, 0]"
+  },
+  {
+    "id": "lc_110",
+    "question": "Given the initial configuration of prison cells: [0, 0, 0, 0, 1, 1, 0, 1], after 29 days, what will the final configuration of the cells be?",
+    "answer": "[0, 1, 1, 0, 0, 0, 1, 0]"
+  },
+  {
+    "id": "lc_111",
+    "question": "Given the following points: (6, 6), (6, 5), (4, 10), (9, 8), (9, 1), what is the minimum area of a rectangle that can be formed?",
+    "answer": "0.00"
+  },
+  {
+    "id": "lc_111",
+    "question": "Given the following points: (6, 8), (4, 10), (10, 4), (1, 6), what is the minimum area of a rectangle that can be formed?",
+    "answer": "0.00"
+  },
+  {
+    "id": "lc_111",
+    "question": "Given the following points: (2, 7), (5, 9), (5, 1), (9, 6), (9, 9), (8, 8), (1, 5), what is the minimum area of a rectangle that can be formed?",
+    "answer": "0.00"
+  },
+  {
+    "id": "lc_111",
+    "question": "Given the following points: (6, 9), (2, 2), (3, 9), (9, 1), (2, 4), what is the minimum area of a rectangle that can be formed?",
+    "answer": "0.00"
+  },
+  {
+    "id": "lc_111",
+    "question": "Given the following points: (7, 2), (4, 9), (7, 2), (3, 1), (8, 6), what is the minimum area of a rectangle that can be formed?",
+    "answer": "0.00"
+  },
+  {
+    "id": "lc_112",
+    "question": "Are the two rational numbers S = 1.12(2) and T = 1.23(5) equal? Answer True if so, else False.",
+    "answer": "False"
+  },
+  {
+    "id": "lc_112",
+    "question": "Are the two rational numbers S = 9.10(4) and T = 5.53(7) equal? Answer True if so, else False.",
+    "answer": "False"
+  },
+  {
+    "id": "lc_112",
+    "question": "Are the two rational numbers S = 8.81(7) and T = 7.41(1) equal? Answer True if so, else False.",
+    "answer": "False"
+  },
+  {
+    "id": "lc_112",
+    "question": "Are the two rational numbers S = 7.87(2) and T = 9.1(2) equal? Answer True if so, else False.",
+    "answer": "False"
+  },
+  {
+    "id": "lc_112",
+    "question": "Are the two rational numbers S = 1.90(2) and T = 6.65(2) equal? Answer True if so, else False.",
+    "answer": "False"
+  },
+  {
+    "id": "lc_113",
+    "question": "Given the points [(-1, 9), (-8, -1), (4, 2), (2, -10)], what are the 4 closest points to the origin?",
+    "answer": "[(2, -10), (-1, 9), (4, 2), (-8, -1)]"
+  },
+  {
+    "id": "lc_113",
+    "question": "Given the points [(7, -3), (-6, 2), (7, -1)], what are the 2 closest points to the origin?",
+    "answer": "[(7, -1), (-6, 2)]"
+  },
+  {
+    "id": "lc_113",
+    "question": "Given the points [(10, 1), (-10, 7), (7, -6), (-7, -9)], what are the 1 closest points to the origin?",
+    "answer": "[(7, -6)]"
+  },
+  {
+    "id": "lc_113",
+    "question": "Given the points [(9, 2), (7, 7), (-8, -1), (-4, 1), (-4, 3), (10, 6)], what are the 2 closest points to the origin?",
+    "answer": "[(-4, 3), (-4, 1)]"
+  },
+  {
+    "id": "lc_113",
+    "question": "Given the points [(-5, -3), (9, -2), (-4, -7)], what are the 2 closest points to the origin?",
+    "answer": "[(-4, -7), (-5, -3)]"
+  },
+  {
+    "id": "lc_114",
+    "question": "Given the side lengths 10, 9, and 8, what is the largest perimeter of a valid triangle that can be formed?",
+    "answer": "28"
+  },
+  {
+    "id": "lc_114",
+    "question": "Given the side lengths 9, 5, and 2, what is the largest perimeter of a valid triangle that can be formed?",
+    "answer": "0"
+  },
+  {
+    "id": "lc_114",
+    "question": "Given the side lengths 10, 5, and 4, what is the largest perimeter of a valid triangle that can be formed?",
+    "answer": "0"
+  },
+  {
+    "id": "lc_114",
+    "question": "Given the side lengths 8, 6, and 6, what is the largest perimeter of a valid triangle that can be formed?",
+    "answer": "23"
+  },
+  {
+    "id": "lc_114",
+    "question": "Given the side lengths 8, 6, and 4, what is the largest perimeter of a valid triangle that can be formed?",
+    "answer": "20"
+  },
+  {
+    "id": "lc_115",
+    "question": "Starting with the number 8, how many operations are required to convert it to 13 using the following operations:\n1. Multiply the number by 2.\n2. Subtract 1 from the number.\nYou must minimize the total number of operations.",
+    "answer": "3"
+  },
+  {
+    "id": "lc_115",
+    "question": "Starting with the number 10, how many operations are required to convert it to 20 using the following operations:\n1. Multiply the number by 2.\n2. Subtract 1 from the number.\nYou must minimize the total number of operations.",
+    "answer": "1"
+  },
+  {
+    "id": "lc_115",
+    "question": "Starting with the number 5, how many operations are required to convert it to 9 using the following operations:\n1. Multiply the number by 2.\n2. Subtract 1 from the number.\nYou must minimize the total number of operations.",
+    "answer": "2"
+  },
+  {
+    "id": "lc_115",
+    "question": "Starting with the number 10, how many operations are required to convert it to 19 using the following operations:\n1. Multiply the number by 2.\n2. Subtract 1 from the number.\nYou must minimize the total number of operations.",
+    "answer": "2"
+  },
+  {
+    "id": "lc_115",
+    "question": "Starting with the number 6, how many operations are required to convert it to 18 using the following operations:\n1. Multiply the number by 2.\n2. Subtract 1 from the number.\nYou must minimize the total number of operations.",
+    "answer": "4"
+  }
+]

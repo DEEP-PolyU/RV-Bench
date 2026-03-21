@@ -1,0 +1,26 @@
+"""
+Find the coefficient of $x^{49}$ in the expansion of\n\\[(x + 1)(x + 3)(x + 5) \\dotsm (x + 95)(x + 97)(x + 99).\\]
+
+By Vieta's formulas, the coefficient of $x^{49}$ is the negative of the sum of the roots, which is\n\\[-(-1 - 3 - 5 - \\dots - 95 - 97 - 99) = \\boxed{2500}.\\]
+"""
+
+import random
+
+
+class Question:
+    def initialization(self):
+        self.end = random.choice(list(range(51, 101, 2)))
+
+    def solution(self):
+        sum = ((-1 - self.end) * (-self.end - 1)/(-2))/2
+        answer = -sum
+        return "{:.0f}".format(answer)
+
+    def generation(self):
+        question = "Find the coefficient of $x^{49}$ in the expansion of\n\\[(x + 1)(x + 3)(x + 5) \\dotsm (x + %d)(x + %d)(x + %d).\\]" % (self.end-4, self.end-2, self.end)
+        answer = self.solution()
+        return {"Question": question, "Answer": f"{answer}"}
+
+object = Question()
+object.initialization()
+print(object.generation())
