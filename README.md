@@ -140,9 +140,9 @@ CUDA_VISIBLE_DEVICES=0,1 python run.py \
 
 ## RV-Bench Leaderboard
 
-Rankings are based on **RV-Bench Acc (overall accuracy)**, which measures the overall exact match accuracy across all RVQs in both MATH-RV and LeetCode-RV. For the proposed evaluation metrics: **Acc**, **GA@5**, and **CR**, higher values are better; and for **OOR** ($\downarrow$), lower values are better. A tilde (~) in the "Size" column indicates that the model is proprietary and its size is not publicly disclosed.
+Rankings are based on **RV-Bench Acc (overall accuracy)**, which measures the overall exact match accuracy across all RVQs in both MATH-RV and LeetCode-RV. For the proposed evaluation metrics: **Acc**, **GA@5**, and **CR**, higher values are better; and for **OOR**, lower values are better. A ~ in the "Size" column indicates that the model is proprietary and its size is not publicly disclosed.
 
-| # | Model | Size | MATH-Sp Acc | MATH-RV Acc | MATH-RV GA@5 | MATH-RV CR | MATH-RV OOR↓ | LC-Sp Acc | LC-RV Acc | LC-RV GA@5 | LC-RV CR | LC-RV OOR↓ | RV-Bench Acc |
+| # | Model | Size | MATH-Sp Acc | MATH-RV Acc | MATH-RV GA@5 | MATH-RV CR | MATH-RV OOR | LC-Sp Acc | LC-RV Acc | LC-RV GA@5 | LC-RV CR | LC-RV OOR | RV-Bench Acc |
 |---|-------|:----:|:-----------:|:-----------:|:------------:|:----------:|:------------:|:---------:|:---------:|:----------:|:--------:|:----------:|:------------:|
 | 1 | o3-mini | ~ | 97.39 | **92.52** | 82.61 | 87.83 | 6.09 | **82.61** | **77.57** | **61.74** | **67.83** | 6.09 | **85.05** |
 | 2 | DeepSeek-R1 | 671B | **100.00** | **92.52** | **85.22** | **88.70** | 6.09 | 80.00 | 72.17 | 52.17 | 57.39 | **5.22** | 82.35 |
