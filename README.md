@@ -1,5 +1,7 @@
 # RV-Bench - Benchmarking LLMs via Random Variables
 
+**[2026/03] Our paper is available in the proceedings of AAAI2026 [here](https://ojs.aaai.org/index.php/AAAI/article/view/40362).**
+
 **[2026/02] Code and data are released.**
 
 **[2026/01] Check our video presentation in [Underline](https://underline.io/events/501/posters/21782/poster/139863-benchmarking-llms-mathematical-reasoning-with-unseen-random-variables-questions)!**
